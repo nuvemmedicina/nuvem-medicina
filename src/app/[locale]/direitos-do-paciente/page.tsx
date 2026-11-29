@@ -3,11 +3,17 @@ import Link from 'next/link'
 import { PageHero }       from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { CONTATO }        from '@/lib/data'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'Direitos e Deveres do Paciente'
+const DESCRICAO_PAGINA = 'Direitos e deveres do paciente na NU.V.E.M Medicina, clínica de gastroenterologia em Belo Horizonte: atendimento, privacidade, consentimento e canais de contato.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/direitos-do-paciente' },
-  title:       'Direitos e Deveres do Paciente',
-  description: 'Conheça seus direitos e deveres como paciente da NU.V.E.M Medicina: atendimento humanizado, privacidade, consentimento e muito mais.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/direitos-do-paciente'),
 }
 
 const DIREITOS = [
@@ -70,6 +76,7 @@ const DEVERES = [
 export default function DireitosPacientePage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Direitos do Paciente', path: '/direitos-do-paciente' }]} />
       <PageHero
         tag="Transparência e Cuidado"
         title={<>Direitos e Deveres <em>do Paciente</em></>}

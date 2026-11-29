@@ -4,11 +4,17 @@ import { Download, ArrowRight } from 'lucide-react'
 import { PageHero }       from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { CtaBanner }      from '@/components/ui/CtaBanner'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'Preparo para Exames em Belo Horizonte'
+const DESCRICAO_PAGINA = 'Como se preparar para manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria, testes respiratórios e avaliação pélvica na NU.V.E.M Medicina, em Belo Horizonte.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/exames/preparos' },
-  title:       'Preparos para Exames',
-  description: 'Guia completo de como se preparar para os exames da NU.V.E.M Medicina: manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria, testes respiratórios e avaliação pélvica.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/exames/preparos'),
 }
 
 const PREPAROS = [
@@ -79,6 +85,7 @@ const PREPAROS = [
 export default function PreparosPage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Exames', path: '/exames' }, { name: 'Preparos para Exames', path: '/exames/preparos' }]} />
       <PageHero
         tag="Preparos para Exames"
         title={<>Como se <em>preparar</em> para os exames</>}

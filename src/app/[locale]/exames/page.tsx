@@ -9,6 +9,8 @@ import { EXAM_PDFS } from '@/lib/data'
 import { getExames } from '@/lib/content/catalog'
 import { localizedAlternates } from '@/lib/i18n-seo'
 import { routing, type AppLocale } from '@/i18n/routing'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
 
 interface Props { params: Promise<{ locale: string }> }
 
@@ -23,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates:  localizedAlternates('/exames', locale),
     title:       t('metaTitle'),
     description: t('metaDescription'),
+    ...compartilhamento(t('metaTitle'), t('metaDescription'), '/exames', locale),
   }
 }
 
@@ -34,6 +37,7 @@ export default async function ExamesPage({ params }: Props) {
 
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: t('listLabel'), path: '/exames' }]} locale={locale} />
       <PageHero
         tag={t('tag')}
         title={t.rich('title', { em: chunks => <em>{chunks}</em> })}

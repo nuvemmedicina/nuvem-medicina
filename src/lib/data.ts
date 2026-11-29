@@ -112,7 +112,7 @@ export const EXAMES: Exame[] = [
     title: 'Manometria Esofágica',
     subtitle: 'Alta Resolução e Convencional · Esôfago',
     tag: 'Alta Resolução',
-    seoTitle: 'Manometria Esofágica em BH',
+    seoTitle: 'Manometria Esofágica em Belo Horizonte',
     seoDescription: 'Manometria esofágica de alta resolução e convencional em Belo Horizonte, sem sedação. Diagnóstico de acalasia, disfagia e refluxo. Certificação ISO 9001.',
     desc: [
       'Avalia com precisão a motilidade do esôfago e a função do esfíncter esofágico inferior, sendo essencial no diagnóstico de acalasia, disfagia e refluxo gastroesofágico.',
@@ -129,7 +129,7 @@ export const EXAMES: Exame[] = [
     title: 'Manometria Anorretal',
     subtitle: 'Alta Resolução · Canal Anal',
     tag: 'Alta Resolução',
-    seoTitle: 'Manometria Anorretal em BH',
+    seoTitle: 'Manometria Anorretal em Belo Horizonte',
     seoDescription: 'Manometria anorretal em Belo Horizonte para incontinência fecal, constipação crônica e avaliação do assoalho pélvico. Certificação ISO 9001.',
     desc: [
       'Avalia a função dos esfíncteres do canal anal e reto, sendo fundamental no diagnóstico de incontinência fecal, constipação crônica e distúrbios do assoalho pélvico.',
@@ -146,7 +146,7 @@ export const EXAMES: Exame[] = [
     title: 'pHmetria e ImpedanciopHmetria Esofágica',
     subtitle: 'Monitoramento 24h',
     tag: 'Monitoramento 24h',
-    seoTitle: 'pHmetria e ImpedanciopHmetria Esofágica em BH',
+    seoTitle: 'pHmetria e ImpedanciopHmetria Esofágica em Belo Horizonte',
     seoDescription: 'pHmetria esofágica e impedanciopHmetria esofágica (24h) em Belo Horizonte. Diagnóstico de refluxo ácido e não ácido refratário ao tratamento.',
     desc: [
       'Monitoramento ambulatorial que registra episódios de refluxo ácido e não-ácido ao longo de 24 horas, correlacionando sintomas com eventos de refluxo em atividade normal.',
@@ -162,7 +162,7 @@ export const EXAMES: Exame[] = [
     title: 'Testes Respiratórios',
     subtitle: 'H₂ · CH₄ · H₂S · H. pylori',
     tag: 'Não Invasivo',
-    seoTitle: 'Testes Respiratórios: SIBO e H. Pylori em BH',
+    seoTitle: 'Testes Respiratórios: SIBO e H. Pylori em Belo Horizonte',
     seoDescription: 'Testes respiratórios não invasivos em Belo Horizonte para SIBO, IMO, H. pylori e intolerâncias alimentares. Sem sedação, resultado em um único exame.',
     desc: [
       'Diagnóstico de SIBO, IMO, intolerâncias alimentares e H. pylori por análise do ar exalado. Sem coleta de sangue, sem desconforto e com alta especificidade diagnóstica.',
@@ -178,7 +178,7 @@ export const EXAMES: Exame[] = [
     title: 'Avaliação Pélvica',
     subtitle: 'Biofeedback e Eletromiografia',
     tag: 'Especialidade Integrada',
-    seoTitle: 'Avaliação Pélvica com Biofeedback em BH',
+    seoTitle: 'Avaliação Pélvica com Biofeedback em Belo Horizonte',
     seoDescription: 'Avaliação do assoalho pélvico com biofeedback e eletromiografia em Belo Horizonte. Integração entre gastroenterologia e fisioterapia pélvica.',
     desc: [
       'Avaliação funcional completa do assoalho pélvico com biofeedback eletromiográfico para diagnóstico e reabilitação de disfunções pélvicas, incontinência e constipação obstrutiva.',
@@ -229,7 +229,7 @@ export const CONTATO = {
   cep:         'CEP 30150-310',
   horario:     'Segunda a quinta, das 7h às 17h30 · Sexta, das 7h às 16h30',
   maps:        'https://goo.gl/maps/BELYyu7yUHd41gdc8',
-  instagram:   'https://instagram.com/nuvemmedicina',
+  instagram:   'https://www.instagram.com/nuvemmedicina/',
   youtube:     'https://www.youtube.com/@NuvemMedicina',
   crmClinica:  'CRM-MG 20532',
   cnpj:        '42.678.705/0001-02',

@@ -93,7 +93,7 @@ export function Navbar() {
 
           <div className="hidden lg:flex items-center gap-2.5 shrink-0">
             <LanguageSwitcher />
-            <a href="tel:3125373131" className="hidden xl:inline text-[0.8rem] text-steel/55 hover:text-teal transition-colors whitespace-nowrap">
+            <a href="tel:+553125373131" className="hidden xl:inline text-[0.8rem] text-steel/55 hover:text-teal transition-colors whitespace-nowrap">
               (31) 2537-3131
             </a>
             <Link href="/agendar" className="btn-nav-cta">
@@ -143,7 +143,7 @@ export function Navbar() {
             ))}
             <div className="mt-6 flex flex-col gap-4">
               <LanguageSwitcher variant="mobile" />
-              <a href="tel:3125373131" className="text-center text-white/60 py-2 text-[1rem]">
+              <a href="tel:+553125373131" className="text-center text-white/60 py-2 text-[1rem]">
                 (31) 2537-3131
               </a>
               <Link href="/agendar" className="btn-gold justify-center" onClick={() => setMobileOpen(false)}>

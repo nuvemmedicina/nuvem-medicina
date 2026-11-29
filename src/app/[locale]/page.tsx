@@ -9,6 +9,7 @@ import { CursosSection }         from '@/components/sections/CursosSection'
 import { DepoimentosSection }    from '@/components/sections/DepoimentosSection'
 import { CtaSection }            from '@/components/sections/CtaSection'
 import { localizedAlternates }   from '@/lib/i18n-seo'
+import { compartilhamento } from '@/lib/metadata'
 
 export async function generateMetadata({
   params,
@@ -18,8 +19,10 @@ export async function generateMetadata({
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: 'home.meta' })
   return {
-    alternates: localizedAlternates('/', locale),
-    title:      t('title'),
+    alternates:  localizedAlternates('/', locale),
+    title:       t('title'),
+    description: t('description'),
+    ...compartilhamento(t('title'), t('description'), '/', locale, { tituloCompleto: true }),
   }
 }
 

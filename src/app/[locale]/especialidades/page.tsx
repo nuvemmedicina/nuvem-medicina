@@ -9,6 +9,8 @@ import { CtaBanner }      from '@/components/ui/CtaBanner'
 import { getEspecialidades } from '@/lib/content/catalog'
 import { localizedAlternates } from '@/lib/i18n-seo'
 import { routing, type AppLocale } from '@/i18n/routing'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
 
 interface Props { params: Promise<{ locale: string }> }
 
@@ -27,6 +29,7 @@ export async function generateMetadata({
     alternates:  localizedAlternates('/especialidades', locale),
     title:       t('metaTitle'),
     description: t('metaDescription'),
+    ...compartilhamento(t('metaTitle'), t('metaDescription'), '/especialidades', locale),
   }
 }
 
@@ -42,6 +45,7 @@ export default async function EspecialidadesPage({ params }: Props) {
 
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: t('listLabel'), path: '/especialidades' }]} locale={locale} />
       <PageHero
         tag={t('tag')}
         title={t.rich('title', { em: chunks => <em>{chunks}</em> })}

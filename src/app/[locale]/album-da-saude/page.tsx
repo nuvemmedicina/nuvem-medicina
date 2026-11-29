@@ -4,6 +4,7 @@ import { PageHero }       from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { ExternalLink, Smartphone, WifiOff, ShieldCheck, Volume2, Hand, Shirt, Download, Printer } from 'lucide-react'
 import { SITE_URL }       from '@/lib/site'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
 
 const ALBUM_URL = 'https://album.nuvemmedicina.com.br'
 const PDF_URL   = '/downloads/album-da-saude-nuvem.pdf'
@@ -44,6 +45,7 @@ const COMO_FUNCIONA = [
 export default function AlbumDaSaudePage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Álbum da Saúde', path: '/album-da-saude' }]} />
       <PageHero
         tag="Álbum da Saúde"
         title={<>Hábitos saudáveis viram <em>brincadeira</em></>}

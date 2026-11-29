@@ -59,19 +59,28 @@ export function HeroCarousel() {
                 {/* Texto */}
                 <div className="max-w-[640px]">
 
-                  {/* Eyebrow / badge */}
-                  <p className="inline-flex items-center gap-2.5 text-teal text-[0.78rem] font-bold tracking-[.16em] uppercase mb-7">
-                    <span className="block w-7 h-px bg-teal" />
-                    {badge}
-                  </p>
+                  {/* Eyebrow / badge. No 1º slide (institucional) ele é o único
+                      H1 da home, com "gastroenterologia" e "Belo Horizonte";
+                      nos outros é um parágrafo. O visual é o mesmo nos dois. */}
+                  {i === 0 ? (
+                    <h1 className="inline-flex items-center gap-2.5 text-teal text-[0.78rem] font-bold tracking-[.16em] uppercase mb-7">
+                      <span className="block w-7 h-px bg-teal shrink-0" />
+                      {badge}
+                    </h1>
+                  ) : (
+                    <p className="inline-flex items-center gap-2.5 text-teal text-[0.78rem] font-bold tracking-[.16em] uppercase mb-7">
+                      <span className="block w-7 h-px bg-teal shrink-0" />
+                      {badge}
+                    </p>
+                  )}
 
-                  {/* Título */}
-                  <h1
+                  {/* Título de destaque: H2, com as mesmas classes de antes */}
+                  <h2
                     className="font-serif font-light leading-[1.08] tracking-tight text-steel mb-8"
                     style={{ fontSize: 'clamp(2rem, 3.3vw, 3.2rem)' }}
                   >
                     {title}
-                  </h1>
+                  </h2>
 
                   {/* Descrição */}
                   <p className="text-[1.05rem] font-light text-steel/65 leading-[1.82] max-w-[540px] mb-11">

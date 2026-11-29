@@ -1,100 +1,150 @@
-import { CONTATO, ESPECIALIDADES, EXAMES } from '@/lib/data'
+import { CONTATO, ESPECIALIDADES, EXAMES, EXAM_PDFS } from '@/lib/data'
 import { SITE_URL } from '@/lib/site'
 import { confirmado, profissionalPorSlug, type Foto, type Profissional, type Registro } from '@/lib/profissionais'
 import { especialidadeDeExibicao, formatarRegistro, nomeCompleto, rotuloProfissao } from '@/lib/profissionais-texto'
 
 const BASE_URL = SITE_URL
 
-// ─── Organization ─────────────────────────────────────────────────────────────
+// ─── Clínica (entidade principal) ─────────────────────────────────────────────
+/**
+ * @id estável da clínica. Todos os outros schemas (exames, profissionais,
+ * artigos do blog) apontam para ele. Não trocar: o valor já está publicado e
+ * é citado pelos posts do Sanity e pelas páginas dos profissionais.
+ */
+export const CLINICA_ID = `${BASE_URL}/#organization`
+
+/** @id de cada exame: o mesmo na lista da clínica e na página do exame. */
+export const exameId = (id: string) => `${BASE_URL}/exames/${id}#exame`
+
+const ENDERECO = {
+  '@type':             'PostalAddress',
+  streetAddress:       'Rua Ceará, 600, Sala 101',
+  addressNeighborhood: 'Santa Efigênia',
+  addressLocality:     'Belo Horizonte',
+  addressRegion:       'MG',
+  postalCode:          '30150-310',
+  addressCountry:      'BR',
+}
+
+/**
+ * Valores aceitos em schema.org/MedicalSpecialty (enumeração). Halitose e
+ * motilidade digestiva são atendidas dentro da gastroenterologia.
+ */
+const ESPECIALIDADE_SCHEMA: Record<string, string> = {
+  'gastroenterologia':    'Gastroenterologic',
+  'motilidade-digestiva': 'Gastroenterologic',
+  'halitose':             'Gastroenterologic',
+  'fisioterapia-pelvica': 'Physiotherapy',
+  'pediatria':            'Pediatric',
+  'nefrologia':           'Renal',
+}
+
+/**
+ * Exames e terapias que a clínica REALIZA (lista oficial). A clínica não
+ * realiza endoscopia, colonoscopia, ultrassom, halimetria nem sialometria:
+ * nada disso pode entrar aqui.
+ */
+const SERVICOS_DISPONIVEIS = [
+  ...EXAMES.map(ex => ({
+    '@type': 'MedicalProcedure',
+    '@id':   exameId(ex.id),
+    name:    ex.title,
+    url:     `${BASE_URL}/exames/${ex.id}`,
+  })),
+  {
+    '@type': 'PhysicalTherapy',
+    '@id':   `${BASE_URL}/especialidades/fisioterapia-pelvica#terapia`,
+    name:    'Fisioterapia Pélvica',
+    url:     `${BASE_URL}/especialidades/fisioterapia-pelvica`,
+  },
+]
+
 export const organizationSchema = {
-  '@context':  'https://schema.org',
-  '@type':     ['MedicalOrganization', 'MedicalClinic'],
-  '@id':       `${BASE_URL}/#organization`,
-  name:        'NU.V.E.M Medicina',
+  '@context':    'https://schema.org',
+  // MedicalClinic já é MedicalOrganization e LocalBusiness no schema.org: a
+  // mesma entidade serve para a busca local e para os resultados de IA.
+  '@type':       'MedicalClinic',
+  '@id':         CLINICA_ID,
+  name:          'NU.V.E.M Medicina',
   alternateName: 'Nuvem Medicina',
-  url:         BASE_URL,
-  logo:        `${BASE_URL}/images/logo.svg`,
-  image:       `${BASE_URL}/images/vera-eliane.jpg`,
-  description: 'Clínica de gastroenterologia e motilidade digestiva, exames diagnósticos e ensino médico em Belo Horizonte. Gestão certificada pela norma ISO 9001.',
-  telephone:   '+55-31-2537-3131',
-  email:       CONTATO.email,
-  foundingDate: '2018',
-  medicalSpecialty: [
-    'Gastroenterology',
-    'Pelvic Floor Physical Therapy',
-    'Nephrology',
-    'Pediatrics',
+  url:           BASE_URL,
+  logo:          `${BASE_URL}/images/logo.svg`,
+  image:         `${BASE_URL}/images/vera-eliane.jpg`,
+  description:   'Clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte (MG). Realiza manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria esofágica, testes respiratórios, avaliação pélvica e fisioterapia pélvica. Gestão certificada pela norma ISO 9001.',
+  telephone:     '+55-31-2537-3131',
+  email:         CONTATO.email,
+  foundingDate:  '2018',
+  taxID:         CONTATO.cnpj,
+  identifier: [
+    { '@type': 'PropertyValue', propertyID: 'CRM-MG', name: 'Registro da clínica no CRM-MG', value: '20532' },
   ],
+  medicalSpecialty: [...new Set(Object.values(ESPECIALIDADE_SCHEMA))],
+  availableService: SERVICOS_DISPONIVEIS,
   hasCredential: {
-    '@type':      'EducationalOccupationalCredential',
-    name:         'ISO 9001',
-    description:  'Certificação Internacional de Gestão da Qualidade',
+    '@type':            'EducationalOccupationalCredential',
+    name:               'ISO 9001',
+    description:        'Certificação de Sistema de Gestão da Qualidade (ABNT NBR ISO 9001:2015)',
     credentialCategory: 'Certification',
   },
-  address: {
-    '@type':           'PostalAddress',
-    streetAddress:     'Rua Ceará, 600, Sala 101',
-    addressLocality:   'Belo Horizonte',
-    addressRegion:     'MG',
-    postalCode:        '30150-310',
-    addressCountry:    'BR',
-    addressNeighborhood: 'Santa Efigênia',
-  },
+  address: ENDERECO,
+  // Mesmos valores das meta tags geo.position / ICBM do layout.
   geo: {
-    '@type':    'GeoCoordinates',
-    latitude:   '-19.9245',
-    longitude:  '-43.9352',
+    '@type':   'GeoCoordinates',
+    latitude:  '-19.9245',
+    longitude: '-43.9352',
   },
+  hasMap: CONTATO.maps,
   openingHoursSpecification: [
     {
-      '@type':     'OpeningHoursSpecification',
-      dayOfWeek:   ['Monday','Tuesday','Wednesday','Thursday'],
-      opens:       '07:00',
-      closes:      '17:30',
+      '@type':   'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
+      opens:     '07:00',
+      closes:    '17:30',
     },
     {
-      '@type':     'OpeningHoursSpecification',
-      dayOfWeek:   ['Friday'],
-      opens:       '07:00',
-      closes:      '16:30',
+      '@type':   'OpeningHoursSpecification',
+      dayOfWeek: ['Friday'],
+      opens:     '07:00',
+      closes:    '16:30',
     },
   ],
+  // TODO [A CONFIRMAR]: URL do perfil da clínica no Google (Maps / Perfil da
+  // Empresa), no formato https://www.google.com/maps/place/... ou ?cid=...
+  // O link curto de hasMap não serve como sameAs. O perfil da Doctoralia é da
+  // Dra. Vera (pessoa), por isso entra no sameAs dela, e não no da clínica.
   sameAs: [
     CONTATO.instagram,
     CONTATO.youtube,
-    'https://www.google.com/maps/place/Nuvem+Medicina',
   ],
   contactPoint: [
     {
-      '@type':       'ContactPoint',
-      telephone:     '+55-31-2537-3131',
-      contactType:   'customer service',
+      '@type':           'ContactPoint',
+      telephone:         '+55-31-2537-3131',
+      contactType:       'customer service',
       availableLanguage: 'Portuguese',
     },
     {
-      '@type':       'ContactPoint',
-      telephone:     '+55-31-99726-1029',
-      contactType:   'customer service',
-      contactOption: 'TollFree',
+      '@type':           'ContactPoint',
+      name:              'WhatsApp',
+      telephone:         '+55-31-99726-1029',
+      url:               CONTATO.whatsappUrl,
+      contactType:       'customer service',
+      availableLanguage: 'Portuguese',
     },
   ],
 }
 
-// ─── Website + SearchAction ────────────────────────────────────────────────────
+// ─── Website ──────────────────────────────────────────────────────────────────
+// Sem SearchAction: o site não tem página de busca (/busca responderia 404).
 export const websiteSchema = {
-  '@context':    'https://schema.org',
-  '@type':       'WebSite',
-  '@id':         `${BASE_URL}/#website`,
-  url:           BASE_URL,
-  name:          'NU.V.E.M Medicina',
-  description:   'Clínica de gastroenterologia e motilidade digestiva em Belo Horizonte, com gestão certificada pela norma ISO 9001',
-  publisher:     { '@id': `${BASE_URL}/#organization` },
-  potentialAction: {
-    '@type':       'SearchAction',
-    target:        `${BASE_URL}/busca?q={search_term_string}`,
-    'query-input': 'required name=search_term_string',
-  },
-  inLanguage:    'pt-BR',
+  '@context':  'https://schema.org',
+  '@type':     'WebSite',
+  '@id':       `${BASE_URL}/#website`,
+  url:         BASE_URL,
+  name:        'NU.V.E.M Medicina',
+  description: 'Clínica de gastroenterologia e motilidade digestiva em Belo Horizonte, com gestão certificada pela norma ISO 9001',
+  publisher:   { '@id': CLINICA_ID },
+  inLanguage:  'pt-BR',
 }
 
 // ─── BreadcrumbList factory ────────────────────────────────────────────────────
@@ -111,43 +161,54 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
   }
 }
 
-// ─── MedicalProcedure for each exam ───────────────────────────────────────────
+// ─── Exame (MedicalProcedure) ─────────────────────────────────────────────────
+/**
+ * O schema.org não tem `provider` em MedicalProcedure (o validador acusa
+ * propriedade desconhecida). A ligação com a clínica é feita pelo @id: a
+ * clínica lista este mesmo @id em `availableService`, e o procedimento aponta
+ * de volta para ela em `location` e na página publicada por ela (`subjectOf`).
+ */
 export function examSchema(exam: typeof EXAMES[number]) {
+  const url = `${BASE_URL}/exames/${exam.id}`
+  const pdf = EXAM_PDFS[exam.id]
   return {
-    '@context': 'https://schema.org',
-    '@type':    'MedicalProcedure',
-    name:       exam.title,
+    '@context':  'https://schema.org',
+    '@type':     'MedicalProcedure',
+    '@id':       exameId(exam.id),
+    name:        exam.title,
     description: exam.desc[0],
-    procedureType: 'DiagnosticProcedure',
-    status:     'EventScheduled',
-    performer:  { '@id': `${BASE_URL}/#organization` },
-    location: {
-      '@type': 'MedicalClinic',
-      name:    'NU.V.E.M Medicina',
-      address: {
-        '@type':         'PostalAddress',
-        streetAddress:   'Rua Ceará, 600, Sala 101',
-        addressLocality: 'Belo Horizonte',
-        addressRegion:   'MG',
-        addressCountry:  'BR',
-      },
+    url,
+    ...(pdf && { preparation: `Orientações de preparo: ${BASE_URL}${pdf}` }),
+    relevantSpecialty: 'Gastroenterologic',
+    location:    { '@id': CLINICA_ID },
+    subjectOf: {
+      '@type':   'MedicalWebPage',
+      '@id':     `${url}#webpage`,
+      url,
+      publisher: { '@id': CLINICA_ID },
+      isPartOf:  { '@id': `${BASE_URL}/#website` },
     },
   }
 }
 
-// ─── MedicalSpecialty for each speciality ─────────────────────────────────────
+// ─── Página de especialidade (MedicalWebPage) ─────────────────────────────────
+// MedicalSpecialty é uma enumeração no schema.org, não uma entidade com
+// propriedades: por isso a página é descrita como MedicalWebPage, com a
+// especialidade em `specialty` e a clínica como assunto e publicadora.
 export function especialidadeSchema(esp: typeof ESPECIALIDADES[number]) {
+  const url = `${BASE_URL}/especialidades/${esp.slug}`
+  const especialidade = ESPECIALIDADE_SCHEMA[esp.slug]
   return {
-    '@context': 'https://schema.org',
-    '@type':    'MedicalSpecialty',
-    name:       esp.title,
+    '@context':  'https://schema.org',
+    '@type':     'MedicalWebPage',
+    '@id':       `${url}#webpage`,
+    url,
+    name:        esp.title,
     description: esp.desc,
-    url:        `${BASE_URL}/especialidades/${esp.slug}`,
-    availableService: {
-      '@type':    'MedicalTherapy',
-      name:       esp.title,
-      provider:   { '@id': `${BASE_URL}/#organization` },
-    },
+    ...(especialidade && { specialty: `https://schema.org/${especialidade}` }),
+    about:       { '@id': CLINICA_ID },
+    publisher:   { '@id': CLINICA_ID },
+    isPartOf:    { '@id': `${BASE_URL}/#website` },
   }
 }
 
@@ -201,6 +262,18 @@ function credenciais(r: Registro) {
   ]
 }
 
+/**
+ * Perfis externos que não aparecem como botão na página do profissional, mas
+ * identificam a mesma pessoa para buscadores e IAs.
+ */
+const PERFIS_EXTERNOS: Record<string, string[]> = {
+  'dra-vera-angelo': ['https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte'],
+}
+
+function sameAsDe(p: Profissional): string[] {
+  return [...(p.redes ?? []).map(r => r.href), ...(PERFIS_EXTERNOS[p.slug] ?? [])]
+}
+
 export function profissionalSchema(p: Profissional, opcoes: { foto?: Foto | null; comPagina?: boolean } = {}) {
   const esp = especialidadeDeExibicao(p)
   return {
@@ -213,10 +286,10 @@ export function profissionalSchema(p: Profissional, opcoes: { foto?: Foto | null
     hasOccupation: { '@type': 'Occupation', name: rotuloProfissao(p) },
     hasCredential: credenciais(p.registro),
     knowsAbout: p.areasDeAtuacao,
-    worksFor:   { '@id': `${BASE_URL}/#organization` },
+    worksFor:   { '@id': CLINICA_ID },
     workLocation: {
       '@type': 'MedicalClinic',
-      '@id':   `${BASE_URL}/#organization`,
+      '@id':   CLINICA_ID,
       name:    'NU.V.E.M Medicina',
       address: {
         '@type':         'PostalAddress',
@@ -228,7 +301,7 @@ export function profissionalSchema(p: Profissional, opcoes: { foto?: Foto | null
       },
     },
     ...(opcoes.comPagina && { url: `${BASE_URL}/${p.slug}` }),
-    ...(p.redes && p.redes.length > 0 && { sameAs: p.redes.map(r => r.href) }),
+    ...(sameAsDe(p).length > 0 && { sameAs: sameAsDe(p) }),
     ...(opcoes.foto && { image: `${BASE_URL}${opcoes.foto.src}` }),
   }
 }
@@ -274,7 +347,7 @@ function pessoaOuReferencia(pessoa?: PessoaParaSchema) {
   for (const rqe of pessoa.rqe ?? []) identifier.push({ '@type': 'PropertyValue', name: 'RQE', value: rqe })
 
   return {
-    '@type': 'Physician',
+    '@type': 'Person',
     name:    pessoa.name,
     ...(identifier.length > 0 && { identifier }),
     ...(pessoa.titulacao && { honorificSuffix: pessoa.titulacao }),
@@ -297,7 +370,7 @@ export function postSchema(post: PostParaSchema) {
     dateModified: post.dataRevisao ?? post.datePublished,
     ...(post.image && { image: post.image }),
     isPartOf:  { '@id': `${BASE_URL}/#website` },
-    publisher: { '@id': `${BASE_URL}/#organization` },
+    publisher: { '@id': CLINICA_ID },
     ...(author && { author }),
     ...(reviewedBy && { reviewedBy, lastReviewed: post.dataRevisao }),
     ...(post.citations && post.citations.length > 0 && { citation: post.citations }),
@@ -332,39 +405,7 @@ export function faqSchema(faqs: { pergunta: string; resposta: string | BlocoText
   }
 }
 
-// ─── AggregateRating ──────────────────────────────────────────────────────────
-export const ratingSchema = {
-  '@context':       'https://schema.org',
-  '@type':          'MedicalClinic',
-  '@id':            `${BASE_URL}/#organization`,
-  name:             'NU.V.E.M Medicina',
-  aggregateRating: {
-    '@type':        'AggregateRating',
-    ratingValue:    '5',
-    reviewCount:    '1991',
-    bestRating:     '5',
-    worstRating:    '1',
-  },
-}
-
-// ─── LocalBusiness (for Google Maps / local search) ───────────────────────────
-export const localBusinessSchema = {
-  '@context':    'https://schema.org',
-  '@type':       ['LocalBusiness', 'MedicalClinic'],
-  '@id':         `${BASE_URL}/#local`,
-  name:          'NU.V.E.M Medicina',
-  image:         `${BASE_URL}/images/vera-eliane.jpg`,
-  telephone:     '+55-31-2537-3131',
-  priceRange:    '$$',
-  url:           BASE_URL,
-  address: {
-    '@type':           'PostalAddress',
-    streetAddress:     'Rua Ceará, 600, Sala 101',
-    addressLocality:   'Belo Horizonte',
-    addressRegion:     'MG',
-    postalCode:        '30150-310',
-    addressCountry:    'BR',
-  },
-  hasMap: 'https://goo.gl/maps/BELYyu7yUHd41gdc8',
-  openingHours: ['Mo-Th 07:00-17:30', 'Fr 07:00-16:30'],
-}
+// Sem aggregateRating e sem review: a Res. CFM nº 2.336/2023 não permite usar
+// avaliações de pacientes (Google, Doctoralia) como publicidade, e o markup
+// também não pode trazê-las. O antigo localBusinessSchema (@id /#local) foi
+// incorporado ao organizationSchema, que já é MedicalClinic (LocalBusiness).

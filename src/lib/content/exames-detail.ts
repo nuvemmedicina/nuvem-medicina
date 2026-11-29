@@ -50,6 +50,8 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { pergunta: 'Quanto tempo dura o exame?', resposta: 'A manometria esofágica de alta resolução dura entre 30 e 45 minutos, incluindo o posicionamento do cateter e a realização das deglutições avaliadas.' },
       { pergunta: 'Precisa de sedação ou anestesia?', resposta: 'Não. O exame é realizado sem sedação, em ambiente ambulatorial, com aplicação apenas de um gel anestésico local no nariz para maior conforto.' },
       { pergunta: 'Quando o médico costuma solicitar esse exame?', resposta: 'É indicado em casos de dificuldade para engolir, suspeita de acalasia, refluxo persistente sem resposta ao tratamento, dor torácica sem causa cardíaca e antes de cirurgias antirrefluxo.' },
+      // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
+      { pergunta: 'Onde fazer manometria esofágica em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza manometria esofágica de alta resolução e convencional na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos. Antes do exame, siga as orientações de preparo desta página.' },
     ],
     preparo: [
       'Jejum de 6 horas antes do exame',
@@ -100,6 +102,8 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { pergunta: 'Quanto tempo dura o exame?', resposta: 'O exame dura entre 30 e 45 minutos, incluindo a avaliação da pressão de repouso, contração voluntária e esforço evacuatório.' },
       { pergunta: 'Preciso fazer algum preparo especial?', resposta: 'Sim, recomenda-se um enema de limpeza 1 a 2 horas antes do exame. Não é necessário jejum.' },
       { pergunta: 'Para que serve esse exame?', resposta: 'É usado para investigar incontinência fecal, constipação crônica refratária, distúrbios do assoalho pélvico e suspeita de doença de Hirschsprung.' },
+      // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
+      { pergunta: 'Onde fazer manometria anorretal em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza manometria anorretal na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos. Antes do exame, siga as orientações de preparo desta página.' },
     ],
     espRel: ['motilidade-digestiva', 'fisioterapia-pelvica'],
   },
@@ -134,6 +138,10 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { pergunta: 'É incômodo usar o aparelho por 24 horas?', resposta: 'Pode causar um leve desconforto na garganta nas primeiras horas, mas o gravador é portátil e permite manter as atividades normais do dia a dia durante todo o monitoramento.' },
       { pergunta: 'Preciso ficar internado durante o exame?', resposta: 'Não. O exame é totalmente ambulatorial: o paciente volta para casa com o gravador portátil e retorna à clínica no dia seguinte para a retirada do equipamento.' },
       { pergunta: 'Quando esse exame é indicado?', resposta: 'É indicado em casos de refluxo refratário ao tratamento, sintomas atípicos como tosse crônica e rouquidão, e na avaliação pré e pós-operatória de cirurgia antirrefluxo.' },
+      // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
+      { pergunta: 'Preciso de preparo para a pHmetria?', resposta: 'Sim. É preciso jejum de 4 horas antes da instalação do cateter. Os protetores gástricos (IBPs) e os antiácidos podem precisar ser suspensos antes do exame, conforme orientação do médico solicitante. As orientações completas estão na seção de preparo desta página e no PDF de preparo.' },
+      // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
+      { pergunta: 'Onde fazer pHmetria e impedanciopHmetria em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza pHmetria e impedanciopHmetria esofágica de 24 horas na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos.' },
     ],
     espRel: ['motilidade-digestiva', 'gastroenterologia'],
   },
@@ -160,6 +168,8 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { pergunta: 'Quanto tempo dura o teste respiratório?', resposta: 'A duração varia entre 2 e 3 horas, dependendo do substrato utilizado (glicose, lactulose, lactose ou frutose) e da condição investigada.' },
       { pergunta: 'Quais doenças o teste respiratório consegue detectar?', resposta: 'O exame detecta SIBO (supercrescimento bacteriano no intestino delgado), IMO, intolerância à lactose e frutose, e infecção por H. pylori, entre outras condições.' },
       { pergunta: 'Preciso de algum preparo antes do exame?', resposta: 'Sim. É necessário jejum de 12 horas e uma dieta específica no dia anterior, sem alimentos fermentáveis. O guia completo de preparo está disponível em PDF para download.' },
+      // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
+      { pergunta: 'Onde fazer teste respiratório em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza testes respiratórios para investigação de SIBO, IMO, H. pylori e intolerâncias alimentares na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos.' },
     ],
     espRel: ['gastroenterologia', 'pediatria'],
   },
@@ -191,6 +201,8 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { pergunta: 'Quanto tempo dura o exame?', resposta: 'A avaliação pélvica completa dura entre 40 e 60 minutos.' },
       { pergunta: 'Para quem é indicada essa avaliação?', resposta: 'É indicada para pacientes com incontinência urinária ou fecal, disfunção do assoalho pélvico, constipação obstrutiva e dor pélvica crônica.' },
       { pergunta: 'Preciso de algum preparo especial?', resposta: 'Não. Basta usar roupas confortáveis; não é necessário jejum nem preparo intestinal.' },
+      // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
+      { pergunta: 'Onde fazer avaliação pélvica em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza a avaliação do assoalho pélvico com biofeedback na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte, integrada à fisioterapia pélvica da clínica. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos.' },
     ],
     espRel: ['fisioterapia-pelvica'],
   },
