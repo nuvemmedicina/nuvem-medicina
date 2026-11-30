@@ -43,14 +43,14 @@ export const PREPAROS_EXAMES: PreparoExame[] = [
     id:      'manometria',
     nome:    'Manometria Esofágica',
     emoji:   '🫁',
-    duracao: '30–60 min',
+    duracao: '10–20 min (cerca de 2 h na clínica)',
     itens: [
-      'Jejum de 6 horas antes do exame',
+      'Jejum absoluto (inclusive de água) a partir das 22h da noite anterior',
       'Suspender medicamentos que afetam motilidade (somente com orientação do seu médico)',
       'Usar roupas confortáveis (não precisa de roupa hospitalar)',
       'Trazer o pedido médico e exames anteriores',
     ],
-    aviso: 'Caso use omeprazol ou similar, consulte seu médico antes de suspender.',
+    aviso: 'Omeprazol e similares podem ser mantidos: não interferem neste exame.',
   },
   {
     id:      'manometria-anorretal',

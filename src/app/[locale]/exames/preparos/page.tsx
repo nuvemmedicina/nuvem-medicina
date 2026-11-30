@@ -17,7 +17,7 @@ const PREPAROS = [
     slug:    'manometria-esofagica',
     pdfUrl:  '/pdfs/preparo-manometria-esofagica-v1.pdf',
     itens: [
-      'Jejum de 6 horas antes do exame',
+      'Jejum absoluto (inclusive de água) a partir das 22h da noite anterior ao exame',
       'Suspender medicamentos que afetam motilidade esofágica (com orientação médica)',
       'Usar roupa confortável',
       'Trazer o pedido médico e exames anteriores',
