@@ -119,7 +119,7 @@ export const EXAMES: Exame[] = [
       'Realizada em alta resolução (24 canais) ou pelo método convencional (8 canais), conforme a indicação médica. Equipamentos atualizados com mapeamento da pressão esofágica. Laudos emitidos em clínica com gestão certificada pela norma ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',   text: 'Duração: 30-45 minutos' },
+      { icon: 'Clock',   text: 'Duração: 10 a 20 minutos (cerca de 2 h na clínica)' },
       { icon: 'Shield',  text: 'Certificação ISO 9001, padrão internacional' },
       { icon: 'Check',   text: 'Preparo específico · sem sedação' },
     ],
@@ -136,7 +136,7 @@ export const EXAMES: Exame[] = [
       'Protocolo completo com biofeedback integrado. Equipamentos atualizados e laudos emitidos em clínica com gestão certificada pela norma ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',   text: 'Duração: 30-45 minutos' },
+      { icon: 'Clock',   text: 'Duração: 40 a 60 minutos' },
       { icon: 'Shield',  text: 'Certificação ISO 9001, padrão internacional' },
       { icon: 'Check',   text: 'Preparo com enema · sem sedação' },
     ],

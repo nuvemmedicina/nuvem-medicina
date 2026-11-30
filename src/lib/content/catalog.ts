@@ -90,7 +90,7 @@ const EXAMES_EN: Exame[] = [
       'Performed with high-resolution (24-channel) or conventional (8-channel) manometry, as indicated by the physician. Up-to-date equipment with esophageal pressure mapping. Reports issued at a clinic with management certified under ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',  text: 'Duration: 30-45 minutes' },
+      { icon: 'Clock',  text: 'Duration: 10 to 20 minutes (about 2 h at the clinic)' },
       { icon: 'Shield', text: 'ISO 9001 certification, international standard' },
       { icon: 'Check',  text: 'Specific prep · no sedation' },
     ],
@@ -105,7 +105,7 @@ const EXAMES_EN: Exame[] = [
       'Complete protocol with integrated biofeedback. Up-to-date equipment and reports issued at a clinic with management certified under ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',  text: 'Duration: 30-45 minutes' },
+      { icon: 'Clock',  text: 'Duration: 40 to 60 minutes' },
       { icon: 'Shield', text: 'ISO 9001 certification, international standard' },
       { icon: 'Check',  text: 'Enema prep · no sedation' },
     ],
@@ -164,7 +164,7 @@ const EXAMES_ES: Exame[] = [
       'Realizada en alta resolución (24 canales) o con el método convencional (8 canales), según la indicación médica. Equipos actualizados con mapeo de la presión esofágica. Informes emitidos en una clínica con gestión certificada según la norma ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',  text: 'Duración: 30-45 minutos' },
+      { icon: 'Clock',  text: 'Duración: 10 a 20 minutos (unas 2 h en la clínica)' },
       { icon: 'Shield', text: 'Certificación ISO 9001, estándar internacional' },
       { icon: 'Check',  text: 'Preparación específica · sin sedación' },
     ],
@@ -179,7 +179,7 @@ const EXAMES_ES: Exame[] = [
       'Protocolo completo con biofeedback integrado. Equipos actualizados e informes emitidos en una clínica con gestión certificada según la norma ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',  text: 'Duración: 30-45 minutos' },
+      { icon: 'Clock',  text: 'Duración: 40 a 60 minutos' },
       { icon: 'Shield', text: 'Certificación ISO 9001, estándar internacional' },
       { icon: 'Check',  text: 'Preparación con enema · sin sedación' },
     ],

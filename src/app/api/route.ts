@@ -192,8 +192,8 @@ EXAMES DISPONÍVEIS
 
 MANOMETRIA ESOFÁGICA (alta resolução, 24 canais, ou convencional, 8 canais, conforme indicação médica):
 - Avalia motilidade esofágica, esfíncteres, acalasia, disfagia
-- Duração: 30–60 min | Sem sedação
-- Preparo: jejum 6h, suspender medicamentos de motilidade (com orientação médica), roupa confortável, trazer pedido médico
+- Duração: 10–20 min de exame (cerca de 2 h na clínica) | Sem sedação
+- Preparo: jejum absoluto (inclusive de água) a partir das 22h da noite anterior; crianças, idosos e diabéticos: jejum avaliado caso a caso; suspender medicamentos de motilidade 48 h antes (domperidona, metoclopramida, bromoprida), somente com orientação do médico solicitante; omeprazol e similares podem ser mantidos; roupa confortável; trazer pedido médico
 
 MANOMETRIA ANORRETAL:
 - Avalia função esfincteriana, constipação, incontinência

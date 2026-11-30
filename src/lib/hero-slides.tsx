@@ -80,27 +80,37 @@ const HERO_SLIDES_PT: HeroSlide[] = [
     },
   },
   {
-    id:    'exame-teste-respiratorio',
-    badge: 'Exame não invasivo',
+    // Curso de 12/12/2026. Depois da data, trocar de volta pelo slide do exame
+    // (ver histórico do git: id 'exame-teste-respiratorio').
+    id:    'curso-testes-respiratorios',
+    badge: 'Curso online ao vivo · 12 de dezembro',
     title: (
       <>
-        Testes Respiratórios: Diagnóstico Preciso,{' '}
-        <em className="italic text-teal">Não Invasivo</em>
+        Curso de Testes Respiratórios de{' '}
+        <em className="italic text-teal">H₂, CH₄ e H₂S</em>
       </>
     ),
     description: (
       <>
-        Diagnóstico de SIBO, IMO, intolerâncias alimentares e H. pylori por análise do
-        ar exalado. Protocolo NU.V.E.M detecta H₂, CH₄ e H₂S em um único exame, com
-        tecnologia HealthGo AIR e Dynamed Easy H2, aprovadas pela ANVISA.
+        Uma manhã teórico-prática com a Dra. Vera Ângelo, em parceria com a Health Go,
+        transmitida ao vivo da NU.V.E.M Medicina: preparo, coleta, leitura no
+        equipamento e interpretação do resultado. 12 de dezembro, das 8h às 13h, com
+        gravação disponível por 1 ano e certificado de conclusão.
       </>
     ),
     imagem: {
       src: '/images/teste-respiratorio-1.webp',
-      alt: 'Paciente realizando teste respiratório com equipamento HealthGo AIR',
+      alt: 'Teste respiratório com equipamento HealthGo AIR na NU.V.E.M Medicina',
     },
-    primaryCta:   { label: 'Agendar este Exame', href: WA_AGENDAR['pt-BR'], Icon: Calendar },
-    secondaryCta: { label: 'Saiba mais sobre o exame', href: '/exames/testes-respiratorios' },
+    primaryCta: {
+      label: 'Matricular-se agora',
+      href:  'https://www.nuvemensino.com.br/checkout/testes-respiratorios-h2-ch4-h2s-teorico-pratico',
+      Icon:  GraduationCap,
+    },
+    secondaryCta: {
+      label: 'Ver detalhes do curso',
+      href:  'https://www.nuvemensino.com.br/cursos/testes-respiratorios-h2-ch4-h2s-teorico-pratico',
+    },
   },
 ]
 
@@ -160,27 +170,36 @@ const HERO_SLIDES_EN: HeroSlide[] = [
     },
   },
   {
-    id:    'exame-teste-respiratorio',
-    badge: 'Non-invasive exam',
+    id:    'curso-testes-respiratorios',
+    badge: 'Live online course · December 12',
     title: (
       <>
-        Breath Tests: Precise Diagnosis,{' '}
-        <em className="italic text-teal">Non-Invasive</em>
+        Breath Testing Course:{' '}
+        <em className="italic text-teal">H₂, CH₄ and H₂S</em>
       </>
     ),
     description: (
       <>
-        Diagnosis of SIBO, IMO, food intolerances and H. pylori through exhaled
-        breath analysis. The NU.V.E.M protocol detects H₂, CH₄ and H₂S in a single
-        exam, using ANVISA-approved HealthGo AIR and Dynamed Easy H2 technology.
+        A hands-on morning session with Dr. Vera Ângelo, in partnership with Health
+        Go, streamed live from NU.V.E.M Medicina: patient preparation, sampling,
+        device reading and result interpretation. December 12, 8 a.m. to 1 p.m.
+        (Brasília time), in Portuguese, with a recording available for 1 year and a
+        certificate of completion.
       </>
     ),
     imagem: {
       src: '/images/teste-respiratorio-1.webp',
-      alt: 'Patient undergoing a breath test with HealthGo AIR equipment',
+      alt: 'Breath test with HealthGo AIR equipment at NU.V.E.M Medicina',
     },
-    primaryCta:   { label: 'Book This Exam', href: WA_AGENDAR.en, Icon: Calendar },
-    secondaryCta: { label: 'Learn more about this exam', href: '/exames/testes-respiratorios' },
+    primaryCta: {
+      label: 'Enroll now',
+      href:  'https://www.nuvemensino.com.br/checkout/testes-respiratorios-h2-ch4-h2s-teorico-pratico',
+      Icon:  GraduationCap,
+    },
+    secondaryCta: {
+      label: 'Course details',
+      href:  'https://www.nuvemensino.com.br/cursos/testes-respiratorios-h2-ch4-h2s-teorico-pratico',
+    },
   },
 ]
 
@@ -241,28 +260,36 @@ const HERO_SLIDES_ES: HeroSlide[] = [
     },
   },
   {
-    id:    'exame-teste-respiratorio',
-    badge: 'Examen no invasivo',
+    id:    'curso-testes-respiratorios',
+    badge: 'Curso online en vivo · 12 de diciembre',
     title: (
       <>
-        Pruebas Respiratorias: Diagnóstico Preciso,{' '}
-        <em className="italic text-teal">No Invasivo</em>
+        Curso de Pruebas Respiratorias de{' '}
+        <em className="italic text-teal">H₂, CH₄ y H₂S</em>
       </>
     ),
     description: (
       <>
-        Diagnóstico de SIBO, IMO, intolerancias alimentarias y H. pylori mediante
-        análisis del aire exhalado. El protocolo NU.V.E.M detecta H₂, CH₄ y H₂S en
-        un único examen, con tecnología HealthGo AIR y Dynamed Easy H2, aprobadas
-        por ANVISA.
+        Una mañana teórico-práctica con la Dra. Vera Ângelo, en alianza con Health Go,
+        transmitida en vivo desde NU.V.E.M Medicina: preparación, recolección, lectura
+        en el equipo e interpretación del resultado. 12 de diciembre, de 8 h a 13 h
+        (hora de Brasilia), en portugués, con grabación disponible por 1 año y
+        certificado de finalización.
       </>
     ),
     imagem: {
       src: '/images/teste-respiratorio-1.webp',
-      alt: 'Paciente realizando una prueba respiratoria con equipo HealthGo AIR',
+      alt: 'Prueba respiratoria con equipo HealthGo AIR en NU.V.E.M Medicina',
     },
-    primaryCta:   { label: 'Agendar este Examen', href: WA_AGENDAR.es, Icon: Calendar },
-    secondaryCta: { label: 'Más información del examen', href: '/exames/testes-respiratorios' },
+    primaryCta: {
+      label: 'Inscribirse ahora',
+      href:  'https://www.nuvemensino.com.br/checkout/testes-respiratorios-h2-ch4-h2s-teorico-pratico',
+      Icon:  GraduationCap,
+    },
+    secondaryCta: {
+      label: 'Ver detalles del curso',
+      href:  'https://www.nuvemensino.com.br/cursos/testes-respiratorios-h2-ch4-h2s-teorico-pratico',
+    },
   },
 ]
 

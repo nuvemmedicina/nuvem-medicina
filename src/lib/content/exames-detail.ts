@@ -47,20 +47,20 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: 'O que é a manometria esofágica?', resposta: 'É um exame que mede a pressão e a coordenação dos movimentos musculares do esôfago durante a deglutição, avaliando se os músculos e o esfíncter esofágico inferior funcionam corretamente.' },
       { pergunta: 'A manometria esofágica dói?', resposta: 'Não é um exame doloroso, mas pode causar desconforto leve durante a passagem do cateter fino pelo nariz até o esôfago. A maioria dos pacientes tolera bem o procedimento.' },
-      { pergunta: 'Quanto tempo dura o exame?', resposta: 'A manometria esofágica de alta resolução dura entre 30 e 45 minutos, incluindo o posicionamento do cateter e a realização das deglutições avaliadas.' },
+      { pergunta: 'Quanto tempo dura o exame?', resposta: 'O exame dura de 10 a 20 minutos. Contando a recepção e o preparo, a permanência na clínica é de cerca de 2 horas.' },
       { pergunta: 'Precisa de sedação ou anestesia?', resposta: 'Não. O exame é realizado sem sedação, em ambiente ambulatorial, com aplicação apenas de um gel anestésico local no nariz para maior conforto.' },
       { pergunta: 'Quando o médico costuma solicitar esse exame?', resposta: 'É indicado em casos de dificuldade para engolir, suspeita de acalasia, refluxo persistente sem resposta ao tratamento, dor torácica sem causa cardíaca e antes de cirurgias antirrefluxo.' },
       // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
       { pergunta: 'Onde fazer manometria esofágica em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza manometria esofágica de alta resolução e convencional na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos. Antes do exame, siga as orientações de preparo desta página.' },
     ],
     preparo: [
-      'Jejum de 6 horas antes do exame',
+      'Jejum absoluto (inclusive de água) a partir das 22h da noite anterior ao exame',
       'Suspender medicamentos que afetam motilidade esofágica (consultar médico)',
       'Usar roupa confortável',
       'Comparecer com o pedido médico e exames anteriores',
     ],
     preparoCards: [
-      { section: 'Suspensão de Medicamentos', icon: '💊', badge: '48h antes',        title: 'Procinéticos',           body: 'Suspender Bromoprida e Domperidona. Se houver dor torácica, suspender também Dilacoron, Isordil, Cardizem e Diltiazem; consulte seu médico.' },
+      { section: 'Suspensão de Medicamentos', icon: '💊', badge: '48h antes',        title: 'Procinéticos',           body: 'Suspender Bromoprida, Domperidona e Metoclopramida. Se houver dor torácica, suspender também Dilacoron, Isordil, Cardizem e Diltiazem; consulte seu médico.' },
       { section: 'Suspensão de Medicamentos', icon: '✅', badge: 'Véspera até 22h',   title: 'Medicamentos Permitidos', body: 'IBPs (Omeprazol, Pantoprazol, Lansoprazol), antiácidos simples, Sucrafilm e Lufta Gastro Pro podem ser usados normalmente.', variant: 'permitted' },
       { section: 'Suspensão de Medicamentos', icon: '⚠️',                             title: 'Uso Contínuo',           body: 'Medicamentos para hipertensão, diabetes, coração e pulmão podem ser tomados normalmente com o mínimo de água possível.', variant: 'warning' },
       { section: 'Preparação para o Jejum',   icon: '🍽️', badge: 'A partir das 22h', title: 'Jejum Absoluto',         body: 'Jejum absoluto a partir das 22h da noite anterior ao exame, inclusive água.' },
@@ -99,7 +99,7 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: 'O que é a manometria anorretal?', resposta: 'É um exame que mede a força e a coordenação dos músculos do ânus e do reto, avaliando a função dos esfíncteres durante o repouso e a evacuação.' },
       { pergunta: 'A manometria anorretal dói?', resposta: 'Não é dolorosa, apenas desconfortável durante a introdução de um cateter fino e flexível no canal anal. A maioria dos pacientes relata boa tolerância.' },
-      { pergunta: 'Quanto tempo dura o exame?', resposta: 'O exame dura entre 30 e 45 minutos, incluindo a avaliação da pressão de repouso, contração voluntária e esforço evacuatório.' },
+      { pergunta: 'Quanto tempo dura o exame?', resposta: 'O exame dura entre 40 e 60 minutos, incluindo a avaliação da pressão de repouso, contração voluntária e esforço evacuatório.' },
       { pergunta: 'Preciso fazer algum preparo especial?', resposta: 'Sim, recomenda-se um enema de limpeza 1 a 2 horas antes do exame. Não é necessário jejum.' },
       { pergunta: 'Para que serve esse exame?', resposta: 'É usado para investigar incontinência fecal, constipação crônica refratária, distúrbios do assoalho pélvico e suspeita de doença de Hirschsprung.' },
       // RASCUNHO [APROVAÇÃO DA DRA. VERA]: pergunta nova (SEO/IA, nov/2026). Não publicar sem aprovação.
@@ -223,18 +223,18 @@ const DETAIL_EN: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: 'What is esophageal manometry?', resposta: 'It’s an exam that measures the pressure and coordination of the esophagus’s muscular movements during swallowing, evaluating whether the muscles and lower esophageal sphincter work correctly.' },
       { pergunta: 'Does esophageal manometry hurt?', resposta: 'It’s not a painful exam, but it can cause mild discomfort while the thin catheter passes through the nose into the esophagus. Most patients tolerate the procedure well.' },
-      { pergunta: 'How long does the exam take?', resposta: 'High-resolution esophageal manometry takes between 30 and 45 minutes, including catheter placement and the evaluated swallows.' },
+      { pergunta: 'How long does the exam take?', resposta: 'The exam takes 10 to 20 minutes. Including check-in and preparation, you will spend about 2 hours at the clinic.' },
       { pergunta: 'Do I need sedation or anesthesia?', resposta: 'No. The exam is performed without sedation, in an outpatient setting, with only a local anesthetic gel applied to the nose for comfort.' },
       { pergunta: 'When does a doctor usually order this exam?', resposta: 'It’s indicated for difficulty swallowing, suspected achalasia, persistent reflux unresponsive to treatment, chest pain with no cardiac cause, and before anti-reflux surgery.' },
     ],
     preparo: [
-      '6-hour fasting before the exam',
+      'Absolute fasting (including water) from 10pm the night before the exam',
       'Suspend medications that affect esophageal motility (consult your doctor)',
       'Wear comfortable clothing',
       'Bring your medical referral and previous exams',
     ],
     preparoCards: [
-      { section: 'Medication Suspension', icon: '💊', badge: '48h before',            title: 'Prokinetics',           body: 'Suspend Bromopride and Domperidone. If you have chest pain, also suspend Dilacoron, Isordil, Cardizem and Diltiazem; consult your doctor.' },
+      { section: 'Medication Suspension', icon: '💊', badge: '48h before',            title: 'Prokinetics',           body: 'Suspend Bromopride, Domperidone and Metoclopramide. If you have chest pain, also suspend Dilacoron, Isordil, Cardizem and Diltiazem; consult your doctor.' },
       { section: 'Medication Suspension', icon: '✅', badge: 'Night before, until 10pm', title: 'Allowed Medications', body: 'PPIs (Omeprazole, Pantoprazole, Lansoprazole), simple antacids, Sucralfate and Lufta Gastro Pro can be used normally.', variant: 'permitted' },
       { section: 'Medication Suspension', icon: '⚠️',                                   title: 'Ongoing Use',         body: 'Medications for hypertension, diabetes, heart and lung conditions can be taken normally with the least amount of water possible.', variant: 'warning' },
       { section: 'Fasting Preparation',   icon: '🍽️', badge: 'From 10pm',            title: 'Absolute Fasting',      body: 'Absolute fasting from 10pm the night before the exam, including water.' },
@@ -273,7 +273,7 @@ const DETAIL_EN: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: 'What is anorectal manometry?', resposta: 'It’s an exam that measures the strength and coordination of the anal and rectal muscles, evaluating sphincter function at rest and during evacuation.' },
       { pergunta: 'Does anorectal manometry hurt?', resposta: 'It’s not painful, only uncomfortable during the introduction of a thin, flexible catheter into the anal canal. Most patients report good tolerance.' },
-      { pergunta: 'How long does the exam take?', resposta: 'The exam takes between 30 and 45 minutes, including the assessment of resting pressure, voluntary contraction and evacuation effort.' },
+      { pergunta: 'How long does the exam take?', resposta: 'The exam takes between 40 and 60 minutes, including the assessment of resting pressure, voluntary contraction and evacuation effort.' },
       { pergunta: 'Do I need any special preparation?', resposta: 'Yes, a cleansing enema is recommended 1 to 2 hours before the exam. Fasting is not required.' },
       { pergunta: 'What is this exam used for?', resposta: 'It’s used to investigate fecal incontinence, refractory chronic constipation, pelvic floor disorders and suspected Hirschsprung’s disease.' },
     ],
@@ -387,18 +387,18 @@ const DETAIL_ES: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: '¿Qué es la manometría esofágica?', resposta: 'Es un examen que mide la presión y la coordinación de los movimientos musculares del esófago durante la deglución, evaluando si los músculos y el esfínter esofágico inferior funcionan correctamente.' },
       { pergunta: '¿La manometría esofágica duele?', resposta: 'No es un examen doloroso, pero puede causar molestias leves durante el paso del catéter fino por la nariz hasta el esófago. La mayoría de los pacientes tolera bien el procedimiento.' },
-      { pergunta: '¿Cuánto dura el examen?', resposta: 'La manometría esofágica de alta resolución dura entre 30 y 45 minutos, incluyendo la colocación del catéter y las degluciones evaluadas.' },
+      { pergunta: '¿Cuánto dura el examen?', resposta: 'El examen dura de 10 a 20 minutos. Contando la recepción y la preparación, la permanencia en la clínica es de unas 2 horas.' },
       { pergunta: '¿Necesita sedación o anestesia?', resposta: 'No. El examen se realiza sin sedación, en ambiente ambulatorio, aplicando solo un gel anestésico local en la nariz para mayor comodidad.' },
       { pergunta: '¿Cuándo suele solicitar este examen el médico?', resposta: 'Se indica en casos de dificultad para tragar, sospecha de acalasia, reflujo persistente sin respuesta al tratamiento, dolor torácico sin causa cardíaca y antes de cirugías antirreflujo.' },
     ],
     preparo: [
-      'Ayuno de 6 horas antes del examen',
+      'Ayuno absoluto (incluida el agua) desde las 22h de la noche anterior al examen',
       'Suspender medicamentos que afecten la motilidad esofágica (consultar al médico)',
       'Usar ropa cómoda',
       'Presentarse con la orden médica y exámenes anteriores',
     ],
     preparoCards: [
-      { section: 'Suspensión de Medicamentos', icon: '💊', badge: '48h antes',              title: 'Procinéticos',            body: 'Suspender Bromoprida y Domperidona. Si hay dolor torácico, suspender también Dilacoron, Isordil, Cardizem y Diltiazem; consulte a su médico.' },
+      { section: 'Suspensión de Medicamentos', icon: '💊', badge: '48h antes',              title: 'Procinéticos',            body: 'Suspender Bromoprida, Domperidona y Metoclopramida. Si hay dolor torácico, suspender también Dilacoron, Isordil, Cardizem y Diltiazem; consulte a su médico.' },
       { section: 'Suspensión de Medicamentos', icon: '✅', badge: 'Víspera hasta las 22h',   title: 'Medicamentos Permitidos', body: 'Los IBP (Omeprazol, Pantoprazol, Lansoprazol), antiácidos simples, Sucralfato y Lufta Gastro Pro pueden usarse normalmente.', variant: 'permitted' },
       { section: 'Suspensión de Medicamentos', icon: '⚠️',                                   title: 'Uso Continuo',            body: 'Los medicamentos para hipertensión, diabetes, corazón y pulmón pueden tomarse normalmente con la menor cantidad de agua posible.', variant: 'warning' },
       { section: 'Preparación para el Ayuno',  icon: '🍽️', badge: 'Desde las 22h',          title: 'Ayuno Absoluto',          body: 'Ayuno absoluto desde las 22h de la noche anterior al examen, incluida el agua.' },
@@ -437,7 +437,7 @@ const DETAIL_ES: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: '¿Qué es la manometría anorrectal?', resposta: 'Es un examen que mide la fuerza y la coordinación de los músculos del ano y el recto, evaluando la función de los esfínteres en reposo y durante la evacuación.' },
       { pergunta: '¿La manometría anorrectal duele?', resposta: 'No es dolorosa, solo incómoda durante la introducción de un catéter fino y flexible en el canal anal. La mayoría de los pacientes reporta buena tolerancia.' },
-      { pergunta: '¿Cuánto dura el examen?', resposta: 'El examen dura entre 30 y 45 minutos, incluyendo la evaluación de la presión en reposo, la contracción voluntaria y el esfuerzo evacuatorio.' },
+      { pergunta: '¿Cuánto dura el examen?', resposta: 'El examen dura entre 40 y 60 minutos, incluyendo la evaluación de la presión en reposo, la contracción voluntaria y el esfuerzo evacuatorio.' },
       { pergunta: '¿Necesito alguna preparación especial?', resposta: 'Sí, se recomienda un enema de limpieza 1 a 2 horas antes del examen. No es necesario el ayuno.' },
       { pergunta: '¿Para qué sirve este examen?', resposta: 'Se usa para investigar incontinencia fecal, estreñimiento crónico refractario, trastornos del piso pélvico y sospecha de enfermedad de Hirschsprung.' },
     ],
