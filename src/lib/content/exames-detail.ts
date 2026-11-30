@@ -97,7 +97,7 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: 'O que é a manometria anorretal?', resposta: 'É um exame que mede a força e a coordenação dos músculos do ânus e do reto, avaliando a função dos esfíncteres durante o repouso e a evacuação.' },
       { pergunta: 'A manometria anorretal dói?', resposta: 'Não é dolorosa, apenas desconfortável durante a introdução de um cateter fino e flexível no canal anal. A maioria dos pacientes relata boa tolerância.' },
-      { pergunta: 'Quanto tempo dura o exame?', resposta: 'O exame dura entre 30 e 45 minutos, incluindo a avaliação da pressão de repouso, contração voluntária e esforço evacuatório.' },
+      { pergunta: 'Quanto tempo dura o exame?', resposta: 'O exame dura entre 40 e 60 minutos, incluindo a avaliação da pressão de repouso, contração voluntária e esforço evacuatório.' },
       { pergunta: 'Preciso fazer algum preparo especial?', resposta: 'Sim, recomenda-se um enema de limpeza 1 a 2 horas antes do exame. Não é necessário jejum.' },
       { pergunta: 'Para que serve esse exame?', resposta: 'É usado para investigar incontinência fecal, constipação crônica refratária, distúrbios do assoalho pélvico e suspeita de doença de Hirschsprung.' },
     ],
@@ -261,7 +261,7 @@ const DETAIL_EN: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: 'What is anorectal manometry?', resposta: 'It’s an exam that measures the strength and coordination of the anal and rectal muscles, evaluating sphincter function at rest and during evacuation.' },
       { pergunta: 'Does anorectal manometry hurt?', resposta: 'It’s not painful, only uncomfortable during the introduction of a thin, flexible catheter into the anal canal. Most patients report good tolerance.' },
-      { pergunta: 'How long does the exam take?', resposta: 'The exam takes between 30 and 45 minutes, including the assessment of resting pressure, voluntary contraction and evacuation effort.' },
+      { pergunta: 'How long does the exam take?', resposta: 'The exam takes between 40 and 60 minutes, including the assessment of resting pressure, voluntary contraction and evacuation effort.' },
       { pergunta: 'Do I need any special preparation?', resposta: 'Yes, a cleansing enema is recommended 1 to 2 hours before the exam. Fasting is not required.' },
       { pergunta: 'What is this exam used for?', resposta: 'It’s used to investigate fecal incontinence, refractory chronic constipation, pelvic floor disorders and suspected Hirschsprung’s disease.' },
     ],
@@ -425,7 +425,7 @@ const DETAIL_ES: Record<string, ExameDetailData> = {
     faqs: [
       { pergunta: '¿Qué es la manometría anorrectal?', resposta: 'Es un examen que mide la fuerza y la coordinación de los músculos del ano y el recto, evaluando la función de los esfínteres en reposo y durante la evacuación.' },
       { pergunta: '¿La manometría anorrectal duele?', resposta: 'No es dolorosa, solo incómoda durante la introducción de un catéter fino y flexible en el canal anal. La mayoría de los pacientes reporta buena tolerancia.' },
-      { pergunta: '¿Cuánto dura el examen?', resposta: 'El examen dura entre 30 y 45 minutos, incluyendo la evaluación de la presión en reposo, la contracción voluntaria y el esfuerzo evacuatorio.' },
+      { pergunta: '¿Cuánto dura el examen?', resposta: 'El examen dura entre 40 y 60 minutos, incluyendo la evaluación de la presión en reposo, la contracción voluntaria y el esfuerzo evacuatorio.' },
       { pergunta: '¿Necesito alguna preparación especial?', resposta: 'Sí, se recomienda un enema de limpieza 1 a 2 horas antes del examen. No es necesario el ayuno.' },
       { pergunta: '¿Para qué sirve este examen?', resposta: 'Se usa para investigar incontinencia fecal, estreñimiento crónico refractario, trastornos del piso pélvico y sospecha de enfermedad de Hirschsprung.' },
     ],

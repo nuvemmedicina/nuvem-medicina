@@ -105,7 +105,7 @@ const EXAMES_EN: Exame[] = [
       'Complete protocol with integrated biofeedback. Up-to-date equipment and reports issued at a clinic with management certified under ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',  text: 'Duration: 30-45 minutes' },
+      { icon: 'Clock',  text: 'Duration: 40 to 60 minutes' },
       { icon: 'Shield', text: 'ISO 9001 certification, international standard' },
       { icon: 'Check',  text: 'Enema prep · no sedation' },
     ],
@@ -179,7 +179,7 @@ const EXAMES_ES: Exame[] = [
       'Protocolo completo con biofeedback integrado. Equipos actualizados e informes emitidos en una clínica con gestión certificada según la norma ISO 9001.',
     ],
     info: [
-      { icon: 'Clock',  text: 'Duración: 30-45 minutos' },
+      { icon: 'Clock',  text: 'Duración: 40 a 60 minutos' },
       { icon: 'Shield', text: 'Certificación ISO 9001, estándar internacional' },
       { icon: 'Check',  text: 'Preparación con enema · sin sedación' },
     ],
