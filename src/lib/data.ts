@@ -229,6 +229,9 @@ export const CONTATO = {
   cep:         'CEP 30150-310',
   horario:     'Segunda a quinta, das 7h às 17h30 · Sexta, das 7h às 16h30',
   maps:        'https://goo.gl/maps/BELYyu7yUHd41gdc8',
+  // Perfil da clínica no Google (Perfil da Empresa / Maps), endereço estável pelo
+  // ID do lugar. Usado no sameAs e no hasMap do JSON-LD e no llms.txt.
+  googlePerfil: 'https://maps.google.com/?cid=7531971760716916228',
   instagram:   'https://www.instagram.com/nuvemmedicina/',
   youtube:     'https://www.youtube.com/@NuvemMedicina',
   crmClinica:  'CRM-MG 20532',

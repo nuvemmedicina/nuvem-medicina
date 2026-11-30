@@ -87,13 +87,14 @@ export const organizationSchema = {
     credentialCategory: 'Certification',
   },
   address: ENDERECO,
-  // Mesmos valores das meta tags geo.position / ICBM do layout.
+  // Mesmos valores das meta tags geo.position / ICBM do layout (pino do perfil
+  // da clínica no Google Maps, conferido em 30/11/2026).
   geo: {
     '@type':   'GeoCoordinates',
-    latitude:  '-19.9245',
-    longitude: '-43.9352',
+    latitude:  '-19.926233',
+    longitude: '-43.9270233',
   },
-  hasMap: CONTATO.maps,
+  hasMap: CONTATO.googlePerfil,
   openingHoursSpecification: [
     {
       '@type':   'OpeningHoursSpecification',
@@ -108,13 +109,12 @@ export const organizationSchema = {
       closes:    '16:30',
     },
   ],
-  // TODO [A CONFIRMAR]: URL do perfil da clínica no Google (Maps / Perfil da
-  // Empresa), no formato https://www.google.com/maps/place/... ou ?cid=...
-  // O link curto de hasMap não serve como sameAs. O perfil da Doctoralia é da
-  // Dra. Vera (pessoa), por isso entra no sameAs dela, e não no da clínica.
+  // O perfil da Doctoralia é da Dra. Vera (pessoa), por isso entra no sameAs
+  // dela, e não no da clínica.
   sameAs: [
     CONTATO.instagram,
     CONTATO.youtube,
+    CONTATO.googlePerfil,
   ],
   contactPoint: [
     {

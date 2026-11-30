@@ -123,8 +123,8 @@ export async function generateMetadata({
       'ai-content-type': 'medical-clinic',
       'geo.region':      'BR-MG',
       'geo.placename':   'Belo Horizonte',
-      'geo.position':    '-19.9245;-43.9352',
-      'ICBM':            '-19.9245, -43.9352',
+      'geo.position':    '-19.926233;-43.9270233',
+      'ICBM':            '-19.926233, -43.9270233',
     },
   }
 }
