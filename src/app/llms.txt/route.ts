@@ -34,6 +34,7 @@ const CABECALHO = `# NU.V.E.M Medicina
 - Registro da clínica: CRM-MG 20532
 - Responsável técnica: Dra. Vera Ângelo · CRM-MG 22284 · RQE 10411 · RQE 22736 · Diretora Técnica
 - Site: ${SITE_URL}
+- Google Maps: https://maps.google.com/?cid=7531971760716916228
 - Instagram: https://www.instagram.com/nuvemmedicina/
 - Doctoralia (Dra. Vera Ângelo): https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte
 
