@@ -59,7 +59,7 @@
   },
   "especialidadesPage": {
     "listLabel": "Specialties",
-    "metaTitle": "Medical Specialties",
+    "metaTitle": "Medical Specialties in Belo Horizonte",
     "metaDescription": "Gastroenterology, pelvic physical therapy, halitosis, pediatrics, nephrology and digestive motility in Belo Horizonte. Multidisciplinary ISO 9001 team.",
     "tag": "Medical Specialties",
     "title": "Comprehensive care with <em>diagnostic precision</em>",
@@ -68,7 +68,7 @@
   },
   "examesPage": {
     "listLabel": "Exams",
-    "metaTitle": "Exams & Diagnostics",
+    "metaTitle": "Digestive Motility Exams and Breath Tests in Belo Horizonte",
     "metaDescription": "High-resolution and conventional esophageal manometry, anorectal manometry, pH and impedance-pH monitoring, breath tests and pelvic assessment in Belo Horizonte. Management certified under ISO 9001.",
     "tag": "Exams & Diagnostics",
     "title": "Technical precision, <em>certified</em>",
@@ -134,8 +134,8 @@
     "agendarEsteExame": "Book This Exam"
   },
   "blogPage": {
-    "metaTitle": "Blog · Scientific Content",
-    "metaDescription": "Articles on gastroenterology, digestive health, breath tests, pelvic physical therapy and medical education by the NU.V.E.M team.",
+    "metaTitle": "Blog · Gastroenterology and Digestive Health",
+    "metaDescription": "Articles on gastroenterology, digestive health, breath tests, pelvic physical therapy and medical education, written by the NU.V.E.M Medicina team in Belo Horizonte, Brazil.",
     "tag": "Blog",
     "title": "Specialized <em>scientific</em> content",
     "desc": "Articles produced by the NU.V.E.M team on gastroenterology, digestive health, advanced diagnostics and evidence-based medical education.",
@@ -144,8 +144,8 @@
     "lerArtigo": "Read article →"
   },
   "contatoPage": {
-    "metaTitle": "Contact & Location",
-    "metaDescription": "Get in touch with NU.V.E.M Medicina. Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte – MG, Brazil.",
+    "metaTitle": "Contact & Address · Santa Efigênia, Belo Horizonte",
+    "metaDescription": "NU.V.E.M Medicina: Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte – MG, Brazil. Phone +55 31 2537-3131, WhatsApp +55 31 99726-1029. Monday to Thursday, 7 am–5:30 pm; Friday, 7 am–4:30 pm.",
     "tag": "Contact",
     "titlePrefix": "Talk to",
     "titleEm": "NU.V.E.M",
@@ -166,8 +166,8 @@
     "abrirMaps": "Open in Google Maps"
   },
   "agendarPage": {
-    "metaTitle": "Book an Appointment",
-    "metaDescription": "Book your appointment at NU.V.E.M Medicina. Care in gastroenterology, pelvic physical therapy, halitosis and more.",
+    "metaTitle": "Book an Appointment or Exam in Belo Horizonte",
+    "metaDescription": "Book an appointment or exam at NU.V.E.M Medicina, in Santa Efigênia, Belo Horizonte: gastroenterology, digestive motility, breath tests and pelvic physical therapy.",
     "tag": "Scheduling",
     "titlePrefix": "Book your",
     "titleEm": "appointment",
@@ -263,7 +263,8 @@
   },
   "home": {
     "meta": {
-      "title": "NU.V.E.M Medicina · Gastroenterology and Digestive Motility in Belo Horizonte, Brazil"
+      "title": "NU.V.E.M Medicina · Gastroenterology and Digestive Motility in Belo Horizonte, Brazil",
+      "description": "Gastroenterology and digestive motility clinic in Santa Efigênia, Belo Horizonte, Brazil: esophageal and anorectal manometry, pH and impedance-pH monitoring, breath tests (SIBO, IMO, H. pylori), pelvic assessment and pelvic physical therapy. Management certified under ISO 9001."
     },
     "hero": {
       "prevSlide": "Previous slide",

@@ -6,11 +6,17 @@ import { PageHero }      from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { CtaBanner }     from '@/components/ui/CtaBanner'
 import { CONTATO }       from '@/lib/data'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'Sobre a Clínica de Gastroenterologia em Belo Horizonte'
+const DESCRICAO_PAGINA = 'NU.V.E.M Medicina: clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte. História, missão, valores e gestão certificada pela norma ISO 9001.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/sobre' },
-  title:       'Sobre a Clínica',
-  description: 'Conheça a NU.V.E.M Medicina: história, missão, valores e o diferencial ISO 9001 em Belo Horizonte.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/sobre'),
 }
 
 const PILARES = [
@@ -25,6 +31,7 @@ const PILARES = [
 export default function SobrePage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Sobre a Clínica', path: '/sobre' }]} />
       <PageHero
         tag="A Clínica"
         title={<>Sobre a <em>NU.V.E.M</em> Medicina</>}

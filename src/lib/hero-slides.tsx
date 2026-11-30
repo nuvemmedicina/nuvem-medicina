@@ -27,7 +27,7 @@ const WA_AGENDAR: Record<AppLocale, string> = {
 const HERO_SLIDES_PT: HeroSlide[] = [
   {
     id:    'institucional',
-    badge: 'Belo Horizonte · Santa Efigênia',
+    badge: 'Gastroenterologia e motilidade digestiva em Belo Horizonte',
     title: (
       <>
         Cuidado em{' '}
@@ -117,7 +117,7 @@ const HERO_SLIDES_PT: HeroSlide[] = [
 const HERO_SLIDES_EN: HeroSlide[] = [
   {
     id:    'institucional',
-    badge: 'Belo Horizonte · Santa Efigênia',
+    badge: 'Gastroenterology and digestive motility in Belo Horizonte',
     title: (
       <>
         Care in{' '}
@@ -206,7 +206,7 @@ const HERO_SLIDES_EN: HeroSlide[] = [
 const HERO_SLIDES_ES: HeroSlide[] = [
   {
     id:    'institucional',
-    badge: 'Belo Horizonte · Santa Efigênia',
+    badge: 'Gastroenterología y motilidad digestiva en Belo Horizonte',
     title: (
       <>
         Cuidado en{' '}

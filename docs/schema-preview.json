@@ -1,0 +1,1567 @@
+{
+  "_comoValidar": "Cole cada lista em https://validator.schema.org (aba \"Snippet de código\") ou teste a URL da prévia da Vercel no Teste de Resultados Avançados do Google (https://search.google.com/test/rich-results).",
+  "home (/)": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "@id": "https://www.nuvemmedicina.com.br/#organization",
+      "name": "NU.V.E.M Medicina",
+      "alternateName": "Nuvem Medicina",
+      "url": "https://www.nuvemmedicina.com.br",
+      "logo": "https://www.nuvemmedicina.com.br/images/logo.svg",
+      "image": "https://www.nuvemmedicina.com.br/images/vera-eliane.jpg",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte (MG). Realiza manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria esofágica, testes respiratórios, avaliação pélvica e fisioterapia pélvica. Gestão certificada pela norma ISO 9001.",
+      "telephone": "+55-31-2537-3131",
+      "email": "contato@nuvemmedicina.com.br",
+      "foundingDate": "2018",
+      "taxID": "42.678.705/0001-02",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-MG",
+          "name": "Registro da clínica no CRM-MG",
+          "value": "20532"
+        }
+      ],
+      "medicalSpecialty": [
+        "Gastroenterologic",
+        "Physiotherapy",
+        "Pediatric",
+        "Renal"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica#exame",
+          "name": "Manometria Esofágica",
+          "url": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/manometria-anorretal#exame",
+          "name": "Manometria Anorretal",
+          "url": "https://www.nuvemmedicina.com.br/exames/manometria-anorretal"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/phmetria-impedanciometria#exame",
+          "name": "pHmetria e ImpedanciopHmetria Esofágica",
+          "url": "https://www.nuvemmedicina.com.br/exames/phmetria-impedanciometria"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/testes-respiratorios#exame",
+          "name": "Testes Respiratórios",
+          "url": "https://www.nuvemmedicina.com.br/exames/testes-respiratorios"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/avaliacao-pelvica#exame",
+          "name": "Avaliação Pélvica",
+          "url": "https://www.nuvemmedicina.com.br/exames/avaliacao-pelvica"
+        },
+        {
+          "@type": "PhysicalTherapy",
+          "@id": "https://www.nuvemmedicina.com.br/especialidades/fisioterapia-pelvica#terapia",
+          "name": "Fisioterapia Pélvica",
+          "url": "https://www.nuvemmedicina.com.br/especialidades/fisioterapia-pelvica"
+        }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "ISO 9001",
+        "description": "Certificação de Sistema de Gestão da Qualidade (ABNT NBR ISO 9001:2015)",
+        "credentialCategory": "Certification"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Ceará, 600, Sala 101",
+        "addressNeighborhood": "Santa Efigênia",
+        "addressLocality": "Belo Horizonte",
+        "addressRegion": "MG",
+        "postalCode": "30150-310",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-19.9245",
+        "longitude": "-43.9352"
+      },
+      "hasMap": "https://goo.gl/maps/BELYyu7yUHd41gdc8",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "07:00",
+          "closes": "17:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "16:30"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/nuvemmedicina/",
+        "https://www.youtube.com/@NuvemMedicina"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+55-31-2537-3131",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        },
+        {
+          "@type": "ContactPoint",
+          "name": "WhatsApp",
+          "telephone": "+55-31-99726-1029",
+          "url": "https://wa.me/553197261029",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://www.nuvemmedicina.com.br/#website",
+      "url": "https://www.nuvemmedicina.com.br",
+      "name": "NU.V.E.M Medicina",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Belo Horizonte, com gestão certificada pela norma ISO 9001",
+      "publisher": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-vera-angelo",
+      "name": "Dra. Vera Ângelo",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia · Sócia fundadora e Diretora Técnica e Científica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 22284",
+          "identifier": "22284",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 10411 · Gastroenterologia",
+          "identifier": "10411",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 22736 · Medicina do Trabalho",
+          "identifier": "22736",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "SIBO e IMO",
+        "Testes respiratórios",
+        "Motilidade digestiva",
+        "Distúrbios da interação cérebro-intestino (DGBI)"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-vera-angelo",
+      "sameAs": [
+        "https://www.instagram.com/veraangelo/",
+        "https://www.linkedin.com/in/vera-lucia-angelo-andrade-b545b02a/",
+        "https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte"
+      ]
+    }
+  ],
+  "exame (/exames/manometria-esofagica)": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalProcedure",
+      "@id": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica#exame",
+      "name": "Manometria Esofágica",
+      "description": "Avalia com precisão a motilidade do esôfago e a função do esfíncter esofágico inferior, sendo essencial no diagnóstico de acalasia, disfagia e refluxo gastroesofágico.",
+      "url": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica",
+      "preparation": "Orientações de preparo: https://www.nuvemmedicina.com.br/pdfs/preparo-manometria-esofagica-v1.pdf",
+      "relevantSpecialty": "Gastroenterologic",
+      "location": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "subjectOf": {
+        "@type": "MedicalWebPage",
+        "@id": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica#webpage",
+        "url": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica",
+        "publisher": {
+          "@id": "https://www.nuvemmedicina.com.br/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://www.nuvemmedicina.com.br/#website"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é a manometria esofágica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É um exame que mede a pressão e a coordenação dos movimentos musculares do esôfago durante a deglutição, avaliando se os músculos e o esfíncter esofágico inferior funcionam corretamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A manometria esofágica dói?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é um exame doloroso, mas pode causar desconforto leve durante a passagem do cateter fino pelo nariz até o esôfago. A maioria dos pacientes tolera bem o procedimento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo dura o exame?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A manometria esofágica de alta resolução dura entre 30 e 45 minutos, incluindo o posicionamento do cateter e a realização das deglutições avaliadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Precisa de sedação ou anestesia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O exame é realizado sem sedação, em ambiente ambulatorial, com aplicação apenas de um gel anestésico local no nariz para maior conforto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando o médico costuma solicitar esse exame?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É indicado em casos de dificuldade para engolir, suspeita de acalasia, refluxo persistente sem resposta ao tratamento, dor torácica sem causa cardíaca e antes de cirurgias antirrefluxo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fazer manometria esofágica em Belo Horizonte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A NU.V.E.M Medicina realiza manometria esofágica de alta resolução e convencional na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos. Antes do exame, siga as orientações de preparo desta página."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.nuvemmedicina.com.br"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Exames",
+          "item": "https://www.nuvemmedicina.com.br/exames"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Manometria Esofágica",
+          "item": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "@id": "https://www.nuvemmedicina.com.br/#organization",
+      "name": "NU.V.E.M Medicina",
+      "alternateName": "Nuvem Medicina",
+      "url": "https://www.nuvemmedicina.com.br",
+      "logo": "https://www.nuvemmedicina.com.br/images/logo.svg",
+      "image": "https://www.nuvemmedicina.com.br/images/vera-eliane.jpg",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte (MG). Realiza manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria esofágica, testes respiratórios, avaliação pélvica e fisioterapia pélvica. Gestão certificada pela norma ISO 9001.",
+      "telephone": "+55-31-2537-3131",
+      "email": "contato@nuvemmedicina.com.br",
+      "foundingDate": "2018",
+      "taxID": "42.678.705/0001-02",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-MG",
+          "name": "Registro da clínica no CRM-MG",
+          "value": "20532"
+        }
+      ],
+      "medicalSpecialty": [
+        "Gastroenterologic",
+        "Physiotherapy",
+        "Pediatric",
+        "Renal"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica#exame",
+          "name": "Manometria Esofágica",
+          "url": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/manometria-anorretal#exame",
+          "name": "Manometria Anorretal",
+          "url": "https://www.nuvemmedicina.com.br/exames/manometria-anorretal"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/phmetria-impedanciometria#exame",
+          "name": "pHmetria e ImpedanciopHmetria Esofágica",
+          "url": "https://www.nuvemmedicina.com.br/exames/phmetria-impedanciometria"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/testes-respiratorios#exame",
+          "name": "Testes Respiratórios",
+          "url": "https://www.nuvemmedicina.com.br/exames/testes-respiratorios"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/avaliacao-pelvica#exame",
+          "name": "Avaliação Pélvica",
+          "url": "https://www.nuvemmedicina.com.br/exames/avaliacao-pelvica"
+        },
+        {
+          "@type": "PhysicalTherapy",
+          "@id": "https://www.nuvemmedicina.com.br/especialidades/fisioterapia-pelvica#terapia",
+          "name": "Fisioterapia Pélvica",
+          "url": "https://www.nuvemmedicina.com.br/especialidades/fisioterapia-pelvica"
+        }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "ISO 9001",
+        "description": "Certificação de Sistema de Gestão da Qualidade (ABNT NBR ISO 9001:2015)",
+        "credentialCategory": "Certification"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Ceará, 600, Sala 101",
+        "addressNeighborhood": "Santa Efigênia",
+        "addressLocality": "Belo Horizonte",
+        "addressRegion": "MG",
+        "postalCode": "30150-310",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-19.9245",
+        "longitude": "-43.9352"
+      },
+      "hasMap": "https://goo.gl/maps/BELYyu7yUHd41gdc8",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "07:00",
+          "closes": "17:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "16:30"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/nuvemmedicina/",
+        "https://www.youtube.com/@NuvemMedicina"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+55-31-2537-3131",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        },
+        {
+          "@type": "ContactPoint",
+          "name": "WhatsApp",
+          "telephone": "+55-31-99726-1029",
+          "url": "https://wa.me/553197261029",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://www.nuvemmedicina.com.br/#website",
+      "url": "https://www.nuvemmedicina.com.br",
+      "name": "NU.V.E.M Medicina",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Belo Horizonte, com gestão certificada pela norma ISO 9001",
+      "publisher": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-vera-angelo",
+      "name": "Dra. Vera Ângelo",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia · Sócia fundadora e Diretora Técnica e Científica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 22284",
+          "identifier": "22284",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 10411 · Gastroenterologia",
+          "identifier": "10411",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 22736 · Medicina do Trabalho",
+          "identifier": "22736",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "SIBO e IMO",
+        "Testes respiratórios",
+        "Motilidade digestiva",
+        "Distúrbios da interação cérebro-intestino (DGBI)"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-vera-angelo",
+      "sameAs": [
+        "https://www.instagram.com/veraangelo/",
+        "https://www.linkedin.com/in/vera-lucia-angelo-andrade-b545b02a/",
+        "https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte"
+      ]
+    }
+  ],
+  "equipe (/equipe)": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-vera-angelo",
+      "name": "Dra. Vera Ângelo",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia · Sócia fundadora e Diretora Técnica e Científica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 22284",
+          "identifier": "22284",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 10411 · Gastroenterologia",
+          "identifier": "10411",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 22736 · Medicina do Trabalho",
+          "identifier": "22736",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "SIBO e IMO",
+        "Testes respiratórios",
+        "Motilidade digestiva",
+        "Distúrbios da interação cérebro-intestino (DGBI)"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-vera-angelo",
+      "sameAs": [
+        "https://www.instagram.com/veraangelo/",
+        "https://www.linkedin.com/in/vera-lucia-angelo-andrade-b545b02a/",
+        "https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-eliane-basques",
+      "name": "Dra. Eliane Basques",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Cirurgia Pediátrica · Cofundadora e Diretora Técnica Substituta",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 27601",
+          "identifier": "27601",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 9324 · Cirurgia Pediátrica",
+          "identifier": "9324",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 70957 · Cirurgia Geral",
+          "identifier": "70957",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Manometria anorretal",
+        "Assoalho pélvico",
+        "Casos interdisciplinares"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-eliane-basques"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-raissa-dalat",
+      "name": "Dra. Raissa Dalat",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Cirurgia Pediátrica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 78824",
+          "identifier": "78824",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 61983 · Cirurgia Pediátrica",
+          "identifier": "61983",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Cirurgia pediátrica geral",
+        "Coloproctologia infantil"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-raissa-dalat"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-anna-karoline",
+      "name": "Dra. Anna Karoline Rocha",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Fisioterapeuta com atuação em fisioterapia pélvica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Fisioterapeuta"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "Crefito 4/270579-F",
+          "identifier": "4/270579-F",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Fisioterapia e Terapia Ocupacional da 4ª Região",
+            "alternateName": "Crefito-4"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Assoalho pélvico",
+        "Biofeedback eletromiográfico"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-anna-karoline"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dr-gabriel-fernandes-filho",
+      "name": "Dr. Gabriel de Souza Fernandes Filho",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Médico especialista em Gastroenterologia",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médico"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 81843",
+          "identifier": "81843",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 54179 · Clínica Médica",
+          "identifier": "54179",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 61806 · Gastroenterologia",
+          "identifier": "61806",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Manometria esofágica",
+        "pHmetria e impedanciopHmetria"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dr-gabriel-fernandes-filho"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-amanda-araujo",
+      "name": "Dra. Amanda Araújo",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 86343",
+          "identifier": "86343",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 58941 · Clínica Médica",
+          "identifier": "58941",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 66655 · Gastroenterologia",
+          "identifier": "66655",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Motilidade digestiva",
+        "Disfagia",
+        "Refluxo",
+        "Acalasia"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-amanda-araujo"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-danielle-martins",
+      "name": "Dra. Danielle Martins",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 72935",
+          "identifier": "72935",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 55612 · Clínica Médica",
+          "identifier": "55612",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 60835 · Gastroenterologia",
+          "identifier": "60835",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Gastroenterologia clínica"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-danielle-martins"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-claudia-utsch",
+      "name": "Dra. Claudia Utsch",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 47651",
+          "identifier": "47651",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 51470 · Gastroenterologia",
+          "identifier": "51470",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 51471 · Endoscopia",
+          "identifier": "51471",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Gastroenterologia clínica"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-claudia-utsch"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-camilla-mendes",
+      "name": "Dra. Camilla Mendes",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Clínica Médica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 61518",
+          "identifier": "61518",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 48369 · Clínica Médica",
+          "identifier": "48369",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 69179 · Hepatologia, área de atuação",
+          "identifier": "69179",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Clínica médica",
+        "Hepatologia"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-camilla-mendes"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-mariana-fernandes",
+      "name": "Dra. Mariana Fernandes",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Pediatria",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 65936",
+          "identifier": "65936",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 41542 · Medicina de Família e Comunidade",
+          "identifier": "41542",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 54139 · Pediatria",
+          "identifier": "54139",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Pediatria",
+        "Puericultura",
+        "Mudança de hábitos na infância"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-mariana-fernandes"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-adrianna-buzatti-viana",
+      "name": "Dra. Adrianna Buzatti Viana",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Cirurgia Pediátrica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 71689",
+          "identifier": "71689",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 44101 · Cirurgia Geral",
+          "identifier": "44101",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 59942 · Cirurgia Pediátrica",
+          "identifier": "59942",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Cirurgia pediátrica"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-adrianna-buzatti-viana"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-luiza-auarek",
+      "name": "Dra. Luiza Auarek",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Nefrologia",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 81521",
+          "identifier": "81521",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 54226 · Clínica Médica",
+          "identifier": "54226",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 62607 · Nefrologia",
+          "identifier": "62607",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Nefrologia"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-luiza-auarek"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.nuvemmedicina.com.br"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipe",
+          "item": "https://www.nuvemmedicina.com.br/equipe"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "@id": "https://www.nuvemmedicina.com.br/#organization",
+      "name": "NU.V.E.M Medicina",
+      "alternateName": "Nuvem Medicina",
+      "url": "https://www.nuvemmedicina.com.br",
+      "logo": "https://www.nuvemmedicina.com.br/images/logo.svg",
+      "image": "https://www.nuvemmedicina.com.br/images/vera-eliane.jpg",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte (MG). Realiza manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria esofágica, testes respiratórios, avaliação pélvica e fisioterapia pélvica. Gestão certificada pela norma ISO 9001.",
+      "telephone": "+55-31-2537-3131",
+      "email": "contato@nuvemmedicina.com.br",
+      "foundingDate": "2018",
+      "taxID": "42.678.705/0001-02",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "CRM-MG",
+          "name": "Registro da clínica no CRM-MG",
+          "value": "20532"
+        }
+      ],
+      "medicalSpecialty": [
+        "Gastroenterologic",
+        "Physiotherapy",
+        "Pediatric",
+        "Renal"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica#exame",
+          "name": "Manometria Esofágica",
+          "url": "https://www.nuvemmedicina.com.br/exames/manometria-esofagica"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/manometria-anorretal#exame",
+          "name": "Manometria Anorretal",
+          "url": "https://www.nuvemmedicina.com.br/exames/manometria-anorretal"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/phmetria-impedanciometria#exame",
+          "name": "pHmetria e ImpedanciopHmetria Esofágica",
+          "url": "https://www.nuvemmedicina.com.br/exames/phmetria-impedanciometria"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/testes-respiratorios#exame",
+          "name": "Testes Respiratórios",
+          "url": "https://www.nuvemmedicina.com.br/exames/testes-respiratorios"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://www.nuvemmedicina.com.br/exames/avaliacao-pelvica#exame",
+          "name": "Avaliação Pélvica",
+          "url": "https://www.nuvemmedicina.com.br/exames/avaliacao-pelvica"
+        },
+        {
+          "@type": "PhysicalTherapy",
+          "@id": "https://www.nuvemmedicina.com.br/especialidades/fisioterapia-pelvica#terapia",
+          "name": "Fisioterapia Pélvica",
+          "url": "https://www.nuvemmedicina.com.br/especialidades/fisioterapia-pelvica"
+        }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "ISO 9001",
+        "description": "Certificação de Sistema de Gestão da Qualidade (ABNT NBR ISO 9001:2015)",
+        "credentialCategory": "Certification"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Ceará, 600, Sala 101",
+        "addressNeighborhood": "Santa Efigênia",
+        "addressLocality": "Belo Horizonte",
+        "addressRegion": "MG",
+        "postalCode": "30150-310",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-19.9245",
+        "longitude": "-43.9352"
+      },
+      "hasMap": "https://goo.gl/maps/BELYyu7yUHd41gdc8",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "07:00",
+          "closes": "17:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "16:30"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/nuvemmedicina/",
+        "https://www.youtube.com/@NuvemMedicina"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+55-31-2537-3131",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        },
+        {
+          "@type": "ContactPoint",
+          "name": "WhatsApp",
+          "telephone": "+55-31-99726-1029",
+          "url": "https://wa.me/553197261029",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://www.nuvemmedicina.com.br/#website",
+      "url": "https://www.nuvemmedicina.com.br",
+      "name": "NU.V.E.M Medicina",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Belo Horizonte, com gestão certificada pela norma ISO 9001",
+      "publisher": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://www.nuvemmedicina.com.br/#dra-vera-angelo",
+      "name": "Dra. Vera Ângelo",
+      "honorificPrefix": "Dra.",
+      "jobTitle": "Médica especialista em Gastroenterologia · Sócia fundadora e Diretora Técnica e Científica",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Médica"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro profissional",
+          "name": "CRM-MG 22284",
+          "identifier": "22284",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 10411 · Gastroenterologia",
+          "identifier": "10411",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Registro de Qualificação de Especialista (RQE)",
+          "name": "RQE 22736 · Medicina do Trabalho",
+          "identifier": "22736",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Conselho Regional de Medicina do Estado de Minas Gerais",
+            "alternateName": "CRM-MG"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "SIBO e IMO",
+        "Testes respiratórios",
+        "Motilidade digestiva",
+        "Distúrbios da interação cérebro-intestino (DGBI)"
+      ],
+      "worksFor": {
+        "@id": "https://www.nuvemmedicina.com.br/#organization"
+      },
+      "workLocation": {
+        "@type": "MedicalClinic",
+        "@id": "https://www.nuvemmedicina.com.br/#organization",
+        "name": "NU.V.E.M Medicina",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Ceará, 600, Sala 101",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-310",
+          "addressCountry": "BR"
+        }
+      },
+      "url": "https://www.nuvemmedicina.com.br/dra-vera-angelo",
+      "sameAs": [
+        "https://www.instagram.com/veraangelo/",
+        "https://www.linkedin.com/in/vera-lucia-angelo-andrade-b545b02a/",
+        "https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte"
+      ]
+    }
+  ]
+}

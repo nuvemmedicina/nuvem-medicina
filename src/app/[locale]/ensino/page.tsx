@@ -6,11 +6,17 @@ import { PageHero }       from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { CursosSection }  from '@/components/sections/CursosSection'
 import { renderRich } from '@/lib/rich'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'NU.V.E.M Ensino · Cursos em Gastroenterologia em Belo Horizonte'
+const DESCRICAO_PAGINA = 'Cursos e treinamentos práticos para profissionais de saúde em gastroenterologia, motilidade digestiva, testes respiratórios e saúde pélvica, na NU.V.E.M, em Belo Horizonte.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/ensino' },
-  title:       'NU.V.E.M Ensino · Formação Médica Especializada',
-  description: 'Centro de formação profissional com metodologia hands-on, certificação ISO 9001 e treinamento baseado em casos reais da Clínica NU.V.E.M.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/ensino'),
 }
 
 const TRILHAS = [
@@ -55,6 +61,7 @@ const INSTRUTORES = [
 export default function EnsinoPage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'NU.V.E.M Ensino', path: '/ensino' }]} />
       <PageHero
         tag="NU.V.E.M Ensino"
         title={<>A Elevação da <em>Prática Clínica</em></>}

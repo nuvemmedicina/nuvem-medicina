@@ -21,6 +21,7 @@ import { PhotoCarousel } from '@/components/ui/PhotoCarousel'
 import { JsonLd } from '@/components/ui/JsonLd'
 import { examSchema, faqSchema, breadcrumbSchema } from '@/lib/schema'
 import { SITE_URL } from '@/lib/site'
+import { EM_BH } from '@/lib/seo-local'
 
 const BASE_URL = SITE_URL
 
@@ -49,6 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: desc,
     alternates:  localizedAlternates(`/exames/${slug}`, locale),
     openGraph: {
+      url:         localizedAlternates(`/exames/${slug}`, locale).canonical,
       title:       `${title} | NU.V.E.M Medicina`,
       description: desc,
       locale:      OG_LOCALE[l],
@@ -110,7 +112,7 @@ export default async function ExameSlugPage({ params }: Props) {
               <div>
                 <p className="sec-tag">{t('heroTag')}</p>
                 <h1 className="sec-title" style={{ fontSize: 'clamp(2.4rem, 4vw, 3.6rem)' }}>
-                  <em>{exame.title}</em>
+                  <em>{exame.title}</em><span className="sr-only">{EM_BH[locale]}</span>
                 </h1>
                 <p className="text-[1rem] font-light text-steel/60 leading-[1.85] max-w-xl mt-4">{exame.subtitle}</p>
                 <div className="mt-8">
@@ -128,7 +130,7 @@ export default async function ExameSlugPage({ params }: Props) {
           </div>
         </div>
       ) : (
-        <PageHero tag={t('heroTag')} title={<em>{exame.title}</em>} desc={exame.subtitle}>
+        <PageHero tag={t('heroTag')} title={<><em>{exame.title}</em><span className="sr-only">{EM_BH[locale]}</span></>} desc={exame.subtitle}>
           <Breadcrumb crumbs={[
             { label: tList('listLabel'), href: '/exames' },
             { label: exame.title },

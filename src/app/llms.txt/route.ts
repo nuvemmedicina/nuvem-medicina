@@ -1,100 +1,95 @@
 import { getAllPosts } from '@/lib/sanity/queries'
 import { SITE_URL } from '@/lib/site'
+import { EXAMES } from '@/lib/data'
+import { ORDEM_EQUIPE, PROFISSIONAIS } from '@/lib/profissionais'
+import { especialidadeDeExibicao, formatarRegistro, nomeCompleto } from '@/lib/profissionais-texto'
+import { temPaginaPublica } from '@/lib/profissionais-publicacao'
 
 export const revalidate = 3600
 
 /**
- * Conteúdo institucional fixo: igual ao antigo public/llms.txt, mantido aqui
- * como texto porque não vem do Sanity. A seção de artigos do blog, mais
- * abaixo, é a única parte gerada dinamicamente: sem isso, a lista de artigos
- * saía de sincronia toda vez que um post novo era publicado.
+ * /llms.txt: resumo factual da clínica para buscadores e assistentes de IA.
+ *
+ * Regras (Res. CFM nº 2.336/2023): texto neutro, sem adjetivos promocionais,
+ * sem avaliações de pacientes, sem preços e sem promessa de resultado. A
+ * equipe sai de src/lib/profissionais.ts, a mesma fonte das páginas do site:
+ * "especialista" só aparece quando há RQE daquela especialidade.
+ *
+ * Fica como rota (e não como public/llms.txt) porque a lista da equipe e a
+ * dos artigos do blog são geradas: assim não saem de sincronia com o site.
  */
-const CONTEUDO_INSTITUCIONAL = `# NU.V.E.M Medicina
+const URL = (path: string) => `${SITE_URL}${path}`
 
-> Clínica de gastroenterologia e motilidade digestiva, exames diagnósticos e ensino médico em Belo Horizonte, Minas Gerais, Brasil. Gestão certificada pela norma ISO 9001.
+const CABECALHO = `# NU.V.E.M Medicina
 
-## Sobre a NU.V.E.M Medicina
+> Clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte (MG), Brasil. Realiza exames de motilidade digestiva (manometria esofágica, manometria anorretal, pHmetria e impedanciopHmetria esofágica), testes respiratórios, avaliação pélvica e fisioterapia pélvica. Gestão certificada pela norma ABNT NBR ISO 9001:2015.
 
-A NU.V.E.M Medicina é um ecossistema completo de saúde digestiva localizado no bairro Santa Efigênia, Belo Horizonte – MG. Integra clínica especializada (diagnóstico e cuidado) e centro de formação profissional (NU.V.E.M Ensino), com certificação pela norma ISO 9001 em gastroenterologia.
+## Dados da clínica
 
-**Responsável Técnica:** Dra. Vera Ângelo · Gastroenterologista | CRM-MG 22284 | RQE 10411 | RQE 22736
-**CRM da Clínica:** CRM-MG 20532
-**CNPJ:** 42.678.705/0001-02
-**Endereço:** Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte – MG, CEP 30150-310
-**Telefone:** (31) 2537-3131
-**WhatsApp:** (31) 99726-1029
-**Site:** https://www.nuvemmedicina.com.br
-**Instagram:** @NuvemMedicina | @NuvemEnsino
+- Nome: NU.V.E.M Medicina
+- Endereço: Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte – MG, CEP 30150-310
+- Telefone: (31) 2537-3131
+- WhatsApp: (31) 99726-1029 (https://wa.me/553197261029)
+- Horário: segunda a quinta, 7h–17h30; sexta, 7h–16h30
+- Registro da clínica: CRM-MG 20532
+- Responsável técnica: Dra. Vera Ângelo · CRM-MG 22284 · RQE 10411 · RQE 22736 · Diretora Técnica
+- Site: ${SITE_URL}
+- Instagram: https://www.instagram.com/nuvemmedicina/
+- Doctoralia (Dra. Vera Ângelo): https://www.doctoralia.com.br/vera-angelo-andrade/gastroenterologista/belo-horizonte
 
-## Especialidades Médicas
+## Exames que a clínica realiza
 
-- **Gastroenterologia:** Distúrbios da interação cérebro-intestino (DGBI), SIBO, IMO, disbiose intestinal, H. pylori, intolerâncias alimentares, equilíbrio da microbiota
-- **Motilidade Digestiva:** Distúrbios esofágicos, acalasia, disfagia, refluxo gastroesofágico refratário
-- **Fisioterapia Pélvica:** Disfunções do assoalho pélvico, incontinência urinária e fecal, biofeedback eletromiográfico
-- **Halitose:** Investigação das causas digestivas do mau hálito na consulta de gastroenterologia. A clínica não realiza halimetria nem sialometria.
-- **Pediatria:** Saúde digestiva infantil, intolerâncias, H. pylori não invasivo
-- **Nefrologia:** Doenças renais, litíase, interface GI-renal
+${EXAMES.map(ex => `- [${ex.title}](${URL(`/exames/${ex.id}`)}): ${ex.subtitle}`).join('\n')}
+- Testes respiratórios disponíveis: SIBO e IMO (H₂, CH₄ e H₂S), H. pylori e intolerâncias alimentares (lactose e frutose).
+- [Fisioterapia pélvica](${URL('/especialidades/fisioterapia-pelvica')}): reabilitação do assoalho pélvico com biofeedback.
 
-## Exames e Diagnósticos
+## Exames que a clínica NÃO realiza
 
-### Testes Respiratórios
-- **H₂/CH₄/H₂S (SIBO/IMO):** Diagnóstico de supercrescimento bacteriano e de metanogênicos sem coleta de sangue. Preparo: jejum 12h, dieta restritiva dia anterior, sem antibióticos 4 semanas.
-- **H. pylori (Ureia marcada):** Diagnóstico não invasivo. Preparo: jejum 4h, sem antibióticos 4 semanas, IBP 2 semanas (com médico).
-- **Lactose e Frutose:** Diagnóstico de intolerâncias. Preparo: jejum 12h, evitar fibras fermentáveis dia anterior.
+Endoscopia, colonoscopia, ultrassom, halimetria e sialometria. A consulta de gastroenterologia pode investigar causas digestivas do mau hálito (halitose), sem halimetria nem sialometria.
 
-### Manometria
-- **Esofágica (alta resolução, 24 canais, ou convencional, 8 canais):** Avaliação da motilidade do esôfago. Diagnóstico de acalasia, disfagia, refluxo. Preparo: jejum 6h.
-- **Anorretal:** Avaliação funcional do assoalho pélvico. Preparo: enema 2h antes conforme orientação.
+## Áreas de atendimento
 
-### pHmetria e ImpedanciopHmetria Esofágica (24h)
-- Monitoramento ambulatorial 24h de refluxo ácido e não-ácido. Preparo: suspender IBP 7 dias (com médico), jejum 4h antes da instalação.
+- Gastroenterologia: distúrbios da interação cérebro-intestino (DGBI), SIBO, IMO, H. pylori, intolerâncias alimentares
+- Motilidade digestiva: disfagia, acalasia, refluxo gastroesofágico
+- Fisioterapia pélvica: incontinência urinária e fecal, constipação, disfunções do assoalho pélvico
+- Halitose: investigação das causas digestivas na consulta de gastroenterologia
+- Pediatria: saúde digestiva infantil
+- Nefrologia: doenças renais
 
-### Avaliação Pélvica
-- Biofeedback eletromiográfico para disfunções do assoalho pélvico. Sem jejum necessário.
+## Preparo para os exames
 
-## Diferenciais e Certificações
+As orientações de preparo de cada exame estão em ${URL('/exames/preparos')}. Medicamentos de uso contínuo: conforme orientação do médico solicitante.`
 
-- **ISO 9001:** Certificação de gestão da qualidade em gastroenterologia em Belo Horizonte. Auditoria externa periódica. Processos clínicos padronizados.
-- **1.991 avaliações Google:** Nota máxima ★★★★★
-- **Equipe multidisciplinar:** Gastroenterologistas, fisioterapeuta pélvica, pediatra, nefrologista
-- **Tecnologia diagnóstica:** Equipamentos atualizados para manometria AR, pHmetria e testes respiratórios
+const PAGINAS = `## Páginas principais
 
-## NU.V.E.M Ensino
+- [Início](${SITE_URL})
+- [Sobre a clínica](${URL('/sobre')})
+- [Equipe](${URL('/equipe')})
+- [Especialidades](${URL('/especialidades')})
+- [Exames](${URL('/exames')})
+- [Preparos para exames](${URL('/exames/preparos')})
+- [Convênios aceitos](${URL('/convenios-medicos')})
+- [Gestão da qualidade ISO 9001](${URL('/gestao-da-qualidade')})
+- [Agendar](${URL('/agendar')})
+- [Contato](${URL('/contato')})
+- [Blog](${URL('/blog')})
+- [NU.V.E.M Ensino](${URL('/ensino')})`
 
-Centro de formação profissional para médicos, fisioterapeutas e especialistas.
+const RODAPE = `## Aviso
 
-- **Aperfeiçoamento Teórico:** ~R$ 450. Atualização em protocolos baseados em evidências. Presencial ou online.
-- **Treinamento Hands-On:** R$ 2.200–5.000. Imersão presencial com equipamentos atualizados. Certificação ISO 9001 incluída.
-- **Trilhas:** Gastroenterologia & Motilidade | Saúde Pélvica & Pediatria | Diagnóstico de Halitose
-- **Portal:** https://cursos.nuvemensino.com.br
+As informações deste site têm caráter informativo e educacional, conforme a Res. CFM nº 2.336/2023, e não substituem a consulta médica. Convênios aceitos variam por profissional e por exame: ver ${URL('/convenios-medicos')}.`
 
-## Páginas do Site
-
-- [Início](https://www.nuvemmedicina.com.br)
-- [Sobre a Clínica](https://www.nuvemmedicina.com.br/sobre)
-- [Equipe](https://www.nuvemmedicina.com.br/equipe)
-- [Gestão da Qualidade ISO 9001](https://www.nuvemmedicina.com.br/gestao-da-qualidade)
-- [Especialidades](https://www.nuvemmedicina.com.br/especialidades)
-- [Exames e Diagnósticos](https://www.nuvemmedicina.com.br/exames)
-- [Preparos para Exames](https://www.nuvemmedicina.com.br/exames/preparos)
-- [NU.V.E.M Ensino](https://www.nuvemmedicina.com.br/ensino)
-- [Álbum da Saúde (app infantil)](https://www.nuvemmedicina.com.br/album-da-saude)
-- [Convênios](https://www.nuvemmedicina.com.br/convenios-medicos)
-- [Agendar Consulta](https://www.nuvemmedicina.com.br/agendar)
-- [Contato](https://www.nuvemmedicina.com.br/contato)
-- [Blog](https://www.nuvemmedicina.com.br/blog)`
-
-const RODAPE = `## Informações para Agendamento
-
-- **WhatsApp:** https://wa.me/553197261029
-- **Telefone:** (31) 2537-3131
-- **Horário:** Segunda a quinta, das 7h às 17h30 · Sexta, das 7h às 16h30
-- **Convênios:** dependem do profissional e do exame; lista por profissional em https://www.nuvemmedicina.com.br/convenios-medicos. Exames por convênio, pela Unimed (Unipart, Unimax, Uniplan): pHmetria esofágica, manometria esofágica convencional e manometria anorretal; os demais exames são particulares.
-- **Particular:** aceito com emissão de recibo para reembolso
-
-## Aviso Legal
-
-As informações neste site têm caráter informativo e educacional, em conformidade com as normas do Conselho Federal de Medicina (Res. CFM nº 2.336/2023). Não substituem consulta médica profissional.`
+async function secaoEquipe() {
+  const porChave = new Map(PROFISSIONAIS.map(p => [p.slugAnamnese, p]))
+  const ordenados = ORDEM_EQUIPE.map(c => porChave.get(c)).filter(p => p !== undefined)
+  const linhas = await Promise.all(ordenados.map(async p => {
+    const partes = [nomeCompleto(p), especialidadeDeExibicao(p).descricao, formatarRegistro(p.registro)]
+    if (p.cargo) partes.push(p.cargo)
+    const linha = partes.join(' · ')
+    return (await temPaginaPublica(p)) ? `- [${linha}](${URL(`/${p.slug}`)})` : `- ${linha}`
+  }))
+  return `## Equipe\n\n${linhas.join('\n')}`
+}
 
 function linhaDoArtigo(titulo: string, slug: string, descricao?: string) {
   const desc = (descricao ?? '').trim().replace(/\s+/g, ' ')
@@ -108,7 +103,7 @@ export async function GET() {
     const posts = await getAllPosts()
     if (posts.length > 0) {
       const linhas = posts.map(p => linhaDoArtigo(p.title, p.slug.current, p.respostaDireta ?? p.excerpt))
-      secaoArtigos = `\n\n## Artigos do Blog\n\n${linhas.join('\n')}`
+      secaoArtigos = `\n\n## Artigos do blog\n\n${linhas.join('\n')}`
     }
   } catch {
     // Sanity indisponível no momento da requisição: serve o restante do
@@ -116,7 +111,7 @@ export async function GET() {
     secaoArtigos = ''
   }
 
-  const corpo = `${CONTEUDO_INSTITUCIONAL}${secaoArtigos}\n\n${RODAPE}\n`
+  const corpo = `${CABECALHO}\n\n${await secaoEquipe()}\n\n${PAGINAS}${secaoArtigos}\n\n${RODAPE}\n`
 
   return new Response(corpo, {
     headers: { 'Content-Type': 'text/plain; charset=utf-8' },

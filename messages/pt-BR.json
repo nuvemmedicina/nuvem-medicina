@@ -59,7 +59,7 @@
   },
   "especialidadesPage": {
     "listLabel": "Especialidades",
-    "metaTitle": "Especialidades Médicas",
+    "metaTitle": "Especialidades Médicas em Belo Horizonte",
     "metaDescription": "Gastroenterologia, fisioterapia pélvica, halitose, pediatria, nefrologia e motilidade digestiva em Belo Horizonte. Equipe multidisciplinar ISO 9001.",
     "tag": "Especialidades Médicas",
     "title": "Cuidado integral com <em>precisão diagnóstica</em>",
@@ -68,7 +68,7 @@
   },
   "examesPage": {
     "listLabel": "Exames",
-    "metaTitle": "Exames e Diagnósticos",
+    "metaTitle": "Exames de Motilidade Digestiva e Testes Respiratórios em Belo Horizonte",
     "metaDescription": "Manometria esofágica de alta resolução e convencional, manometria anorretal, pHmetria e impedanciopHmetria, testes respiratórios e avaliação pélvica em Belo Horizonte. Gestão certificada pela norma ISO 9001.",
     "tag": "Exames e Diagnósticos",
     "title": "Precisão técnica <em>certificada</em>",
@@ -134,8 +134,8 @@
     "agendarEsteExame": "Agendar este Exame"
   },
   "blogPage": {
-    "metaTitle": "Blog · Conteúdo Científico",
-    "metaDescription": "Artigos e conteúdos sobre gastroenterologia, saúde digestiva, testes respiratórios, fisioterapia pélvica e ensino médico pela equipe NU.V.E.M.",
+    "metaTitle": "Blog · Gastroenterologia e Saúde Digestiva",
+    "metaDescription": "Artigos sobre gastroenterologia, saúde digestiva, testes respiratórios, fisioterapia pélvica e ensino médico, escritos pela equipe da NU.V.E.M Medicina, em Belo Horizonte.",
     "tag": "Blog",
     "title": "Conteúdo <em>científico</em> especializado",
     "desc": "Artigos produzidos pela equipe NU.V.E.M sobre gastroenterologia, saúde digestiva, diagnóstico avançado e ensino médico baseado em evidências.",
@@ -144,8 +144,8 @@
     "lerArtigo": "Ler artigo →"
   },
   "contatoPage": {
-    "metaTitle": "Contato e Localização",
-    "metaDescription": "Entre em contato com a NU.V.E.M Medicina. Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte – MG.",
+    "metaTitle": "Contato e Endereço · Santa Efigênia, Belo Horizonte",
+    "metaDescription": "NU.V.E.M Medicina: Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte – MG. Telefone (31) 2537-3131, WhatsApp (31) 99726-1029. Segunda a quinta, 7h–17h30; sexta, 7h–16h30.",
     "tag": "Contato",
     "titlePrefix": "Fale com a",
     "titleEm": "NU.V.E.M",
@@ -166,8 +166,8 @@
     "abrirMaps": "Abrir no Google Maps"
   },
   "agendarPage": {
-    "metaTitle": "Agendar Consulta",
-    "metaDescription": "Agende sua consulta na NU.V.E.M Medicina. Atendimento em gastroenterologia, fisioterapia pélvica, halitose e mais.",
+    "metaTitle": "Agendar Consulta ou Exame em Belo Horizonte",
+    "metaDescription": "Agende consulta ou exame na NU.V.E.M Medicina, em Santa Efigênia, Belo Horizonte: gastroenterologia, motilidade digestiva, testes respiratórios e fisioterapia pélvica.",
     "tag": "Agendamento",
     "titlePrefix": "Agende sua",
     "titleEm": "consulta",
@@ -263,7 +263,8 @@
   },
   "home": {
     "meta": {
-      "title": "NU.V.E.M Medicina · Gastroenterologia e Motilidade Digestiva em Belo Horizonte"
+      "title": "NU.V.E.M Medicina · Gastroenterologia e Motilidade Digestiva em Belo Horizonte",
+      "description": "Clínica de gastroenterologia e motilidade digestiva em Santa Efigênia, Belo Horizonte: manometria esofágica e anorretal, pHmetria e impedanciopHmetria, testes respiratórios (SIBO, IMO, H. pylori), avaliação e fisioterapia pélvica. Gestão certificada pela norma ISO 9001."
     },
     "hero": {
       "prevSlide": "Slide anterior",

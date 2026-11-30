@@ -10,20 +10,27 @@ import {
   DOCUMENTOS_LEVAR,
   UNIMED_PLANOS,
 } from '@/lib/convenios'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'Convênios Aceitos · Clínica em Belo Horizonte'
+const DESCRICAO_PAGINA = 'Convênios aceitos na NU.V.E.M Medicina, em Santa Efigênia, Belo Horizonte, por profissional e por exame. Todos os profissionais também atendem particular, com recibo para reembolso.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/convenios-medicos' },
-  title:       'Convênios Médicos',
-  description: 'Convênios aceitos na NU.V.E.M Medicina por profissional e por exame. Todos os profissionais também atendem particular, com recibo para reembolso.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/convenios-medicos'),
 }
 
 // Lista oficial e regras em src/lib/convenios.ts (versão de 09/11/2026).
 export default function ConveniosPage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Convênios', path: '/convenios-medicos' }]} />
       <PageHero
         tag="Convênios"
-        title={<>Planos e <em>Convênios</em> aceitos</>}
+        title={<>Planos e <em>Convênios</em> aceitos<span className="sr-only"> na NU.V.E.M Medicina, em Belo Horizonte</span></>}
         desc="Os convênios aceitos dependem do profissional e do exame. Todos os profissionais também atendem particular, com recibo para reembolso."
       />
 

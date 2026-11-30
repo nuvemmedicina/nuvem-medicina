@@ -8,11 +8,19 @@ import { CtaBanner }      from '@/components/ui/CtaBanner'
 import { EQUIPE_SEM_PAGINA, ORDEM_EQUIPE, PROFISSIONAIS, type Foto, type MembroSemPagina, type Profissional } from '@/lib/profissionais'
 import { especialidadeDeExibicao, formatarRegistro, iniciais, nomeCompleto } from '@/lib/profissionais-texto'
 import { EH_PRODUCAO, publicacaoDe, temPaginaPublica } from '@/lib/profissionais-publicacao'
+import { JsonLd } from '@/components/ui/JsonLd'
+import { breadcrumbSchema, profissionalSchema } from '@/lib/schema'
+import { SITE_URL } from '@/lib/site'
+import { compartilhamento } from '@/lib/metadata'
+
+const TITULO_PAGINA    = 'Equipe Médica e Multidisciplinar em Belo Horizonte'
+const DESCRICAO_PAGINA = 'Equipe da NU.V.E.M Medicina em Belo Horizonte: gastroenterologistas, fisioterapeuta pélvica, cirurgiãs pediátricas, nefrologista, pediatra e clínicos, com CRM e RQE informados.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/equipe' },
-  title:       'Equipe · NU.V.E.M Medicina',
-  description: 'Conheça a equipe multidisciplinar da NU.V.E.M Medicina: gastroenterologistas, fisioterapeuta pélvica, cirurgiãs, nefrologista, pediatra e clínicos.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/equipe'),
 }
 
 /**
@@ -134,6 +142,21 @@ const PARCEIROS = [
   { nome: 'TGL Contabilidade',               papel: 'Contabilidade' },
 ]
 
+// Um Person por profissional (CRM/RQE em hasCredential, worksFor = clínica).
+// Sem foto: a foto só entra no schema na página individual, quando aprovada.
+async function schemasDaEquipe() {
+  const pessoas = await Promise.all(
+    PROFISSIONAIS.map(async p => profissionalSchema(p, { comPagina: await temPaginaPublica(p) })),
+  )
+  return [
+    ...pessoas,
+    breadcrumbSchema([
+      { name: 'Início', url: SITE_URL },
+      { name: 'Equipe', url: `${SITE_URL}/equipe` },
+    ]),
+  ]
+}
+
 export default async function EquipePage() {
   const lista = await cartoes()
   const socias = lista.filter(c => SOCIAS.has(c.chave))
@@ -141,9 +164,10 @@ export default async function EquipePage() {
 
   return (
     <>
+      <JsonLd data={await schemasDaEquipe()} />
       <PageHero
         tag="Nossa Equipe"
-        title={<>Profissionais unidos pelo <em>cuidado</em></>}
+        title={<>Profissionais unidos pelo <em>cuidado</em><span className="sr-only">: equipe de gastroenterologia e motilidade digestiva em Belo Horizonte</span></>}
         desc="Equipe multidisciplinar: gastroenterologistas, fisioterapeuta pélvica, cirurgiãs, nefrologista, pediatra e clínicos, em clínica com gestão certificada pela norma ISO 9001."
       />
 

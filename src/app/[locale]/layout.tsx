@@ -13,8 +13,6 @@ import { ConsentDefault } from '@/components/ui/ConsentDefault'
 import {
   organizationSchema,
   websiteSchema,
-  ratingSchema,
-  localBusinessSchema,
   directorSchema,
 } from '@/lib/schema'
 
@@ -86,7 +84,8 @@ export async function generateMetadata({
     openGraph: {
       type:        'website',
       locale:      ogLocale,
-      url:         SITE_URL,
+      // Sem `url` aqui: cada página declara a própria (ver src/lib/metadata.ts).
+      // Uma URL fixa no layout faria toda página herdar a URL da home.
       siteName:    'NU.V.E.M Medicina',
       title:       'NU.V.E.M Medicina · Gastroenterologia e Motilidade Digestiva em Belo Horizonte',
       description: 'Gestão certificada pela norma ISO 9001. Manometria, testes respiratórios, pHmetria e fisioterapia pélvica em Belo Horizonte.',
@@ -167,7 +166,7 @@ export default async function LocaleLayout({
           <SiteShell>{children}</SiteShell>
         </NextIntlClientProvider>
         {/* Global structured data for all pages */}
-        <JsonLd data={[organizationSchema, websiteSchema, ratingSchema, localBusinessSchema, directorSchema]} />
+        <JsonLd data={[organizationSchema, websiteSchema, directorSchema]} />
       </body>
     </html>
   )

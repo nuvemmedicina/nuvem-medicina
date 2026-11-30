@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { getLocale, getTranslations } from 'next-intl/server'
 import { AgendarForm } from './AgendarForm'
 import { CONTATO }    from '@/lib/data'
 import { localizedAlternates } from '@/lib/i18n-seo'
 import { Phone, MapPin, Clock, Mail } from 'lucide-react'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
 
 export async function generateMetadata({
   params,
@@ -16,14 +18,17 @@ export async function generateMetadata({
     alternates:  localizedAlternates('/agendar', locale),
     title:       t('metaTitle'),
     description: t('metaDescription'),
+    ...compartilhamento(t('metaTitle'), t('metaDescription'), '/agendar', locale),
   }
 }
 
 export default async function AgendarPage() {
   const t = await getTranslations('agendarPage')
   const tc = await getTranslations('contatoPadrao')
+  const locale = await getLocale()
   return (
     <div className="min-h-screen pt-[76px]">
+      <BreadcrumbJsonLd itens={[{ name: ({ 'pt-BR': 'Agendar', en: 'Book', es: 'Agendar' } as Record<string, string>)[locale] ?? 'Agendar', path: '/agendar' }]} locale={locale} />
       {/* Hero */}
       <div className="py-20 text-center relative overflow-hidden"
         style={{ background: 'linear-gradient(160deg, #00465F 0%, #0e7fa5 100%)' }}

@@ -6,11 +6,17 @@ import { CtaBanner }     from '@/components/ui/CtaBanner'
 import { IsoSeal }       from '@/components/icons/IsoSeal'
 import { CONTATO }       from '@/lib/data'
 import { CheckCircle, Shield, FileText, BarChart3, RefreshCw, Users, ChevronDown } from 'lucide-react'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'Gestão da Qualidade ISO 9001 · Clínica em Belo Horizonte'
+const DESCRICAO_PAGINA = 'Sistema de gestão da qualidade da NU.V.E.M Medicina, certificado pela norma ABNT NBR ISO 9001:2015, em Santa Efigênia, Belo Horizonte.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/gestao-da-qualidade' },
-  title:       'Gestão da Qualidade · ISO 9001',
-  description: 'Conheça o sistema de gestão da qualidade ISO 9001 da NU.V.E.M Medicina em Belo Horizonte.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/gestao-da-qualidade'),
 }
 
 const PRINCIPIOS = [
@@ -36,6 +42,7 @@ const BENEFICIOS = [
 export default function GestaoQualidadePage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Gestão da Qualidade', path: '/gestao-da-qualidade' }]} />
       <PageHero
         tag="Gestão da Qualidade"
         title={<>Certificação <em>ISO 9001</em>,<br />o padrão que nos define</>}

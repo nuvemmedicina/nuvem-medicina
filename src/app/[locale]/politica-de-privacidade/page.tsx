@@ -1,11 +1,17 @@
 import type { Metadata } from 'next'
 import { PageHero }       from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
+
+const TITULO_PAGINA    = 'Política de Privacidade'
+const DESCRICAO_PAGINA = 'Política de Privacidade da NU.V.E.M Medicina: como coletamos, usamos e protegemos seus dados pessoais conforme a LGPD.'
 
 export const metadata: Metadata = {
   alternates:  { canonical: '/politica-de-privacidade' },
-  title:       'Política de Privacidade',
-  description: 'Política de Privacidade da NU.V.E.M Medicina: como coletamos, usamos e protegemos seus dados pessoais conforme a LGPD.',
+  title:       TITULO_PAGINA,
+  description: DESCRICAO_PAGINA,
+  ...compartilhamento(TITULO_PAGINA, DESCRICAO_PAGINA, '/politica-de-privacidade'),
 }
 
 const SECTIONS = [
@@ -28,6 +34,7 @@ const SECTIONS = [
 export default function PrivacidadePage() {
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: 'Política de Privacidade', path: '/politica-de-privacidade' }]} />
       <PageHero
         tag="Legal"
         title={<>Política de <em>Privacidade</em></>}
@@ -71,7 +78,7 @@ export default function PrivacidadePage() {
                 Você tem o direito de acessar, corrigir, eliminar e portar seus dados a qualquer momento. Entre em contato pelo{' '}
                 <a href="mailto:contato@nuvemmedicina.com.br" className="text-teal hover:underline">contato@nuvemmedicina.com.br</a>{' '}
                 ou pelo{' '}
-                <a href="tel:3125373131" className="text-teal hover:underline">(31) 2537-3131</a>.
+                <a href="tel:+553125373131" className="text-teal hover:underline">(31) 2537-3131</a>.
               </p>
             </div>
           </div>

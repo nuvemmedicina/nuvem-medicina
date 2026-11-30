@@ -158,7 +158,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['dra eliane', 'eliane', 'basques', 'cirurgia pediátrica', 'diretora substituta'],
-    resposta: '👩‍⚕️ **Dra. Eliane Basques Moura**\nCirurgiã Pediátrica · Diretora Técnica Substituta\n\nEspecialista em cirurgia pediátrica com ampla experiência no atendimento de crianças e adolescentes, integrando a equipe multidisciplinar da NU.V.E.M com o olhar clínico voltado ao paciente pediátrico.\n\n**CRM-MG 27601 · RQE 9324**',
+    resposta: '👩‍⚕️ **Dra. Eliane Basques Moura**\nCirurgiã Pediátrica · Diretora Técnica Substituta\n\nEspecialista em cirurgia pediátrica (RQE 9324) e cirurgia geral (RQE 70957). Atende crianças e adolescentes e atua em manometria anorretal e disfunções do assoalho pélvico na NU.V.E.M.\n\n**CRM-MG 27601 · RQE 9324 · RQE 70957**',
     botoes: [
       { label: '👩‍⚕️ Ver perfil completo', acao: 'link:/dra-eliane-basques' },
       { label: '📅 Agendar consulta', acao: 'whatsapp' },

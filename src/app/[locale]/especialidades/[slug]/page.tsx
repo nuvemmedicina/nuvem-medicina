@@ -17,6 +17,7 @@ import { renderRich } from '@/lib/rich'
 import { JsonLd } from '@/components/ui/JsonLd'
 import { especialidadeSchema, faqSchema, breadcrumbSchema } from '@/lib/schema'
 import { SITE_URL } from '@/lib/site'
+import { EM_BH } from '@/lib/seo-local'
 import { ESPECIALIDADES as ESPECIALIDADES_PT } from '@/lib/data'
 
 const BASE_URL = SITE_URL
@@ -39,11 +40,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!esp) return {}
   const desc = detail?.heroDesc ?? esp.desc
   return {
-    title:       esp.title,
+    title:       `${esp.title}${EM_BH[l]}`,
     description: desc,
     alternates:  localizedAlternates(`/especialidades/${slug}`, locale),
     openGraph: {
-      title:       `${esp.title} | NU.V.E.M Medicina`,
+      url:         localizedAlternates(`/especialidades/${slug}`, locale).canonical,
+      title:       `${esp.title}${EM_BH[l]} | NU.V.E.M Medicina`,
       description: desc,
       locale:      OG_LOCALE[l],
       images: [{
@@ -55,7 +57,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card:        'summary_large_image',
-      title:       `${esp.title} | NU.V.E.M Medicina`,
+      title:       `${esp.title}${EM_BH[l]} | NU.V.E.M Medicina`,
       description: desc,
       images:      ['/images/nuvem-medicina-bh.jpg'],
     },
@@ -86,7 +88,7 @@ export default async function EspecialidadeSlugPage({ params }: Props) {
       ]} />
       <PageHero
         tag={t('heroTag')}
-        title={<em>{esp.title}</em>}
+        title={<><em>{esp.title}</em><span className="sr-only">{EM_BH[locale]}</span></>}
         desc={detail.heroDesc}
       >
         <Breadcrumb crumbs={[

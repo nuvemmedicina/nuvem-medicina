@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
-import { getTranslations } from 'next-intl/server'
+import { getLocale, getTranslations } from 'next-intl/server'
 import { Phone, MapPin, Clock, Mail, Instagram, Youtube } from 'lucide-react'
 import { PageHero }       from '@/components/ui/PageHero'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { AgendarForm }    from '@/app/[locale]/agendar/AgendarForm'
 import { CONTATO }        from '@/lib/data'
 import { localizedAlternates } from '@/lib/i18n-seo'
+import { compartilhamento } from '@/lib/metadata'
+import { BreadcrumbJsonLd } from '@/components/ui/BreadcrumbJsonLd'
 
 export async function generateMetadata({
   params,
@@ -18,14 +20,17 @@ export async function generateMetadata({
     alternates:  localizedAlternates('/contato', locale),
     title:       t('metaTitle'),
     description: t('metaDescription'),
+    ...compartilhamento(t('metaTitle'), t('metaDescription'), '/contato', locale),
   }
 }
 
 export default async function ContatoPage() {
   const t = await getTranslations('contatoPage')
   const tc = await getTranslations('contatoPadrao')
+  const locale = await getLocale()
   return (
     <>
+      <BreadcrumbJsonLd itens={[{ name: ({ 'pt-BR': 'Contato', en: 'Contact', es: 'Contacto' } as Record<string, string>)[locale] ?? 'Contato', path: '/contato' }]} locale={locale} />
       <PageHero
         tag={t('tag')}
         title={<>{t('titlePrefix')} <em>{t('titleEm')}</em></>}
