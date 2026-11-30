@@ -382,7 +382,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['h pylori', 'pylori', 'helicobacter'],
-    resposta: 'O diagnóstico de *H. pylori* na NU.V.E.M é feito pelo **teste respiratório com ureia marcada**: não invasivo, sem endoscopia e altamente preciso.\n\nGostaria de saber como se preparar para o exame?',
+    resposta: 'O diagnóstico de *H. pylori* na NU.V.E.M é feito pelo **teste respiratório com ureia marcada**: não invasivo e sem endoscopia.\n\nGostaria de saber como se preparar para o exame?',
     botoes: [
       { label: '📋 Preparo H. pylori', acao: 'preparo:respiratorio-hpylori' },
       { label: '📅 Agendar', acao: 'whatsapp' },
