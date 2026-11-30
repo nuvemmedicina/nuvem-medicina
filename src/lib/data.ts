@@ -165,7 +165,7 @@ export const EXAMES: Exame[] = [
     seoTitle: 'Testes Respiratórios: SIBO e H. Pylori em BH',
     seoDescription: 'Testes respiratórios não invasivos em Belo Horizonte para SIBO, IMO, H. pylori e intolerâncias alimentares. Sem sedação, resultado em um único exame.',
     desc: [
-      'Diagnóstico de SIBO, IMO, intolerâncias alimentares e H. pylori por análise do ar exalado. Sem coleta de sangue, sem desconforto e com alta especificidade diagnóstica.',
+      'Diagnóstico de SIBO, IMO, intolerâncias alimentares e H. pylori por análise do ar exalado. Sem coleta de sangue.',
       'Os testes medem H₂, CH₄ e H₂S no ar expirado e ajudam o médico a investigar SIBO, IMO, intolerâncias e infecção por H. pylori.',
     ],
     info: [

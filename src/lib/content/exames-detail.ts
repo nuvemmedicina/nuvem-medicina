@@ -130,7 +130,7 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { src: '/images/phmetria-2.webp', alt: 'Paciente utilizando o gravador portátil durante o monitoramento de 24h' },
     ],
     faqs: [
-      { pergunta: 'O que é a pHmetria e impedânciometria?', resposta: 'É um monitoramento ambulatorial de 24 horas que registra episódios de refluxo ácido e não ácido através de um cateter fino ou cápsula, correlacionando os eventos com os sintomas relatados pelo paciente.' },
+      { pergunta: 'O que é a pHmetria e impedânciometria?', resposta: 'É um monitoramento ambulatorial de 24 horas que registra episódios de refluxo ácido e não ácido através de um cateter fino, correlacionando os eventos com os sintomas relatados pelo paciente.' },
       { pergunta: 'É incômodo usar o aparelho por 24 horas?', resposta: 'Pode causar um leve desconforto na garganta nas primeiras horas, mas o gravador é portátil e permite manter as atividades normais do dia a dia durante todo o monitoramento.' },
       { pergunta: 'Preciso ficar internado durante o exame?', resposta: 'Não. O exame é totalmente ambulatorial: o paciente volta para casa com o gravador portátil e retorna à clínica no dia seguinte para a retirada do equipamento.' },
       { pergunta: 'Quando esse exame é indicado?', resposta: 'É indicado em casos de refluxo refratário ao tratamento, sintomas atípicos como tosse crônica e rouquidão, e na avaliação pré e pós-operatória de cirurgia antirrefluxo.' },
@@ -294,7 +294,7 @@ const DETAIL_EN: Record<string, ExameDetailData> = {
       { src: '/images/phmetria-2.webp', alt: 'Patient using the portable recorder during 24h monitoring' },
     ],
     faqs: [
-      { pergunta: 'What is pH and impedance monitoring?', resposta: 'It’s a 24-hour ambulatory monitoring that records acid and non-acid reflux episodes through a thin catheter or capsule, correlating events with symptoms reported by the patient.' },
+      { pergunta: 'What is pH and impedance monitoring?', resposta: 'It’s a 24-hour ambulatory monitoring that records acid and non-acid reflux episodes through a thin catheter, correlating events with symptoms reported by the patient.' },
       { pergunta: 'Is it uncomfortable to wear the device for 24 hours?', resposta: 'It may cause mild throat discomfort in the first few hours, but the recorder is portable and allows you to keep your normal daily activities throughout monitoring.' },
       { pergunta: 'Do I need to be hospitalized during the exam?', resposta: 'No. The exam is fully ambulatory: the patient goes home with the portable recorder and returns to the clinic the next day to have the equipment removed.' },
       { pergunta: 'When is this exam indicated?', resposta: 'It’s indicated for reflux refractory to treatment, atypical symptoms such as chronic cough and hoarseness, and pre- and post-operative evaluation of anti-reflux surgery.' },
@@ -458,7 +458,7 @@ const DETAIL_ES: Record<string, ExameDetailData> = {
       { src: '/images/phmetria-2.webp', alt: 'Paciente usando el grabador portátil durante el monitoreo de 24h' },
     ],
     faqs: [
-      { pergunta: '¿Qué es la pHmetría e impedancia?', resposta: 'Es un monitoreo ambulatorio de 24 horas que registra episodios de reflujo ácido y no ácido mediante un catéter fino o cápsula, correlacionando los eventos con los síntomas relatados por el paciente.' },
+      { pergunta: '¿Qué es la pHmetría e impedancia?', resposta: 'Es un monitoreo ambulatorio de 24 horas que registra episodios de reflujo ácido y no ácido mediante un catéter fino, correlacionando los eventos con los síntomas relatados por el paciente.' },
       { pergunta: '¿Es incómodo usar el equipo durante 24 horas?', resposta: 'Puede causar una leve molestia en la garganta en las primeras horas, pero el grabador es portátil y permite mantener las actividades normales del día a día durante todo el monitoreo.' },
       { pergunta: '¿Necesito estar hospitalizado durante el examen?', resposta: 'No. El examen es totalmente ambulatorio: el paciente regresa a casa con el grabador portátil y vuelve a la clínica al día siguiente para retirar el equipo.' },
       { pergunta: '¿Cuándo se indica este examen?', resposta: 'Se indica en casos de reflujo refractario al tratamiento, síntomas atípicos como tos crónica y ronquera, y en la evaluación pre y posoperatoria de cirugía antirreflujo.' },

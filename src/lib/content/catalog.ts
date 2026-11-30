@@ -130,7 +130,7 @@ const EXAMES_EN: Exame[] = [
     seoTitle: 'Breath Tests: SIBO and H. Pylori in Belo Horizonte',
     seoDescription: 'Non-invasive breath tests in Belo Horizonte for SIBO, IMO, H. pylori and food intolerances. No sedation, results from a single exam.',
     desc: [
-      'Diagnosis of SIBO, IMO, food intolerances and H. pylori through exhaled breath analysis. No blood draw, no discomfort, high diagnostic specificity.',
+      'Diagnosis of SIBO, IMO, food intolerances and H. pylori through exhaled breath analysis. No blood draw.',
       'The tests measure H₂, CH₄ and H₂S in exhaled breath and help the physician investigate SIBO, IMO, intolerances and H. pylori infection.',
     ],
     info: [
@@ -204,7 +204,7 @@ const EXAMES_ES: Exame[] = [
     seoTitle: 'Pruebas Respiratorias: SIBO y H. Pylori en Belo Horizonte',
     seoDescription: 'Pruebas respiratorias no invasivas en Belo Horizonte para SIBO, IMO, H. pylori e intolerancias alimentarias. Sin sedación, resultado en un único examen.',
     desc: [
-      'Diagnóstico de SIBO, IMO, intolerancias alimentarias y H. pylori mediante análisis del aire exhalado. Sin extracción de sangre, sin molestias y con alta especificidad diagnóstica.',
+      'Diagnóstico de SIBO, IMO, intolerancias alimentarias y H. pylori mediante análisis del aire exhalado. Sin extracción de sangre.',
       'Las pruebas miden H₂, CH₄ y H₂S en el aire exhalado y ayudan al médico a investigar SIBO, IMO, intolerancias e infección por H. pylori.',
     ],
     info: [
