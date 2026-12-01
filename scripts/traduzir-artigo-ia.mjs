@@ -12,10 +12,15 @@
  *   node scripts/traduzir-artigo-ia.mjs --listar   lista os trechos do original
  *   node scripts/traduzir-artigo-ia.mjs            simulação
  *   node scripts/traduzir-artigo-ia.mjs --aplicar  grava os rascunhos
+ * (--dry-run é aceito e faz o mesmo que rodar sem parâmetros: só simulação.)
+ *
+ * O slug de cada idioma é gerado do título traduzido (scripts/lib/slug-traducao.mjs).
+ * Se outro artigo já usar esse slug, a simulação aponta e a gravação é cancelada.
  */
 import { createClient } from '@sanity/client'
 import { readFileSync, existsSync } from 'node:fs'
 import { TRADUCOES } from './traducoes/artigo-ia-gastroenterologia.mjs'
+import { gerarSlug, slugEmUso, avisoSlugEmUso, mapaSlugsPublicados } from './lib/slug-traducao.mjs'
 
 if (!process.env.SANITY_WRITE_TOKEN && existsSync('.env.local')) {
   for (const linha of readFileSync('.env.local', 'utf8').split('\n')) {
@@ -114,10 +119,9 @@ for (const lang of IDIOMAS) {
   // Links internos ganham o prefixo do idioma (pt-BR não tem prefixo), exceto
   // páginas que só existem em português (lista do middleware) e artigos do
   // blog que ainda não têm versão PUBLICADA neste idioma (rascunho daria 404):
-  // esses continuam em pt-BR.
-  const slugsTraduzidos = new Set(await client.fetch(
-    '*[_type == "post" && language == $lang && !(_id in path("drafts.**"))].slug.current', { lang }, { perspective: 'raw' },
-  ))
+  // esses continuam em pt-BR. Como cada idioma tem o seu slug, o link para
+  // um artigo traduzido troca também o slug pelo da tradução.
+  const slugsTraduzidos = await mapaSlugsPublicados(client, lang)
   const prefixar = bs => bs?.forEach(b => {
     b.markDefs?.forEach(md => {
       if (!md.href?.startsWith('/')) return
@@ -127,6 +131,7 @@ for (const lang of IDIOMAS) {
         linksEmPortugues.push(`${lang}: ${md.href}`)
         return
       }
+      if (slugBlog) md.href = md.href.replace(`/blog/${slugBlog}`, `/blog/${slugsTraduzidos.get(slugBlog)}`)
       md.href = `/${lang}${md.href}`
     })
     if (b._type === 'faqItem') prefixar(b.resposta)
@@ -136,6 +141,11 @@ for (const lang of IDIOMAS) {
   doc._id = `drafts.${ORIGINAL_ID}-${lang}`
   doc.language = lang
   doc.translationOf = { _type: 'reference', _ref: ORIGINAL_ID }
+
+  // Cada idioma tem o seu próprio slug, gerado do título traduzido.
+  doc.slug = { _type: 'slug', current: gerarSlug(doc.title) }
+  const conflito = await slugEmUso(client, doc.slug.current, doc._id)
+  if (conflito) erros.push(avisoSlugEmUso(doc.slug.current, lang, conflito))
 
   const textoCorpo = trechos(structuredClone(doc)).slice(doc.coverImage?.alt ? 5 : 4).map(t => t.texto).join(' ')
   doc.readingTime = Math.ceil(textoCorpo.split(/\s+/).filter(Boolean).length / 200)
@@ -173,6 +183,7 @@ for (const doc of docs) {
   const links = doc.body.flatMap(b => b.markDefs ?? []).map(md => md.href)
   console.log(`\n${doc.language}: ${doc._id}`)
   console.log(`  título: ${doc.title}`)
+  console.log(`  slug: ${doc.slug.current}`)
   console.log(`  readingTime: ${doc.readingTime} min | respostaDireta: ${doc.respostaDireta.length} car. | excerpt: ${doc.excerpt.length} car.`)
   console.log(`  links: ${links.join(', ')}`)
 }

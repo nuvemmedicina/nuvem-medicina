@@ -50,14 +50,29 @@ export const postType = defineType({
       name:  'slug',
       title: 'URL do artigo',
       type:  'slug',
-      description: 'Escreva a URL manualmente: apenas letras minúsculas, sem acento, com hífen entre as palavras (ex.: "disturbios-intestinais"). Se este artigo já foi publicado, não altere o valor deste campo: trocar a URL quebra o histórico de busca do Google e exige criar um redirecionamento 301.',
+      description: 'Escreva a URL manualmente: apenas letras minúsculas, sem acento, com hífen entre as palavras (ex.: "disturbios-intestinais"). Se este artigo já foi publicado, não altere o valor deste campo: trocar a URL quebra o histórico de busca do Google e exige criar um redirecionamento 301. Em traduções, use o título traduzido: cada idioma precisa de um endereço próprio.',
+      options: {
+        // A unicidade continua valendo entre TODOS os artigos, de qualquer
+        // idioma (cada idioma tem o seu endereço). A checagem padrão do Sanity
+        // é desligada aqui só para trocar a mensagem em inglês ("Slug is
+        // already in use") pela checagem em português da validação abaixo.
+        isUnique: () => true,
+      },
       validation: Rule => Rule
         .required()
-        .custom(value => {
+        .custom(async (value, context) => {
           if (!value?.current) return true
-          return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.current)
-            ? true
-            : 'Use apenas letras minúsculas sem acento, números e hífen entre as palavras, sem espaços nem outros caracteres. Exemplo: "disturbios-intestinais".'
+          if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.current)) {
+            return 'Use apenas letras minúsculas sem acento, números e hífen entre as palavras, sem espaços nem outros caracteres. Exemplo: "disturbios-intestinais".'
+          }
+          const id = context.document?._id?.replace(/^drafts\./, '')
+          if (!id) return true
+          const outro = await context.getClient({ apiVersion: '2024-01-01' }).fetch<{ title?: string; language?: string } | null>(
+            '*[_type == "post" && slug.current == $slug && !(_id in [$id, $draft])][0]{ title, language }',
+            { slug: value.current, id, draft: `drafts.${id}` },
+          )
+          if (!outro) return true
+          return `Este endereço já é usado pelo artigo "${outro.title ?? 'sem título'}" (${outro.language ?? 'pt-BR'}). Cada idioma precisa de um endereço próprio: nas traduções, use o título traduzido (ex.: "probiotics-what-the-science-shows-in-numbers").`
         }),
     }),
     defineField({

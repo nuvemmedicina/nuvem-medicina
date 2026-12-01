@@ -19,8 +19,15 @@
  * coverImage.alt, e o corpo do artigo (body) — parágrafos, títulos, blocos
  * de callout/FAQ/download/estatística/tabela/legendas de imagem e vídeo.
  *
- * O QUE NÃO É TRADUZIDO (fica igual ao original): slug (mesma URL relativa
- * em todos os idiomas), author/revisadoPor/categories (referências),
+ * SLUG: cada idioma tem o seu próprio endereço. O slug da tradução é gerado
+ * a partir do título traduzido (minúsculas, sem acento, hífen entre as
+ * palavras), por exemplo "probiotics-what-the-science-shows-in-numbers" para
+ * o original "probioticos-o-que-a-ciencia-mostra-em-numeros". Antes de gravar,
+ * o script confere se o slug já existe no Sanity (rascunho ou publicado); se
+ * existir, para e avisa, sem inventar sufixo. O Studio não deixa publicar dois
+ * artigos com o mesmo slug, por isso o slug do original nunca é reaproveitado.
+ *
+ * O QUE NÃO É TRADUZIDO (fica igual ao original): author/revisadoPor/categories (referências),
  * exameRelacionado/especialidadeRelacionada (identificadores — o rótulo
  * exibido já vem traduzido pela camada de mensagens do site, não pelo
  * identificador em si), coverImage.credit, references[].citation/url
@@ -35,6 +42,7 @@
 import { createClient } from '@sanity/client'
 import { readFileSync, existsSync } from 'node:fs'
 import { randomUUID } from 'node:crypto'
+import { gerarSlug, slugEmUso, avisoSlugEmUso } from './lib/slug-traducao.mjs'
 
 // ─── Ambiente ──────────────────────────────────────────────────────────────
 
@@ -262,14 +270,26 @@ async function main() {
 
     doc.language = lang
     doc.translationOf = { _type: 'reference', _ref: original._id }
+    doc.slug = { _type: 'slug', current: gerarSlug(doc.title) }
+    console.log(`  slug gerado (${lang}): ${doc.slug.current}`)
+
+    const draftId = `drafts.${randomUUID()}`
+    const conflito = await slugEmUso(client, doc.slug.current, draftId)
 
     if (dryRun) {
       console.log(`\n  [--dry-run] documento traduzido para ${lang} (NÃO gravado):\n`)
       console.log(JSON.stringify(doc, null, 2))
+      if (conflito) console.error(`\n  ❌ ${avisoSlugEmUso(doc.slug.current, lang, conflito)}`)
+      else console.log(`\n  slug livre no Sanity: ${doc.slug.current}`)
       continue
     }
 
-    const draftId = `drafts.${randomUUID()}`
+    if (conflito) {
+      console.error(`\n  ❌ ${avisoSlugEmUso(doc.slug.current, lang, conflito)}`)
+      process.exitCode = 1
+      continue
+    }
+
     const criado = await client.create({ ...doc, _id: draftId, _type: 'post' })
     console.log(`\n  ✅ Rascunho criado: ${criado._id}`)
     console.log(`     Revise no Studio (Artigos) antes de publicar — a tradução não vai ao ar sozinha.`)
