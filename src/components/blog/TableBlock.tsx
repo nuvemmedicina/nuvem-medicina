@@ -16,7 +16,10 @@ export function TableBlock({ value }: Props) {
   const dataRows = hasHeader ? bodyRows : rows
 
   return (
-    <figure className="my-8 overflow-x-auto">
+    // not-prose: a página do artigo usa prose-headings:font-serif, e no
+    // Tailwind Typography esse modificador também atinge o <th>, que ficava
+    // em Cormorant, fino e menor que as células. A tabela tem estilo próprio.
+    <figure className="not-prose my-8 overflow-x-auto">
       <table className="w-full border-collapse text-left text-sm">
         {hasHeader && headerRow?.cells && (
           <thead>
@@ -24,7 +27,7 @@ export function TableBlock({ value }: Props) {
               {headerRow.cells.map((cell, i) => (
                 <th
                   key={i}
-                  className="px-4 py-2.5 font-semibold text-steel border border-teal/20 bg-teal/10 text-[0.82rem]"
+                  className="px-4 py-3 font-sans font-semibold text-steel border border-teal/20 bg-teal/10 text-[0.95rem] leading-snug"
                 >
                   {cell}
                 </th>

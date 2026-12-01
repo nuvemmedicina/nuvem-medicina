@@ -12,10 +12,15 @@
  *   node scripts/traduzir-artigo-dgbi.mjs --listar   lista os trechos do original
  *   node scripts/traduzir-artigo-dgbi.mjs            simulação
  *   node scripts/traduzir-artigo-dgbi.mjs --aplicar  grava os rascunhos
+ * (--dry-run é aceito e faz o mesmo que rodar sem parâmetros: só simulação.)
+ *
+ * O slug de cada idioma é gerado do título traduzido (scripts/lib/slug-traducao.mjs).
+ * Se outro artigo já usar esse slug, a simulação aponta e a gravação é cancelada.
  */
 import { createClient } from '@sanity/client'
 import { readFileSync, existsSync } from 'node:fs'
 import { TRADUCOES } from './traducoes/artigo-dgbi.mjs'
+import { gerarSlug, slugEmUso, avisoSlugEmUso, mapaSlugsPublicados } from './lib/slug-traducao.mjs'
 
 if (!process.env.SANITY_WRITE_TOKEN && existsSync('.env.local')) {
   for (const linha of readFileSync('.env.local', 'utf8').split('\n')) {
@@ -105,9 +110,21 @@ for (const lang of IDIOMAS) {
     else t.set(traducao)
   })
 
-  // Links internos ganham o prefixo do idioma (pt-BR não tem prefixo).
+  // Links internos ganham o prefixo do idioma (pt-BR não tem prefixo). Links
+  // para artigos do blog trocam também o slug pelo da tradução publicada,
+  // porque cada idioma tem o seu endereço; sem tradução publicada, o link
+  // continua no artigo em pt-BR (o endereço em outro idioma daria 404).
+  const slugsTraduzidos = await mapaSlugsPublicados(client, lang)
   const prefixar = bs => bs?.forEach(b => {
-    b.markDefs?.forEach(md => { if (md.href?.startsWith('/')) md.href = `/${lang}${md.href}` })
+    b.markDefs?.forEach(md => {
+      if (!md.href?.startsWith('/')) return
+      const [, segmento, slugBlog] = md.href.split('/')
+      if (segmento === 'blog' && slugBlog) {
+        if (!slugsTraduzidos.has(slugBlog)) return
+        md.href = md.href.replace(`/blog/${slugBlog}`, `/blog/${slugsTraduzidos.get(slugBlog)}`)
+      }
+      md.href = `/${lang}${md.href}`
+    })
     if (b._type === 'faqItem') prefixar(b.resposta)
   })
   prefixar(doc.body)
@@ -115,6 +132,11 @@ for (const lang of IDIOMAS) {
   doc._id = `drafts.${ORIGINAL_ID}-${lang}`
   doc.language = lang
   doc.translationOf = { _type: 'reference', _ref: ORIGINAL_ID }
+
+  // Cada idioma tem o seu próprio slug, gerado do título traduzido.
+  doc.slug = { _type: 'slug', current: gerarSlug(doc.title) }
+  const conflito = await slugEmUso(client, doc.slug.current, doc._id)
+  if (conflito) erros.push(avisoSlugEmUso(doc.slug.current, lang, conflito))
 
   const textoCorpo = trechos(structuredClone(doc)).slice(doc.coverImage?.alt ? 5 : 4).map(t => t.texto).join(' ')
   doc.readingTime = Math.ceil(textoCorpo.split(/\s+/).filter(Boolean).length / 200)
@@ -152,6 +174,7 @@ for (const doc of docs) {
   const links = doc.body.flatMap(b => b.markDefs ?? []).map(md => md.href)
   console.log(`\n${doc.language}: ${doc._id}`)
   console.log(`  título: ${doc.title}`)
+  console.log(`  slug: ${doc.slug.current}`)
   console.log(`  readingTime: ${doc.readingTime} min | respostaDireta: ${doc.respostaDireta.length} car. | excerpt: ${doc.excerpt.length} car.`)
   console.log(`  links: ${links.join(', ')}`)
 }
