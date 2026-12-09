@@ -193,24 +193,27 @@ EXAMES DISPONÍVEIS
 MANOMETRIA ESOFÁGICA (alta resolução, 24 canais, ou convencional, 8 canais, conforme indicação médica):
 - Avalia motilidade esofágica, esfíncteres, acalasia, disfagia
 - Duração: 10–20 min de exame (cerca de 2 h na clínica) | Sem sedação
-- Preparo: jejum absoluto (inclusive de água) a partir das 22h da noite anterior; crianças, idosos e diabéticos: jejum avaliado caso a caso; suspender medicamentos de motilidade 48 h antes (domperidona, metoclopramida, bromoprida), somente com orientação do médico solicitante; omeprazol e similares podem ser mantidos; roupa confortável; trazer pedido médico
+- Preparo: jejum absoluto (inclusive de água) a partir das 22h da noite anterior; crianças, idosos e diabéticos: jejum avaliado caso a caso; suspender medicamentos de motilidade 48 h antes (domperidona, metoclopramida, bromoprida), somente com orientação do médico solicitante; omeprazol, antiácidos, Sucrafilm e Lufta Gastro Pro podem ser usados na véspera até as 22h; medicamentos de uso contínuo podem ser tomados normalmente; trazer pedido médico, guia do convênio e última endoscopia ou raio-X do esôfago
 
 MANOMETRIA ANORRETAL:
 - Avalia função esfincteriana, constipação, incontinência
-- Duração: 40–60 min
-- Preparo: sem jejum, enema retal (Fleet) 2h antes, roupa confortável
+- Duração: 40–60 min de exame (cerca de 2 h na clínica)
+- Preparo: sem jejum (refeição leve), aplicar 02 MINILAX (microenema retal) 2h antes, manter medicamentos de uso contínuo, roupa confortável
 
 PHMETRIA ESOFÁGICA E IMPEDANCIOPHMETRIA ESOFÁGICA (24H):
 - Monitora refluxo por 24h em ambiente ambulatorial
 - Duração: 24 horas de monitoramento
-- Preparo: suspender IBP por 7 dias (SOMENTE com autorização médica), antiácidos 48h antes, jejum 4h antes da instalação, registrar sintomas e refeições
+- Preparo comum: suspender IBP 10 dias antes (SOMENTE com autorização médica), bromoprida/domperidona 48h antes; antiácidos comuns (Sucrafilm, Lufta Gastro Pro) permitidos até as 22h da véspera; banho antes (depois da instalação não pode); blusa de botão; preencher o diário
+- Jejum da pHmetria: absoluto (inclusive água) de 6 a 8 horas antes da instalação
+- Jejum da impedanciopHmetria: absoluto a partir das 22h da véspera; manometria esofágica prévia obrigatória
+- pHmetria pediátrica: responsável legal o tempo todo; raio-X de tórax obrigatório; altura atual da criança; jejum definido pela idade e informado no agendamento
 
 TESTES RESPIRATÓRIOS (SIBO, H. pylori, Lactose, Frutose):
 - Diagnóstico não invasivo, sem coleta de sangue
 - SIBO com medição de H₂, CH₄ e H₂S no ar expirado
-- Duração: 2–3 horas (SIBO) | 30–40 min (H. pylori)
-- Preparo SIBO/Lactose/Frutose: jejum 12h, dia anterior comer APENAS arroz branco, frango/carne/peixe, ovos, azeite e sal, sem antibióticos 4 semanas antes, sem probióticos 2 semanas antes
-- Preparo H. pylori: jejum 4h, sem antibióticos 4 semanas, sem IBP 2 semanas (com orientação médica)
+- Duração: cerca de 2 h (SIBO/IMO) ou 3 h (intolerâncias), até 4 h na clínica | 30–40 min (H. pylori); resultado no mesmo dia
+- Preparo SIBO/Lactose/Frutose: jejum absoluto de 12h (água até a meia-noite); nas 24h anteriores não comer lácteos, doces/adoçantes, leguminosas, repolho/couve/brócolis/cebola/alho, frutas (exceto limão, morango e abacate), café, álcool, frituras, embutidos e integrais; sugestão: pão francês sem miolo, arroz branco, chuchu, abobrinha, frango ou peixe grelhado, ovo; suspender antibióticos 30 dias e GLP-1 e Nitazoxanida 3 semanas antes; não fazer até 15 dias após colonoscopia ou 30 dias após enema opaco; intervalo de 1 dia entre testes, o de SIBO primeiro
+- Preparo H. pylori: jejum de 2h ABSOLUTO (inclusive água); suspender antibióticos e bismuto 30 dias, GLP-1 3 semanas e IBP 15 dias antes (com orientação médica); só 30 dias após o fim do tratamento; asma/bronquite/enfisema: consultar pneumologista antes
 
 AVALIAÇÃO PÉLVICA (Biofeedback/EMG):
 - Avaliação funcional do assoalho pélvico

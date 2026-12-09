@@ -12,18 +12,27 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts')
  * Google e linkadas em posts, laudos impressos e mensagens de WhatsApp antigas,
  * e respondem 404 desde então.
  */
+/*
+ * Em 09/12/2026 os preparos passaram ao padrão da clínica e os PDFs foram
+ * para o sufixo -v2. Os endereços antigos (sem sufixo e -v1) apontam para a
+ * versão nova. A pHmetria e a impedanciopHmetria ganharam um PDF cada; o PDF
+ * conjunto antigo vai para a seção delas na página de preparos.
+ */
 const pdfsRenomeados = [
   'preparo-manometria-esofagica',
   'preparo-manometria-anorretal',
-  'preparo-phmetria-impedanciometria',
   'preparo-teste-respiratorio-sibo-imo',
   'preparo-teste-respiratorio-hpylori',
   'preparo-avaliacao-pelvica',
-].map(nome => ({
-  source:      `/pdfs/${nome}.pdf`,
-  destination: `/pdfs/${nome}-v1.pdf`,
+].flatMap(nome => [`/pdfs/${nome}.pdf`, `/pdfs/${nome}-v1.pdf`].map(source => ({
+  source,
+  destination: `/pdfs/${nome}-v2.pdf`,
   permanent:   true,
-}))
+}))).concat(['/pdfs/preparo-phmetria-impedanciometria.pdf', '/pdfs/preparo-phmetria-impedanciometria-v1.pdf'].map(source => ({
+  source,
+  destination: '/exames/preparos#phmetria-impedanciometria',
+  permanent:   true,
+})))
 
 /**
  * URLs herdadas do site em WordPress anterior à migração para Next.js (abril de

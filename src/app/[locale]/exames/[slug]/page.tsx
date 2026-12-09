@@ -10,7 +10,7 @@ import { Breadcrumb }     from '@/components/ui/Breadcrumb'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { CtaBanner }      from '@/components/ui/CtaBanner'
 import { IsoSeal }        from '@/components/icons/IsoSeal'
-import { EXAM_PDFS, EXAMES as EXAMES_PT } from '@/lib/data'
+import { EXAM_PDFS, EXAM_PDFS_EXTRA, EXAMES as EXAMES_PT } from '@/lib/data'
 import { convenioDoExame } from '@/lib/convenios'
 import { getExames, getEspecialidades } from '@/lib/content/catalog'
 import { getExameDetail, type PreparoCard } from '@/lib/content/exames-detail'
@@ -87,6 +87,7 @@ export default async function ExameSlugPage({ params }: Props) {
 
   const espRel = ESPECIALIDADES.filter(e => detail.espRel.includes(e.slug))
   const pdfUrl = EXAM_PDFS[slug]
+  const pdfExtra = EXAM_PDFS_EXTRA[slug]
   const isResp = slug === 'testes-respiratorios'
 
   return (
@@ -328,18 +329,23 @@ export default async function ExameSlugPage({ params }: Props) {
                 /* Preparo padrão para outros exames */
                 <>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
-                    <h2 className="font-serif font-light text-steel text-[1.5rem]">
+                    <h2 className="font-serif font-light text-steel text-[1.5rem] shrink-0">
                       {t('comoSe')} <em className="italic text-teal" style={{ fontStyle: 'italic' }}>{t('preparar')}</em>
                     </h2>
                     {pdfUrl && (
-                      <a
-                        href={pdfUrl}
-                        download
-                        className="inline-flex items-center gap-2 text-[0.88rem] font-semibold text-teal bg-teal/8 border border-teal/20 px-4 py-2.5 rounded-xl hover:bg-teal hover:text-white hover:border-teal transition-all shrink-0"
-                      >
-                        <Download className="w-4 h-4" />
-                        {t('baixarPreparoPdf')}
-                      </a>
+                      <div className="flex flex-wrap gap-2 sm:justify-end">
+                        {[{ href: pdfUrl, nome: pdfExtra?.nomePrincipal }, ...(pdfExtra ? [{ href: pdfExtra.href, nome: pdfExtra.nome }] : [])].map(p => (
+                          <a
+                            key={p.href}
+                            href={p.href}
+                            download
+                            className="inline-flex items-center gap-2 text-[0.88rem] font-semibold text-teal bg-teal/8 border border-teal/20 px-4 py-2.5 rounded-xl hover:bg-teal hover:text-white hover:border-teal transition-all"
+                          >
+                            <Download className="w-4 h-4" />
+                            {p.nome ? `PDF · ${p.nome}` : t('baixarPreparoPdf')}
+                          </a>
+                        ))}
+                      </div>
                     )}
                   </div>
 

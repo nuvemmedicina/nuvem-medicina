@@ -98,11 +98,16 @@ export const ESPECIALIDADES: Especialidade[] = [
 
 // ─── PDF por exame ────────────────────────────────────────────────────────────
 export const EXAM_PDFS: Record<string, string> = {
-  'manometria-esofagica':      '/pdfs/preparo-manometria-esofagica-v1.pdf',
-  'manometria-anorretal':      '/pdfs/preparo-manometria-anorretal-v1.pdf',
-  'phmetria-impedanciometria': '/pdfs/preparo-phmetria-impedanciometria-v1.pdf',
-  'testes-respiratorios':      '/pdfs/preparo-teste-respiratorio-sibo-imo-v1.pdf',
-  'avaliacao-pelvica':         '/pdfs/preparo-avaliacao-pelvica-v1.pdf',
+  'manometria-esofagica':      '/pdfs/preparo-manometria-esofagica-v2.pdf',
+  'manometria-anorretal':      '/pdfs/preparo-manometria-anorretal-v2.pdf',
+  'phmetria-impedanciometria': '/pdfs/preparo-phmetria-esofagica-v2.pdf',
+  'testes-respiratorios':      '/pdfs/preparo-teste-respiratorio-sibo-imo-v2.pdf',
+  'avaliacao-pelvica':         '/pdfs/preparo-avaliacao-pelvica-v2.pdf',
+}
+
+/** Exame com dois preparos na mesma página: o PDF principal e o segundo, com o nome de cada um. */
+export const EXAM_PDFS_EXTRA: Record<string, { nomePrincipal: string; nome: string; href: string }> = {
+  'phmetria-impedanciometria': { nomePrincipal: 'pHmetria', nome: 'ImpedanciopHmetria', href: '/pdfs/preparo-impedanciophmetria-v2.pdf' },
 }
 
 // ─── Exames ───────────────────────────────────────────────────────────────────
