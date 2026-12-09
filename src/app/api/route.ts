@@ -178,6 +178,7 @@ Saúde digestiva de crianças e adolescentes:
 - Refluxo pediátrico
 - Problemas alimentares
 - Avaliação do crescimento e saúde intestinal
+- A Dra. Vera Ângelo (gastroenterologia) também atende crianças a partir de 4 meses, particular ou Unimed; para dias e horários, encaminhar à recepção
 
 6. NEFROLOGIA
 Saúde renal integrada:
@@ -206,7 +207,7 @@ PHMETRIA ESOFÁGICA E IMPEDANCIOPHMETRIA ESOFÁGICA (24H):
 - Preparo comum: suspender IBP 10 dias antes (SOMENTE com autorização médica), bromoprida/domperidona 48h antes; antiácidos comuns (Sucrafilm, Lufta Gastro Pro) permitidos até as 22h da véspera; banho antes (depois da instalação não pode); blusa de botão; preencher o diário
 - Jejum da pHmetria: absoluto (inclusive água) de 6 a 8 horas antes da instalação
 - Jejum da impedanciopHmetria: absoluto a partir das 22h da véspera; manometria esofágica prévia obrigatória
-- pHmetria pediátrica: responsável legal o tempo todo; raio-X de tórax obrigatório; altura atual da criança; jejum definido pela idade e informado no agendamento
+- pHmetria pediátrica: crianças a partir de 4 meses; pedido médico obrigatório; instalação às 8h, de segunda a quinta (nunca na sexta, porque a clínica não abre aos sábados); responsável legal o tempo todo; raio-X de tórax obrigatório; altura atual da criança; jejum definido pela idade e informado no agendamento; laudo no mesmo prazo da pHmetria de adultos
 
 TESTES RESPIRATÓRIOS (SIBO, H. pylori, Lactose, Frutose):
 - Diagnóstico não invasivo, sem coleta de sangue
