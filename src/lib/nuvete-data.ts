@@ -249,7 +249,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['adrianna buzatti', 'adrianna', 'raissa dalat', 'raissa', 'cirurgiã pediátrica', 'cirurgia pediatrica'],
-    resposta: '👩‍⚕️ **Cirurgia Pediátrica:**\n\n- **Dra. Adrianna Buzatti Viana**: Cirurgia Pediátrica, casos complexos\n- **Dra. Raissa Dalat**: Cirurgia Pediátrica\n- **Dra. Eliane Basques Moura**: Diretora Técnica Substituta, com atuação em manometria anorretal\n\nA equipe de cirurgia pediátrica atua de forma integrada com gastroenterologia e fisioterapia.',
+    resposta: '👩‍⚕️ **Cirurgia Pediátrica:**\n\n- **Dra. Raissa Dalat**: Cirurgia Pediátrica\n- **Dra. Adrianna Buzatti Viana**: Cirurgia Pediátrica (afastada no momento; para cirurgia pediátrica, a consulta é com a Dra. Raissa Dalat)\n- **Dra. Eliane Basques Moura**: Diretora Técnica Substituta, com atuação em manometria anorretal\n\nA equipe de cirurgia pediátrica atua de forma integrada com gastroenterologia e fisioterapia.',
     botoes: [
       { label: '👥 Ver toda a equipe', acao: 'link:/equipe' },
       { label: '📅 Agendar consulta', acao: 'whatsapp' },
@@ -257,7 +257,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['equipe', 'médicos', 'medicos', 'especialistas', 'quem atende', 'profissionais'],
-    resposta: '👩‍⚕️ **Nossa Equipe Multidisciplinar:**\n\n**Sócias Fundadoras:**\n- Dra. Vera Ângelo: Gastroenterologia e Motilidade\n- Dra. Eliane Basques Moura: Cirurgia Pediátrica\n\n**Especialistas:**\n- Dra. Amanda Araújo: Gastroenterologia e Motilidade Digestiva\n- Dr. Gabriel de Souza Fernandes Filho: Gastroenterologia\n- Dra. Anna Karoline: Fisioterapia Pélvica\n- Dra. Claudia Utsch: Gastroenterologia\n- Dra. Danielle Martins: Gastroenterologia\n- Dra. Camilla Mendes: Clínica Médica\n- Dra. Luiza Auarek: Nefrologia\n- Dra. Mariana Fernandes: Pediatria\n- Dra. Adrianna Buzatti Viana: Cirurgia Pediátrica\n- Dra. Raissa Dalat: Cirurgia Pediátrica\n\nTodos atuam de forma integrada sob gestão ISO 9001 💙',
+    resposta: '👩‍⚕️ **Nossa Equipe Multidisciplinar:**\n\n**Sócias Fundadoras:**\n- Dra. Vera Ângelo: Gastroenterologia e Motilidade\n- Dra. Eliane Basques Moura: Cirurgia Pediátrica\n\n**Especialistas:**\n- Dra. Amanda Araújo: Gastroenterologia e Motilidade Digestiva\n- Dr. Gabriel de Souza Fernandes Filho: Gastroenterologia\n- Dra. Anna Karoline: Fisioterapia Pélvica\n- Dra. Claudia Utsch: Gastroenterologia\n- Dra. Danielle Martins: Gastroenterologia\n- Dra. Camilla Mendes: Clínica Médica\n- Dra. Luiza Auarek: Nefrologia\n- Dra. Mariana Fernandes: Pediatria\n- Dra. Adrianna Buzatti Viana: Cirurgia Pediátrica (afastada no momento)\n- Dra. Raissa Dalat: Cirurgia Pediátrica\n\nTodos atuam de forma integrada sob gestão ISO 9001 💙',
     botoes: [
       { label: '👥 Conhecer toda a equipe', acao: 'link:/equipe' },
       { label: '📅 Agendar consulta', acao: 'whatsapp' },
@@ -394,7 +394,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['ensino', 'curso', 'treinamento', 'hands-on', 'capacitação'],
-    resposta: 'O **NU.V.E.M Ensino** oferece formação especializada para médicos e profissionais de saúde:\n\n🎓 Aperfeiçoamento Teórico (~R$ 450)\n🔬 Imersão Hands-On (R$ 2.200–5.000)\n📜 Certificação ISO 9001 inclusa no Hands-On\n\nTrilhas: Gastroenterologia & Motilidade · Saúde Pélvica · Halitose',
+    resposta: 'O **NU.V.E.M Ensino** oferece formação especializada para médicos e profissionais de saúde:\n\n🎓 Aperfeiçoamento Teórico (~R$ 450)\n🔬 Imersão Hands-On (R$ 2.200–5.000)\n📜 Certificação ISO 9001 inclusa no Hands-On\n\nTrilhas: Gastroenterologia & Motilidade · Saúde Pélvica · Halitose\n\n📱 Informações sobre os cursos: WhatsApp (31) 97229-1029',
     botoes: [
       { label: '🎓 Ver programas de ensino', acao: 'link:/ensino' },
       { label: '📧 Solicitar informações', acao: 'whatsapp' },
