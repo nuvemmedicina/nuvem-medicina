@@ -10,7 +10,7 @@ import { Breadcrumb }     from '@/components/ui/Breadcrumb'
 import { SectionWrapper } from '@/components/ui/SectionWrapper'
 import { CtaBanner }      from '@/components/ui/CtaBanner'
 import { IsoSeal }        from '@/components/icons/IsoSeal'
-import { EXAM_PDFS, EXAM_PDFS_EXTRA, EXAMES as EXAMES_PT } from '@/lib/data'
+import { EXAM_PDFS, EXAM_PDFS_EXTRA, EXAMES as EXAMES_PT, nomePdf } from '@/lib/data'
 import { convenioDoExame } from '@/lib/convenios'
 import { getExames, getEspecialidades } from '@/lib/content/catalog'
 import { getExameDetail, type PreparoCard } from '@/lib/content/exames-detail'
@@ -334,7 +334,7 @@ export default async function ExameSlugPage({ params }: Props) {
                     </h2>
                     {pdfUrl && (
                       <div className="flex flex-wrap gap-2 sm:justify-end">
-                        {[{ href: pdfUrl, nome: pdfExtra?.nomePrincipal }, ...(pdfExtra ? [{ href: pdfExtra.href, nome: pdfExtra.nome }] : [])].map(p => (
+                        {[{ href: pdfUrl, nome: nomePdf(pdfExtra?.nomePrincipal, locale) }, ...(pdfExtra?.outros ?? []).map(o => ({ href: o.href, nome: nomePdf(o.nome, locale) }))].map(p => (
                           <a
                             key={p.href}
                             href={p.href}

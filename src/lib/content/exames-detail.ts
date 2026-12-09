@@ -141,9 +141,10 @@ const DETAIL_PT: Record<string, ExameDetailData> = {
       { pergunta: 'Preciso ficar internado durante o exame?', resposta: 'Não. O exame é totalmente ambulatorial: o paciente volta para casa com o gravador portátil e retorna à clínica no dia seguinte para a retirada do equipamento.' },
       { pergunta: 'Quando esse exame é indicado?', resposta: 'É indicado em casos de refluxo refratário ao tratamento, sintomas atípicos como tosse crônica e rouquidão, e na avaliação pré e pós-operatória de cirurgia antirrefluxo.' },
       { pergunta: 'Preciso de preparo para a pHmetria?', resposta: 'Sim. Na pHmetria, o jejum absoluto é de 6 a 8 horas antes da instalação; na impedanciopHmetria, a partir das 22h da véspera. Os protetores gástricos (IBPs) são suspensos 10 dias antes, conforme orientação do médico solicitante. As orientações completas estão na seção de preparo desta página e nos PDFs de preparo.' },
+      { pergunta: 'A pHmetria pode ser feita em crianças?', resposta: 'Sim. A NU.V.E.M Medicina realiza a pHmetria esofágica pediátrica de 24 horas em crianças a partir de 4 meses. É preciso pedido médico, e o responsável legal acompanha a criança durante todo o exame. A instalação é feita às 8h, de segunda a quinta-feira. O preparo pediátrico está no PDF desta página.' },
       { pergunta: 'Onde fazer pHmetria e impedanciopHmetria em Belo Horizonte?', resposta: 'A NU.V.E.M Medicina realiza pHmetria e impedanciopHmetria esofágica de 24 horas na Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. O agendamento é feito pelo telefone (31) 2537-3131 ou pelo WhatsApp (31) 99726-1029, com o pedido médico em mãos.' },
     ],
-    espRel: ['motilidade-digestiva', 'gastroenterologia'],
+    espRel: ['motilidade-digestiva', 'gastroenterologia', 'pediatria'],
   },
   'testes-respiratorios': {
     indicacoes: [
@@ -315,9 +316,10 @@ const DETAIL_EN: Record<string, ExameDetailData> = {
       { pergunta: 'Do I need to be hospitalized during the exam?', resposta: 'No. The exam is fully ambulatory: the patient goes home with the portable recorder and returns to the clinic the next day to have the equipment removed.' },
       { pergunta: 'When is this exam indicated?', resposta: 'It’s indicated for reflux refractory to treatment, atypical symptoms such as chronic cough and hoarseness, and pre- and post-operative evaluation of anti-reflux surgery.' },
       { pergunta: 'Do I need to prepare for pH monitoring?', resposta: 'Yes. For pH monitoring, absolute fasting starts 6 to 8 hours before placement; for impedance-pH monitoring, from 10pm the night before. Gastric protectors (PPIs) are stopped 10 days before, as advised by the referring physician. Full instructions are in the preparation section of this page and in the preparation PDFs.' },
+      { pergunta: 'Can pH monitoring be done in children?', resposta: 'Yes. NU.V.E.M Medicina performs 24-hour pediatric esophageal pH monitoring in children from 4 months of age. A medical referral is required, and the legal guardian stays with the child throughout the exam. Placement is at 8am, Monday to Thursday. The pediatric preparation guide is in the PDF on this page.' },
       { pergunta: 'Where can I have pH and impedance-pH monitoring in Belo Horizonte?', resposta: 'NU.V.E.M Medicina performs 24-hour esophageal pH and impedance-pH monitoring at Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. Appointments can be booked by phone at +55 31 2537-3131 or on WhatsApp at +55 31 99726-1029, with the medical referral at hand.' },
     ],
-    espRel: ['motilidade-digestiva', 'gastroenterologia'],
+    espRel: ['motilidade-digestiva', 'gastroenterologia', 'pediatria'],
   },
   'testes-respiratorios': {
     indicacoes: [
@@ -489,9 +491,10 @@ const DETAIL_ES: Record<string, ExameDetailData> = {
       { pergunta: '¿Necesito estar hospitalizado durante el examen?', resposta: 'No. El examen es totalmente ambulatorio: el paciente regresa a casa con el grabador portátil y vuelve a la clínica al día siguiente para retirar el equipo.' },
       { pergunta: '¿Cuándo se indica este examen?', resposta: 'Se indica en casos de reflujo refractario al tratamiento, síntomas atípicos como tos crónica y ronquera, y en la evaluación pre y posoperatoria de cirugía antirreflujo.' },
       { pergunta: '¿Necesito preparación para la pHmetría?', resposta: 'Sí. En la pHmetría, el ayuno absoluto es de 6 a 8 horas antes de la colocación; en la impedanciopHmetría, desde las 22h de la víspera. Los protectores gástricos (IBP) se suspenden 10 días antes, según la indicación del médico solicitante. Las indicaciones completas están en la sección de preparación de esta página y en los PDF de preparación.' },
+      { pergunta: '¿La pHmetría se puede hacer en niños?', resposta: 'Sí. NU.V.E.M Medicina realiza la pHmetría esofágica pediátrica de 24 horas en niños a partir de los 4 meses. Se necesita orden médica, y el responsable legal acompaña al niño durante todo el examen. La colocación es a las 8h, de lunes a jueves. La preparación pediátrica está en el PDF de esta página.' },
       { pergunta: '¿Dónde hacer pHmetría e impedanciopHmetría en Belo Horizonte?', resposta: 'NU.V.E.M Medicina realiza pHmetría e impedanciopHmetría esofágica de 24 horas en Rua Ceará, 600 – Sala 101, Santa Efigênia, Belo Horizonte. La cita se agenda por teléfono al +55 31 2537-3131 o por WhatsApp al +55 31 99726-1029, con la solicitud médica en mano.' },
     ],
-    espRel: ['motilidade-digestiva', 'gastroenterologia'],
+    espRel: ['motilidade-digestiva', 'gastroenterologia', 'pediatria'],
   },
   'testes-respiratorios': {
     indicacoes: [

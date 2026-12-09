@@ -105,9 +105,20 @@ export const EXAM_PDFS: Record<string, string> = {
   'avaliacao-pelvica':         '/pdfs/preparo-avaliacao-pelvica-v2.pdf',
 }
 
-/** Exame com dois preparos na mesma página: o PDF principal e o segundo, com o nome de cada um. */
-export const EXAM_PDFS_EXTRA: Record<string, { nomePrincipal: string; nome: string; href: string }> = {
-  'phmetria-impedanciometria': { nomePrincipal: 'pHmetria', nome: 'ImpedanciopHmetria', href: '/pdfs/preparo-impedanciophmetria-v2.pdf' },
+/** Exame com mais de um preparo na mesma página: o PDF principal e os outros, com o nome de cada um. */
+type NomePdf = string | { 'pt-BR': string; en: string; es: string }
+export const EXAM_PDFS_EXTRA: Record<string, { nomePrincipal: NomePdf; outros: { nome: NomePdf; href: string }[] }> = {
+  'phmetria-impedanciometria': {
+    nomePrincipal: 'pHmetria',
+    outros: [
+      { nome: 'ImpedanciopHmetria', href: '/pdfs/preparo-impedanciophmetria-v2.pdf' },
+      { nome: { 'pt-BR': 'Pediátrica', en: 'Pediatric', es: 'Pediátrica' }, href: '/pdfs/preparo-phmetria-pediatrica-v2.pdf' },
+    ],
+  },
+}
+
+export function nomePdf(nome: NomePdf | undefined, locale: 'pt-BR' | 'en' | 'es'): string | undefined {
+  return typeof nome === 'string' || nome === undefined ? nome : nome[locale]
 }
 
 // ─── Exames ───────────────────────────────────────────────────────────────────
