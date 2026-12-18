@@ -80,10 +80,11 @@ const HERO_SLIDES_PT: HeroSlide[] = [
     },
   },
   {
-    // Curso de 12/12/2026. Depois da data, trocar de volta pelo slide do exame
-    // (ver histórico do git: id 'exame-teste-respiratorio').
+    // Curso gravado (aula ao vivo de 12/12/2026), vendido na NU.V.E.M Ensino.
+    // Para voltar ao slide do exame, ver o histórico do git
+    // (id 'exame-teste-respiratorio'), sem o título antigo "Diagnóstico Preciso".
     id:    'curso-testes-respiratorios',
-    badge: 'Curso online ao vivo · 12 de dezembro',
+    badge: 'Curso online · aula gravada',
     title: (
       <>
         Curso de Testes Respiratórios de{' '}
@@ -92,10 +93,10 @@ const HERO_SLIDES_PT: HeroSlide[] = [
     ),
     description: (
       <>
-        Uma manhã teórico-prática com a Dra. Vera Ângelo, em parceria com a Health Go,
-        transmitida ao vivo da NU.V.E.M Medicina: preparo, coleta, leitura no
-        equipamento e interpretação do resultado. 12 de dezembro, das 8h às 13h, com
-        gravação disponível por 1 ano e certificado de conclusão.
+        Aula teórico-prática com a Dra. Vera Ângelo, em parceria com a Health Go,
+        gravada na NU.V.E.M Medicina: preparo, coleta, leitura no equipamento e
+        interpretação do resultado. São 5 horas de aula para assistir quando quiser,
+        com acesso por 1 ano, apostila em PDF e certificado de conclusão.
       </>
     ),
     imagem: {
@@ -171,7 +172,7 @@ const HERO_SLIDES_EN: HeroSlide[] = [
   },
   {
     id:    'curso-testes-respiratorios',
-    badge: 'Live online course · December 12',
+    badge: 'Online course · recorded class',
     title: (
       <>
         Breath Testing Course:{' '}
@@ -180,10 +181,10 @@ const HERO_SLIDES_EN: HeroSlide[] = [
     ),
     description: (
       <>
-        A hands-on morning session with Dr. Vera Ângelo, in partnership with Health
-        Go, streamed live from NU.V.E.M Medicina: patient preparation, sampling,
-        device reading and result interpretation. December 12, 8 a.m. to 1 p.m.
-        (Brasília time), in Portuguese, with a recording available for 1 year and a
+        A theory-and-practice class with Dr. Vera Ângelo, in partnership with Health
+        Go, recorded at NU.V.E.M Medicina: patient preparation, sampling, device
+        reading and result interpretation. Five hours of class in Portuguese to watch
+        at your own pace, with 1-year access, course materials in English and a
         certificate of completion.
       </>
     ),
@@ -261,7 +262,7 @@ const HERO_SLIDES_ES: HeroSlide[] = [
   },
   {
     id:    'curso-testes-respiratorios',
-    badge: 'Curso online en vivo · 12 de diciembre',
+    badge: 'Curso online · clase grabada',
     title: (
       <>
         Curso de Pruebas Respiratorias de{' '}
@@ -270,11 +271,11 @@ const HERO_SLIDES_ES: HeroSlide[] = [
     ),
     description: (
       <>
-        Una mañana teórico-práctica con la Dra. Vera Ângelo, en alianza con Health Go,
-        transmitida en vivo desde NU.V.E.M Medicina: preparación, recolección, lectura
-        en el equipo e interpretación del resultado. 12 de diciembre, de 8 h a 13 h
-        (hora de Brasilia), en portugués, con grabación disponible por 1 año y
-        certificado de finalización.
+        Clase teórico-práctica con la Dra. Vera Ângelo, en alianza con Health Go,
+        grabada en NU.V.E.M Medicina: preparación, recolección, lectura en el equipo e
+        interpretación del resultado. Cinco horas de clase en portugués para ver a su
+        ritmo, con acceso por 1 año, material en español y certificado de
+        finalización.
       </>
     ),
     imagem: {
