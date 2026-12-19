@@ -358,7 +358,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['convenio', 'convênio', 'plano', 'saúde', 'unimed', 'amil'],
-    resposta: 'Os convênios dependem do profissional e do exame. Todos os profissionais também atendem particular, com recibo para reembolso.\n\nPela Unimed (Unipart, Unimax, Uniplan), os exames feitos por convênio são pHmetria esofágica, manometria esofágica convencional e manometria anorretal. Os demais exames são particulares.\n\nA lista por profissional está na página de convênios. Se tiver dúvida sobre o seu plano, a recepção confirma pelo WhatsApp.',
+    resposta: 'Os convênios dependem do profissional e do exame. Todos os profissionais também atendem particular, com recibo para reembolso.\n\nPela Unimed (Unipart, Unimax, Uniplan), os exames feitos por convênio são pHmetria esofágica, manometria esofágica convencional e manometria anorretal. Os demais exames são particulares.\n\nOs testes respiratórios não são feitos por convênio. Se o seu plano for de uma seguradora de saúde, você pode pedir o reembolso à seguradora com o recibo da clínica. A Unimed não faz reembolso desses testes.\n\nA lista por profissional está na página de convênios. Se tiver dúvida sobre o seu plano, a recepção confirma pelo WhatsApp.',
     botoes: [
       { label: '💳 Ver convênios por profissional', acao: 'link:/convenios-medicos' },
     ],
@@ -376,7 +376,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['teste respiratório', 'teste respiratorio', 'preparo respiratório', 'preparo respiratorio', 'exame respiratório', 'exame respiratorio'],
-    resposta: '💨 **Testes Respiratórios na NU.V.E.M:**\n\nRealizamos os seguintes testes, todos não invasivos e sem coleta de sangue:\n\n- 🔬 **SIBO** (H₂/CH₄/H₂S): supercrescimento bacteriano\n- 🦠 ***H. pylori*** (UREA): diagnóstico da bactéria\n- 💨 **Lactose**: intolerância à lactose\n- 💨 **Frutose**: intolerância à frutose\n\nPara qual exame você gostaria de ver o preparo?',
+    resposta: '💨 **Testes Respiratórios na NU.V.E.M:**\n\nRealizamos os seguintes testes, todos não invasivos e sem coleta de sangue:\n\n- 🔬 **SIBO** (H₂/CH₄/H₂S): supercrescimento bacteriano\n- 🦠 ***H. pylori*** (UREA): diagnóstico da bactéria\n- 💨 **Lactose**: intolerância à lactose\n- 💨 **Frutose**: intolerância à frutose\n\nOs testes não são feitos por convênio. Se o seu plano for de uma seguradora de saúde, você pode pedir o reembolso com o recibo da clínica. A Unimed não reembolsa esses testes.\n\nPara qual exame você gostaria de ver o preparo?',
     botoes: [
       { label: '🔬 Preparo SIBO', acao: 'preparo:respiratorio-sibo' },
       { label: '🦠 Preparo H. pylori', acao: 'preparo:respiratorio-hpylori' },
