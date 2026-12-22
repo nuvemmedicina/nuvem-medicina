@@ -210,8 +210,8 @@ export function PaginaProfissional({ p, foto, previa, versao }: Props) {
 
         <dl className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {faixa && <Info rotulo="Faixa etária" valor={faixa} />}
-          {tele && p.fazConsulta && <Info rotulo="Teleconsulta" valor={tele} />}
-          {!p.fazConsulta && <Info rotulo="Consulta" valor="Não faz consulta. Atende somente exames." />}
+          {tele && (p.fazConsulta || !exames) && <Info rotulo="Teleconsulta" valor={tele} />}
+          {!p.fazConsulta && exames && <Info rotulo="Consulta" valor="Não faz consulta. Atende somente exames." />}
           {dias && <Info rotulo="Dias de atendimento" valor={dias} />}
         </dl>
         {convenios.length > 0 && (

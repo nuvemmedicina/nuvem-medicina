@@ -6,6 +6,7 @@ import {
   confirmado, ehPendente,
   type MembroSemPagina, type Profissional, type Registro, type Servico,
 } from './profissionais'
+import { PARTICULAR_E_CONVENIO } from './convenios'
 
 type Pessoa = Pick<Profissional, 'nome' | 'tratamento' | 'profissao' | 'registro' | 'especialidadeExibida'>
 
@@ -74,6 +75,7 @@ export const ROTULO_TIPO: Record<Servico['tipo'], string> = {
   consulta: 'Consulta',
   exame: 'Exame',
   reabilitacao: 'Reabilitação',
+  atendimento: 'Atendimento',
 }
 
 // ─── Atendimento e FAQ ───────────────────────────────────────────────────────
@@ -105,17 +107,27 @@ export const LISTA_O_QUE_LEVAR = [
   'Lista de medicamentos em uso',
 ]
 
+/** Para quem não tem exames citados na página. */
+const LISTA_O_QUE_LEVAR_SEM_EXAMES = [
+  'Documento com foto',
+  'Carteirinha do convênio',
+  'Lista de medicamentos em uso',
+]
+
 export type Faq = { pergunta: string; resposta: string; lista?: string[]; nota?: string }
 
 export function perguntasFrequentes(p: Profissional): Faq[] {
   const quem = nomeCompleto(p)
 
   const exames = temExames(p)
+  // Sem lista de planos (Dra. Amanda e Dr. Gabriel): a recepção informa quais.
+  const semListaDePlanos = p.oQueFazNaNuvem.some(s => s.convenios === PARTICULAR_E_CONVENIO)
   const pedido: Faq = {
     pergunta: 'Precisa de pedido médico?',
     resposta:
       exames && p.fazConsulta ? `Para exames, sim: o pedido médico é obrigatório. Para a consulta, ${CONFIRMAR_MINUSCULA}`
       : exames ? 'Sim. Os exames precisam de pedido médico.'
+      : !p.fazConsulta ? CONFIRMAR_NO_AGENDAMENTO
       : `Para a consulta, ${CONFIRMAR_MINUSCULA}`,
   }
 
@@ -128,6 +140,7 @@ export function perguntasFrequentes(p: Profissional): Faq[] {
     // Regra da lista de convênios validada em 08/11/2026: plano fora da lista
     // do profissional não é atendido; oferece-se o atendimento particular.
     nota: linhas.length === 0 ? undefined
+      : semListaDePlanos ? 'A recepção informa quais convênios são atendidos, pelo WhatsApp ou telefone.'
       : faltaAlgum ? `Para os demais atendimentos, ${CONFIRMAR_MINUSCULA}`
       : linhas.every(l => l.convenios === 'Somente particular') ? 'Todo atendimento particular tem recibo para reembolso, que o paciente verifica com o próprio plano.'
       : 'Se o plano não estiver na lista, o atendimento pode ser particular, com recibo para reembolso.',
@@ -136,7 +149,7 @@ export function perguntasFrequentes(p: Profissional): Faq[] {
   const tele = textoTeleconsulta(p)
   const teleconsulta: Faq = {
     pergunta: 'Faz teleconsulta?',
-    resposta: !p.fazConsulta
+    resposta: !p.fazConsulta && exames
       ? `Não. ${p.tratamento === 'Dr.' ? 'O' : 'A'} ${quem} realiza exames presenciais na NU.V.E.M e não faz consulta.`
       : tele ? (tele.endsWith(".") ? tele : `${tele}.`) : CONFIRMAR_NO_AGENDAMENTO,
   }
@@ -147,7 +160,7 @@ export function perguntasFrequentes(p: Profissional): Faq[] {
     resposta: faixa ? `${faixa}.` : CONFIRMAR_NO_AGENDAMENTO,
   }
 
-  const levar: Faq = { pergunta: 'O que levar?', resposta: 'Leve no dia do atendimento:', lista: LISTA_O_QUE_LEVAR }
+  const levar: Faq = { pergunta: 'O que levar?', resposta: 'Leve no dia do atendimento:', lista: semListaDePlanos ? LISTA_O_QUE_LEVAR_SEM_EXAMES : LISTA_O_QUE_LEVAR }
 
   return [pedido, convenio, teleconsulta, idade, levar]
 }
@@ -158,7 +171,7 @@ export function passosDoAtendimento(p: Profissional): { titulo: string; texto: s
   return [
     { titulo: 'Agendamento', texto: 'Pelo WhatsApp ou pelo telefone da clínica.' },
     { titulo: 'Preparo', texto: exames ? 'A clínica envia as orientações de preparo do exame.' : 'A clínica envia as orientações para o dia do atendimento.' },
-    { titulo: exames && p.fazConsulta ? 'Exame ou consulta' : exames ? 'Exame' : p.oQueFazNaNuvem.length > 0 ? 'Consulta' : 'Atendimento', texto: 'Atendimento na NU.V.E.M, na Rua Ceará, 600, em Belo Horizonte.' },
+    { titulo: exames && p.fazConsulta ? 'Exame ou consulta' : exames ? 'Exame' : p.oQueFazNaNuvem.some(s => s.tipo !== 'atendimento') ? 'Consulta' : 'Atendimento', texto: 'Atendimento na NU.V.E.M, na Rua Ceará, 600, em Belo Horizonte.' },
     exames
       ? { titulo: 'Laudo', texto: 'Enviado para o médico que pediu o exame, com rastreabilidade pela gestão certificada na norma ISO 9001.' }
       : { titulo: 'Registro', texto: 'Atendimento registrado em prontuário, com rastreabilidade pela gestão certificada na norma ISO 9001.' },

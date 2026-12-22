@@ -5,7 +5,8 @@
  * Origem: lista oficial da clínica para a Dr.IAgenda, versão de 09/11/2026
  * (Intercâmbio e planos Unimed não atendidos: confirmados pela gestão em 13/11/2026)
  * (docs/anamnese-ia/respostas/documentos-finais/anexos/03-lista-e-regras-de-convenio.md).
- * Em 22/12/2026: exames do esôfago pela Unimed são com a Dra. Vera; Dra. Amanda, somente particular.
+ * Em 22/12/2026: exames do esôfago pela Unimed são com a Dra. Vera; Dra. Amanda e Dr. Gabriel,
+ * "Particular e convênio", sem citar planos nem exames (quais convênios: a recepção informa).
  * Ao mudar um convênio, mude aqui e no documento da anamnese.
  *
  * Fora do site, de propósito:
@@ -16,6 +17,9 @@
  */
 
 export const UNIMED_PLANOS = 'Unimed (Unipart, Unimax, Uniplan)'
+
+/** Quando a clínica não informa quais planos: a recepção responde. */
+export const PARTICULAR_E_CONVENIO = 'Particular e convênio'
 
 export type ConvenioProfissional = {
   nome:      string
@@ -29,9 +33,9 @@ export const CONVENIOS_POR_PROFISSIONAL: ConvenioProfissional[] = [
   { nome: 'Dra. Claudia Utsch',                   area: 'Gastroenterologia',                       convenios: UNIMED_PLANOS },
   { nome: 'Dra. Camilla Mendes',                  area: 'Clínica Médica',                          convenios: UNIMED_PLANOS },
   { nome: 'Dra. Mariana Fernandes',               area: 'Pediatria',                               convenios: 'Unimed (Unimed Seguros, Unipart e Unimax)' },
-  { nome: 'Dra. Amanda Araújo',                   area: 'Gastroenterologia e Motilidade Digestiva', convenios: 'Somente particular' },
+  { nome: 'Dra. Amanda Araújo',                   area: 'Gastroenterologia e Motilidade Digestiva', convenios: PARTICULAR_E_CONVENIO },
   { nome: 'Dra. Eliane Basques',                  area: 'Cirurgia Pediátrica',                     convenios: `Manometria anorretal: ${UNIMED_PLANOS} ou particular` },
-  { nome: 'Dr. Gabriel de Souza Fernandes Filho', area: 'Gastroenterologia',                       convenios: 'Somente particular' },
+  { nome: 'Dr. Gabriel de Souza Fernandes Filho', area: 'Gastroenterologia',                       convenios: PARTICULAR_E_CONVENIO },
   { nome: 'Dra. Raissa Dalat',                    area: 'Cirurgia Pediátrica',                     convenios: 'Somente particular' },
   { nome: 'Dra. Anna Karoline Rocha',             area: 'Fisioterapia Pélvica',                    convenios: 'Somente particular' },
   { nome: 'Dra. Adrianna Buzatti Viana',          area: 'Cirurgia Pediátrica',                     convenios: 'Consulte a recepção' },
@@ -113,6 +117,8 @@ export function convenioParaPrompt(): string {
     ...CONVENIOS_POR_PROFISSIONAL.map(p => `- ${p.nome} (${p.area}): ${p.convenios}`),
     '',
     ...REGRAS_CONVENIO.map(r => `- ${r}`),
+    '',
+    'Exceção: a Dra. Amanda Araújo e o Dr. Gabriel atendem particular e convênio. Se perguntarem quais convênios eles atendem, inclusive Unimed ou outro plano pelo nome, não confirmar nem negar nenhum plano: orientar a falar com a recepção, que informa quais.',
     '',
     'A nuvete não confirma cobertura de procedimento: informa a lista acima e, se o plano da pessoa não estiver nela ou houver dúvida de cobertura, orienta falar com a equipe pelo WhatsApp. Lista completa em https://www.nuvemmedicina.com.br/convenios-medicos.',
   ].join('\n')

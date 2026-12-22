@@ -54,7 +54,7 @@ export type Registro =
   | { conselho: 'CRM'; uf: Talvez<'MG'>; numero: string; rqes: Rqe[] }
   | { conselho: 'Crefito'; regiao: '4'; numero: string }
 
-export type TipoServico = 'consulta' | 'exame' | 'reabilitacao'
+export type TipoServico = 'consulta' | 'exame' | 'reabilitacao' | 'atendimento'
 
 export type Servico = {
   nome: string
@@ -408,13 +408,13 @@ export const PROFISSIONAIS: Profissional[] = [
     areasDeAtuacao: ['Gastroenterologia clínica'],
     bio: 'Médico pela UFJF, com residência em Gastroenterologia pelo IPSEMG. Atua nos hospitais Eduardo de Menezes, Orizonti e Mater Dei.',
     oQueFazNaNuvem: [
-      { nome: 'Consulta', tipo: 'consulta', convenios: 'Somente particular' },
+      { nome: 'Consulta', tipo: 'consulta', convenios: 'Particular e convênio' },
     ],
     faixaEtaria: 'A partir de 15 anos',
     teleconsulta: { oferece: false },
     fazConsulta: true,
     // Consultas ainda sem horário fixo (resposta dele em 12/11/2026). Desde
-    // 22/12/2026 não realiza exames na clínica: só consulta, particular.
+    // 22/12/2026 (gestão): só "particular e convênio", sem mencionar exames.
     foto: fotoSite('/images/dr-Gabriel-de-Souza-Fernandes-Filho.jpg', 1691),
     pendencias: [],
     fase: 1,
@@ -443,25 +443,13 @@ export const PROFISSIONAIS: Profissional[] = [
     areasDeAtuacao: ['Motilidade digestiva', 'Disfagia', 'Refluxo', 'Acalasia'],
     bio: 'Gastroenterologista com atuação em motilidade, disfagia, refluxo e acalasia.',
     oQueFazNaNuvem: [
-      { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'pHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
-      { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
+      // Só "particular e convênio", sem mencionar exames (gestão, 22/12/2026).
+      { nome: 'Atendimento', tipo: 'atendimento', convenios: 'Particular e convênio' },
     ],
-    quandoProcurar: {
-      validacao: { por: 'Dra. Vera Ângelo', data: '2026-11-09' },
-      itens: [
-        { texto: 'Dificuldade para engolir', fonte: 'manometria-esofagica' },
-        { texto: 'Suspeita de acalasia', fonte: 'manometria-esofagica' },
-        { texto: 'Refluxo que continua mesmo com o tratamento', fonte: 'manometria-esofagica' },
-        { texto: 'Dor no peito quando o coração já foi avaliado', fonte: 'manometria-esofagica' },
-        { texto: 'Tosse ou rouquidão que o médico relaciona ao refluxo', fonte: 'phmetria-impedanciometria' },
-      ],
-    },
     faixaEtaria: 'A partir de 15 anos',
     teleconsulta: { oferece: false },
     fazConsulta: false,
-    diasDeAtendimento: 'Exames de segunda a quinta-feira, das 8h às 12h',
+    diasDeAtendimento: 'Segunda a quinta-feira, das 8h às 12h',
     foto: fotoSite('/images/Amanda-Araujo.jpg', 1691),
     pendencias: [],
     fase: 1,
