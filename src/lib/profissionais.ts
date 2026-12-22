@@ -54,7 +54,7 @@ export type Registro =
   | { conselho: 'CRM'; uf: Talvez<'MG'>; numero: string; rqes: Rqe[] }
   | { conselho: 'Crefito'; regiao: '4'; numero: string }
 
-export type TipoServico = 'consulta' | 'exame' | 'reabilitacao'
+export type TipoServico = 'consulta' | 'exame' | 'reabilitacao' | 'atendimento'
 
 export type Servico = {
   nome: string
@@ -196,6 +196,8 @@ export const PROFISSIONAIS: Profissional[] = [
       { nome: 'Teste respiratório para intolerância à lactose', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'testes-respiratorios' },
       { nome: 'Teste respiratório para intolerância à frutose', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'testes-respiratorios' },
       { nome: 'Teste respiratório para H. pylori', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'testes-respiratorios' },
+      { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
+      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'manometria-esofagica' },
       { nome: 'pHmetria esofágica', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'phmetria-impedanciometria' },
       { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
     ],
@@ -259,8 +261,8 @@ export const PROFISSIONAIS: Profissional[] = [
     // depois, com pHmetria, impedanciopHmetria e faixa "Crianças e adultos"
     // (pedido da gestão, 10/11/2026).
     aprovacoes: {
-      medico:  { data: '2026-11-13', versao: '88cff3e3e0', por: 'Dra. Vera Ângelo' },
-      clinica: { data: '2026-11-13', versao: '88cff3e3e0', por: 'Ana Paula, gestão do site, em nome da clínica' },
+      medico:  { data: '2026-12-22', versao: '05f1a84db3', por: 'Dra. Vera Ângelo' },
+      clinica: { data: '2026-12-22', versao: '05f1a84db3', por: 'Ana Paula, gestão do site, em nome da clínica' },
     },
   },
 
@@ -403,40 +405,24 @@ export const PROFISSIONAIS: Profissional[] = [
       ],
     },
     especialidadeExibida: 'Gastroenterologia',
-    areasDeAtuacao: ['Manometria esofágica', 'pHmetria e impedanciopHmetria'],
-    bio: 'Médico pela UFJF, com residência em Gastroenterologia pelo IPSEMG. Realiza manometria, pHmetria e impedanciopHmetria na NU.V.E.M. Atua nos hospitais Eduardo de Menezes, Orizonti e Mater Dei.',
+    areasDeAtuacao: ['Gastroenterologia clínica'],
+    bio: 'Médico pela UFJF, com residência em Gastroenterologia pelo IPSEMG. Atua nos hospitais Eduardo de Menezes, Orizonti e Mater Dei.',
     oQueFazNaNuvem: [
-      { nome: 'Consulta', tipo: 'consulta', convenios: 'Somente particular' },
-      { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'pHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
-      { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
+      { nome: 'Consulta', tipo: 'consulta', convenios: 'Particular e convênio' },
     ],
-    quandoProcurar: {
-      validacao: { por: 'Dra. Vera Ângelo', data: '2026-11-09' },
-      itens: [
-        { texto: 'Dificuldade para engolir', fonte: 'manometria-esofagica' },
-        { texto: 'Refluxo que continua mesmo com o tratamento', fonte: 'manometria-esofagica' },
-        { texto: 'Dor no peito quando o coração já foi avaliado', fonte: 'manometria-esofagica' },
-        { texto: 'Tosse ou rouquidão que o médico relaciona ao refluxo', fonte: 'phmetria-impedanciometria' },
-        { texto: 'Avaliação antes ou depois de cirurgia para refluxo', fonte: 'phmetria-impedanciometria' },
-      ],
-    },
     faixaEtaria: 'A partir de 15 anos',
     teleconsulta: { oferece: false },
     fazConsulta: true,
-    // Consultas ainda sem horário fixo (resposta dele em 12/11/2026).
-    diasDeAtendimento: 'Exames às terças-feiras, das 8h às 10h',
+    // Consultas ainda sem horário fixo (resposta dele em 12/11/2026). Desde
+    // 22/12/2026 (gestão): só "particular e convênio", sem mencionar exames.
     foto: fotoSite('/images/dr-Gabriel-de-Souza-Fernandes-Filho.jpg', 1691),
-    pendencias: [
-      'Consulta: os dados de 06/11 diziam que ele só faz exames; a tabela validada de 08/11 inclui consulta particular. A página segue a tabela.',
-    ],
+    pendencias: [],
     fase: 1,
     status: 'aprovada',
-    // Aprovação do profissional informada pela gestão do site em 09/11/2026.
+    // Aprovação do profissional informada pela gestão do site em 22/12/2026.
     aprovacoes: {
-      medico:  { data: '2026-11-13', versao: '127624ef42', por: 'Dr. Gabriel de Souza Fernandes Filho' },
-      clinica: { data: '2026-11-13', versao: '127624ef42', por: 'Ana Paula, gestão do site, em nome da clínica' },
+      medico:  { data: '2026-12-22', versao: '555eaa7cfc', por: 'Dr. Gabriel de Souza Fernandes Filho' },
+      clinica: { data: '2026-12-22', versao: '555eaa7cfc', por: 'Ana Paula, gestão do site, em nome da clínica' },
     },
   },
 
@@ -457,33 +443,21 @@ export const PROFISSIONAIS: Profissional[] = [
     areasDeAtuacao: ['Motilidade digestiva', 'Disfagia', 'Refluxo', 'Acalasia'],
     bio: 'Gastroenterologista com atuação em motilidade, disfagia, refluxo e acalasia.',
     oQueFazNaNuvem: [
-      { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'manometria-esofagica' },
-      { nome: 'pHmetria esofágica', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'phmetria-impedanciometria' },
-      { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
+      // Só "particular e convênio", sem mencionar exames (gestão, 22/12/2026).
+      { nome: 'Atendimento', tipo: 'atendimento', convenios: 'Particular e convênio' },
     ],
-    quandoProcurar: {
-      validacao: { por: 'Dra. Vera Ângelo', data: '2026-11-09' },
-      itens: [
-        { texto: 'Dificuldade para engolir', fonte: 'manometria-esofagica' },
-        { texto: 'Suspeita de acalasia', fonte: 'manometria-esofagica' },
-        { texto: 'Refluxo que continua mesmo com o tratamento', fonte: 'manometria-esofagica' },
-        { texto: 'Dor no peito quando o coração já foi avaliado', fonte: 'manometria-esofagica' },
-        { texto: 'Tosse ou rouquidão que o médico relaciona ao refluxo', fonte: 'phmetria-impedanciometria' },
-      ],
-    },
     faixaEtaria: 'A partir de 15 anos',
     teleconsulta: { oferece: false },
     fazConsulta: false,
-    diasDeAtendimento: 'Exames de segunda a quinta-feira, das 8h às 12h',
+    diasDeAtendimento: 'Segunda a quinta-feira, das 8h às 12h',
     foto: fotoSite('/images/Amanda-Araujo.jpg', 1691),
     pendencias: [],
     fase: 1,
     status: 'aprovada',
-    // Aprovação do profissional informada pela gestão do site em 09/11/2026.
+    // Aprovação do profissional informada pela gestão do site em 22/12/2026.
     aprovacoes: {
-      medico:  { data: '2026-11-13', versao: '8d5279cb11', por: 'Dra. Amanda Araújo' },
-      clinica: { data: '2026-11-13', versao: '8d5279cb11', por: 'Ana Paula, gestão do site, em nome da clínica' },
+      medico:  { data: '2026-12-22', versao: 'ecd545f9e9', por: 'Dra. Amanda Araújo' },
+      clinica: { data: '2026-12-22', versao: 'ecd545f9e9', por: 'Ana Paula, gestão do site, em nome da clínica' },
     },
   },
 

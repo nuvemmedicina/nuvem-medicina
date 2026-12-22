@@ -322,7 +322,7 @@ const DETAIL_PT: Record<string, DetailData> = {
     diferenciais: [
       'Manometria de alta resolução (HRM) com análise Chicago Classification v4.0, padrão internacional',
       'Um dos poucos centros em BH com pHmetria + impedânciometria combinada',
-      'Dr. Gabriel de Souza Fernandes Filho, gastroenterologista (CRM 81843 · RQE 61806) com atuação em motilidade digestiva',
+      'Dra. Vera Ângelo, gastroenterologista (CRM-MG 22284 · RQE 10411) com atuação em motilidade digestiva',
       'Laudos com traçados completos e recomendações terapêuticas individualizadas',
       'Certificação ISO 9001: padronização e rastreabilidade de todos os exames',
     ],
@@ -338,7 +338,6 @@ const DETAIL_PT: Record<string, DetailData> = {
     },
     especialistas: [
       { nome: 'Dra. Vera Ângelo',   esp: 'Gastroenterologia e Motilidade', crm: 'CRM-MG 22284', foto: '/images/dra-vera.jpg', href: '/dra-vera-angelo' },
-      { nome: 'Dr. Gabriel de Souza Fernandes Filho', esp: 'Gastroenterologia', crm: '', foto: '/images/dr-Gabriel-de-Souza-Fernandes-Filho.jpg' },
     ],
     exames: ['manometria-esofagica', 'manometria-anorretal', 'phmetria-impedanciometria'],
     faqs: [
@@ -645,7 +644,7 @@ const DETAIL_EN: Record<string, DetailData> = {
     diferenciais: [
       'High-resolution manometry (HRM) with Chicago Classification v4.0 analysis, the international standard',
       'One of the few centers in Belo Horizonte with combined pH monitoring + impedance',
-      'Dr. Gabriel de Souza Fernandes Filho, gastroenterologist (CRM 81843 · RQE 61806) working in digestive motility',
+      'Dr. Vera Ângelo, gastroenterologist (CRM-MG 22284 · RQE 10411) working in digestive motility',
       'Reports with complete tracings and individualized treatment recommendations',
       'ISO 9001 certification: standardization and traceability of every exam',
     ],
@@ -661,7 +660,6 @@ const DETAIL_EN: Record<string, DetailData> = {
     },
     especialistas: [
       { nome: 'Dra. Vera Ângelo',   esp: 'Gastroenterology and Motility', crm: 'CRM-MG 22284', foto: '/images/dra-vera.jpg', href: '/dra-vera-angelo' },
-      { nome: 'Dr. Gabriel de Souza Fernandes Filho', esp: 'Gastroenterology', crm: '', foto: '/images/dr-Gabriel-de-Souza-Fernandes-Filho.jpg' },
     ],
     exames: ['manometria-esofagica', 'manometria-anorretal', 'phmetria-impedanciometria'],
     faqs: [
@@ -968,7 +966,7 @@ const DETAIL_ES: Record<string, DetailData> = {
     diferenciais: [
       'Manometría de alta resolución (HRM) con análisis según la Clasificación de Chicago v4.0, estándar internacional',
       'Uno de los pocos centros en Belo Horizonte con pHmetría + impedancia combinadas',
-      'Dr. Gabriel de Souza Fernandes Filho, gastroenterólogo (CRM 81843 · RQE 61806) con actuación en motilidad digestiva',
+      'Dra. Vera Ângelo, gastroenteróloga (CRM-MG 22284 · RQE 10411) con actuación en motilidad digestiva',
       'Informes con trazados completos y recomendaciones terapéuticas individualizadas',
       'Certificación ISO 9001: estandarización y trazabilidad de todos los exámenes',
     ],
@@ -984,7 +982,6 @@ const DETAIL_ES: Record<string, DetailData> = {
     },
     especialistas: [
       { nome: 'Dra. Vera Ângelo',   esp: 'Gastroenterología y Motilidad', crm: 'CRM-MG 22284', foto: '/images/dra-vera.jpg', href: '/dra-vera-angelo' },
-      { nome: 'Dr. Gabriel de Souza Fernandes Filho', esp: 'Gastroenterología', crm: '', foto: '/images/dr-Gabriel-de-Souza-Fernandes-Filho.jpg' },
     ],
     exames: ['manometria-esofagica', 'manometria-anorretal', 'phmetria-impedanciometria'],
     faqs: [
