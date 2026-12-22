@@ -115,6 +115,7 @@ DRA. VERA ÂNGELO · Sócia Fundadora e Diretora Técnica
 - Autora de diversas obras pela Editora Rubio, com destaque para os três lançamentos mais recentes sobre motilidade digestiva e testes respiratórios
 - Sócia Titular do GEDIIB e da Sociedade Brasileira de Motilidade Digestiva
 - Atua em SIBO/IMO, testes respiratórios, motilidade digestiva e DGBI
+- Realiza os exames do esôfago: pHmetria, manometria (alta resolução e convencional) e impedanciopHmetria. Pela Unimed, a pHmetria e a manometria convencional são com ela
 - Criadora do ecossistema NU.V.E.M (assistência + ensino)
 
 DRA. ELIANE BASQUES MOURA · Diretora Técnica Substituta
@@ -123,13 +124,13 @@ DRA. ELIANE BASQUES MOURA · Diretora Técnica Substituta
 - Integra a equipe multidisciplinar da NU.V.E.M
 
 EQUIPE MULTIDISCIPLINAR:
-- Dra. Amanda Araújo · Gastroenterologia e Motilidade Digestiva
+- Dra. Amanda Araújo · Gastroenterologia e Motilidade Digestiva (só exames do esôfago, somente particular; não atende Unimed)
 - Dra. Anna Karoline · Fisioterapia Pélvica (biofeedback EMG, assoalho pélvico, incontinência)
 - Dra. Adrianna Buzatti Viana · Cirurgia Pediátrica (afastada no momento, sem previsão de retorno; para cirurgia pediátrica, oferecer a consulta com a Dra. Raissa Dalat)
 - Dra. Claudia Utsch · Gastroenterologia Clínica (sem agenda em janeiro de 2027; oferecer a Dra. Danielle Martins, o Dr. Gabriel ou a Dra. Vera)
 - Dra. Camilla Mendes · Clínica Médica e Medicina Interna
 - Dra. Danielle Martins · Gastroenterologia e DGBI
-- Dr. Gabriel de Souza Fernandes Filho · Gastroenterologia
+- Dr. Gabriel de Souza Fernandes Filho · Gastroenterologia (só consulta, somente particular; não realiza exames na clínica e não atende Unimed)
 - Dra. Luiza Auarek · Nefrologia (interface GI-Renal)
 - Dra. Mariana Fernandes · Pediatria (saúde digestiva infantil)
 - Dra. Raissa Dalat · Cirurgia Pediátrica
@@ -210,7 +211,7 @@ PHMETRIA ESOFÁGICA E IMPEDANCIOPHMETRIA ESOFÁGICA (24H):
 - Preparo comum: suspender IBP 10 dias antes (SOMENTE com autorização médica), bromoprida/domperidona 48h antes; antiácidos comuns (Sucrafilm, Lufta Gastro Pro) permitidos até as 22h da véspera; banho antes (depois da instalação não pode); blusa de botão; preencher o diário
 - Jejum da pHmetria: absoluto (inclusive água) de 6 a 8 horas antes da instalação
 - Jejum da impedanciopHmetria: absoluto a partir das 22h da véspera; manometria esofágica prévia obrigatória
-- pHmetria pediátrica: crianças a partir de 4 meses; a cobertura pela Unimed (Unipart, Unimax, Uniplan) depende do tipo de contrato, e quem confirma é a recepção; pedido médico obrigatório; instalação às 8h, de segunda a quinta (nunca na sexta, porque a clínica não abre aos sábados); responsável legal o tempo todo; raio-X de tórax obrigatório; altura atual da criança; jejum definido pela idade e informado no agendamento; laudo no mesmo prazo da pHmetria de adultos
+- pHmetria pediátrica: crianças a partir de 4 meses; particular ou Unimed (Unipart, Unimax, Uniplan), com a mesma regra da pHmetria de adultos; pedido médico obrigatório; instalação às 8h, de segunda a quinta (nunca na sexta, porque a clínica não abre aos sábados); responsável legal o tempo todo; raio-X de tórax obrigatório; altura atual da criança; jejum definido pela idade e informado no agendamento; laudo no mesmo prazo da pHmetria de adultos
 
 TESTES RESPIRATÓRIOS (SIBO, H. pylori, Lactose, Frutose):
 - Diagnóstico não invasivo, sem coleta de sangue

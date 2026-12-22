@@ -196,6 +196,8 @@ export const PROFISSIONAIS: Profissional[] = [
       { nome: 'Teste respiratório para intolerância à lactose', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'testes-respiratorios' },
       { nome: 'Teste respiratório para intolerância à frutose', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'testes-respiratorios' },
       { nome: 'Teste respiratório para H. pylori', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'testes-respiratorios' },
+      { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
+      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'manometria-esofagica' },
       { nome: 'pHmetria esofágica', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'phmetria-impedanciometria' },
       { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
     ],
@@ -403,34 +405,18 @@ export const PROFISSIONAIS: Profissional[] = [
       ],
     },
     especialidadeExibida: 'Gastroenterologia',
-    areasDeAtuacao: ['Manometria esofágica', 'pHmetria e impedanciopHmetria'],
-    bio: 'Médico pela UFJF, com residência em Gastroenterologia pelo IPSEMG. Realiza manometria, pHmetria e impedanciopHmetria na NU.V.E.M. Atua nos hospitais Eduardo de Menezes, Orizonti e Mater Dei.',
+    areasDeAtuacao: ['Gastroenterologia clínica'],
+    bio: 'Médico pela UFJF, com residência em Gastroenterologia pelo IPSEMG. Atua nos hospitais Eduardo de Menezes, Orizonti e Mater Dei.',
     oQueFazNaNuvem: [
       { nome: 'Consulta', tipo: 'consulta', convenios: 'Somente particular' },
-      { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'pHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
-      { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
     ],
-    quandoProcurar: {
-      validacao: { por: 'Dra. Vera Ângelo', data: '2026-11-09' },
-      itens: [
-        { texto: 'Dificuldade para engolir', fonte: 'manometria-esofagica' },
-        { texto: 'Refluxo que continua mesmo com o tratamento', fonte: 'manometria-esofagica' },
-        { texto: 'Dor no peito quando o coração já foi avaliado', fonte: 'manometria-esofagica' },
-        { texto: 'Tosse ou rouquidão que o médico relaciona ao refluxo', fonte: 'phmetria-impedanciometria' },
-        { texto: 'Avaliação antes ou depois de cirurgia para refluxo', fonte: 'phmetria-impedanciometria' },
-      ],
-    },
     faixaEtaria: 'A partir de 15 anos',
     teleconsulta: { oferece: false },
     fazConsulta: true,
-    // Consultas ainda sem horário fixo (resposta dele em 12/11/2026).
-    diasDeAtendimento: 'Exames às terças-feiras, das 8h às 10h',
+    // Consultas ainda sem horário fixo (resposta dele em 12/11/2026). Desde
+    // 22/12/2026 não realiza exames na clínica: só consulta, particular.
     foto: fotoSite('/images/dr-Gabriel-de-Souza-Fernandes-Filho.jpg', 1691),
-    pendencias: [
-      'Consulta: os dados de 06/11 diziam que ele só faz exames; a tabela validada de 08/11 inclui consulta particular. A página segue a tabela.',
-    ],
+    pendencias: [],
     fase: 1,
     status: 'aprovada',
     // Aprovação do profissional informada pela gestão do site em 09/11/2026.
@@ -458,8 +444,8 @@ export const PROFISSIONAIS: Profissional[] = [
     bio: 'Gastroenterologista com atuação em motilidade, disfagia, refluxo e acalasia.',
     oQueFazNaNuvem: [
       { nome: 'Manometria esofágica de alta resolução', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
-      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'manometria-esofagica' },
-      { nome: 'pHmetria esofágica', tipo: 'exame', convenios: `Particular ou ${UNIMED}`, exameSlug: 'phmetria-impedanciometria' },
+      { nome: 'Manometria esofágica convencional', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'manometria-esofagica' },
+      { nome: 'pHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
       { nome: 'ImpedanciopHmetria esofágica', tipo: 'exame', convenios: 'Somente particular', exameSlug: 'phmetria-impedanciometria' },
     ],
     quandoProcurar: {

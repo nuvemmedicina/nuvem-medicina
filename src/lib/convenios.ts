@@ -5,6 +5,7 @@
  * Origem: lista oficial da clínica para a Dr.IAgenda, versão de 09/11/2026
  * (Intercâmbio e planos Unimed não atendidos: confirmados pela gestão em 13/11/2026)
  * (docs/anamnese-ia/respostas/documentos-finais/anexos/03-lista-e-regras-de-convenio.md).
+ * Em 22/12/2026: exames do esôfago pela Unimed são com a Dra. Vera; Dra. Amanda, somente particular.
  * Ao mudar um convênio, mude aqui e no documento da anamnese.
  *
  * Fora do site, de propósito:
@@ -23,12 +24,12 @@ export type ConvenioProfissional = {
 }
 
 export const CONVENIOS_POR_PROFISSIONAL: ConvenioProfissional[] = [
-  { nome: 'Dra. Vera Ângelo',                     area: 'Gastroenterologia e Motilidade',          convenios: `${UNIMED_PLANOS} e Amagis Saúde` },
+  { nome: 'Dra. Vera Ângelo',                     area: 'Gastroenterologia e Motilidade',          convenios: `Consulta: ${UNIMED_PLANOS} e Amagis Saúde. pHmetria esofágica e manometria esofágica convencional: ${UNIMED_PLANOS}` },
   { nome: 'Dra. Danielle Martins',                area: 'Gastroenterologia e Motilidade',          convenios: 'Agros, Allianz, Amagis, Amil, AMMP, Assefaz, Saúde Caixa, Care Plus, Cemig, Cenibra, Copass, Correios (Postal), Desban, Fundação Libertas, Fundaffemg, Fusex, Omint, Petrobras, Proasa e Vale' },
   { nome: 'Dra. Claudia Utsch',                   area: 'Gastroenterologia',                       convenios: UNIMED_PLANOS },
   { nome: 'Dra. Camilla Mendes',                  area: 'Clínica Médica',                          convenios: UNIMED_PLANOS },
   { nome: 'Dra. Mariana Fernandes',               area: 'Pediatria',                               convenios: 'Unimed (Unimed Seguros, Unipart e Unimax)' },
-  { nome: 'Dra. Amanda Araújo',                   area: 'Gastroenterologia e Motilidade Digestiva', convenios: `pHmetria esofágica: ${UNIMED_PLANOS} ou particular` },
+  { nome: 'Dra. Amanda Araújo',                   area: 'Gastroenterologia e Motilidade Digestiva', convenios: 'Somente particular' },
   { nome: 'Dra. Eliane Basques',                  area: 'Cirurgia Pediátrica',                     convenios: `Manometria anorretal: ${UNIMED_PLANOS} ou particular` },
   { nome: 'Dr. Gabriel de Souza Fernandes Filho', area: 'Gastroenterologia',                       convenios: 'Somente particular' },
   { nome: 'Dra. Raissa Dalat',                    area: 'Cirurgia Pediátrica',                     convenios: 'Somente particular' },

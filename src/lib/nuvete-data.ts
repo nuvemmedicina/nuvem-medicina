@@ -193,7 +193,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['gabriel', 'dr. gabriel', 'dr gabriel', 'gabriel fernandes', 'gabriel de souza'],
-    resposta: '👨‍⚕️ **Dr. Gabriel de Souza Fernandes Filho**\nGastroenterologia\n\nIntegra a equipe da NU.V.E.M com foco em gastroenterologia clínica.',
+    resposta: '👨‍⚕️ **Dr. Gabriel de Souza Fernandes Filho**\nGastroenterologia\n\nIntegra a equipe da NU.V.E.M com foco em gastroenterologia clínica. Atende consulta, somente particular.',
     botoes: [
       { label: '👥 Ver toda a equipe', acao: 'link:/equipe' },
       { label: '📅 Agendar consulta', acao: 'whatsapp' },
@@ -201,7 +201,7 @@ export const NUVETE_RESPOSTAS: NuveteResposta[] = [
   },
   {
     gatilhos: ['amanda', 'dra. amanda', 'dra amanda', 'amanda araújo', 'amanda araujo'],
-    resposta: '👩‍⚕️ **Dra. Amanda Araújo**\nGastroenterologia e Motilidade Digestiva\n\nIntegra a equipe da NU.V.E.M com foco em gastroenterologia e motilidade digestiva.',
+    resposta: '👩‍⚕️ **Dra. Amanda Araújo**\nGastroenterologia e Motilidade Digestiva\n\nIntegra a equipe da NU.V.E.M com foco em gastroenterologia e motilidade digestiva. Realiza exames do esôfago, somente particular.',
     botoes: [
       { label: '👥 Ver toda a equipe', acao: 'link:/equipe' },
       { label: '📅 Agendar consulta', acao: 'whatsapp' },
