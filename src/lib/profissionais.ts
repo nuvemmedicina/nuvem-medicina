@@ -261,8 +261,8 @@ export const PROFISSIONAIS: Profissional[] = [
     // depois, com pHmetria, impedanciopHmetria e faixa "Crianças e adultos"
     // (pedido da gestão, 10/11/2026).
     aprovacoes: {
-      medico:  { data: '2026-11-13', versao: '88cff3e3e0', por: 'Dra. Vera Ângelo' },
-      clinica: { data: '2026-11-13', versao: '88cff3e3e0', por: 'Ana Paula, gestão do site, em nome da clínica' },
+      medico:  { data: '2026-12-22', versao: '05f1a84db3', por: 'Dra. Vera Ângelo' },
+      clinica: { data: '2026-12-22', versao: '05f1a84db3', por: 'Ana Paula, gestão do site, em nome da clínica' },
     },
   },
 
@@ -419,10 +419,10 @@ export const PROFISSIONAIS: Profissional[] = [
     pendencias: [],
     fase: 1,
     status: 'aprovada',
-    // Aprovação do profissional informada pela gestão do site em 09/11/2026.
+    // Aprovação do profissional informada pela gestão do site em 22/12/2026.
     aprovacoes: {
-      medico:  { data: '2026-11-13', versao: '127624ef42', por: 'Dr. Gabriel de Souza Fernandes Filho' },
-      clinica: { data: '2026-11-13', versao: '127624ef42', por: 'Ana Paula, gestão do site, em nome da clínica' },
+      medico:  { data: '2026-12-22', versao: '555eaa7cfc', por: 'Dr. Gabriel de Souza Fernandes Filho' },
+      clinica: { data: '2026-12-22', versao: '555eaa7cfc', por: 'Ana Paula, gestão do site, em nome da clínica' },
     },
   },
 
@@ -454,10 +454,10 @@ export const PROFISSIONAIS: Profissional[] = [
     pendencias: [],
     fase: 1,
     status: 'aprovada',
-    // Aprovação do profissional informada pela gestão do site em 09/11/2026.
+    // Aprovação do profissional informada pela gestão do site em 22/12/2026.
     aprovacoes: {
-      medico:  { data: '2026-11-13', versao: '8d5279cb11', por: 'Dra. Amanda Araújo' },
-      clinica: { data: '2026-11-13', versao: '8d5279cb11', por: 'Ana Paula, gestão do site, em nome da clínica' },
+      medico:  { data: '2026-12-22', versao: 'ecd545f9e9', por: 'Dra. Amanda Araújo' },
+      clinica: { data: '2026-12-22', versao: 'ecd545f9e9', por: 'Ana Paula, gestão do site, em nome da clínica' },
     },
   },
 
