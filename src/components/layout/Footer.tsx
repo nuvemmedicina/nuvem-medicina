@@ -11,9 +11,13 @@ import { IsoSeal }     from '@/components/icons/IsoSeal'
 import { CookiePreferencesLink } from '@/components/ui/CookiePreferencesLink'
 import { CONTATO }     from '@/lib/data'
 
+const TITULO_BLOCO = 'text-[0.875rem] font-semibold text-white mb-1.5'
+
 export function Footer() {
   const t = useTranslations('footer')
   const tNav = useTranslations('nav')
+  // "Santa Efigênia, Belo Horizonte – MG": bairro e cidade em linhas separadas
+  const [bairro, cidade] = CONTATO.bairro.split(', ')
 
   const FOOTER_COLS = [
     {
@@ -122,52 +126,74 @@ export function Footer() {
           ))}
         </div>
 
-        {/* Bottom */}
-        <div className="pt-6 border-t border-white/25 flex flex-col md:flex-row md:justify-between gap-4">
-          <div className="space-y-1 text-left">
-            <p className="text-[0.875rem] text-white/80">
-              © {new Date().getFullYear()} NU.V.E.M Medicina · CNPJ {CONTATO.cnpj} · {t('registroClinica')} {CONTATO.crmClinica}
-            </p>
-            <p className="text-[0.875rem] text-white/80">
-              {t('responsavelTecnica')}
-            </p>
+        {/* Dados legais: um bloco por assunto, alinhados às colunas de cima */}
+        <div className="pt-8 pb-8 border-t border-white/25 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[280px_1fr_1fr_1fr] gap-x-10 gap-y-7 text-left text-[0.875rem] leading-relaxed text-white/80">
+          <div>
+            <h4 className={TITULO_BLOCO}>{t('blocoClinica')}</h4>
+            <p>NU.V.E.M Medicina</p>
+            <p>CNPJ {CONTATO.cnpj}</p>
+            <p>{t('registroClinica')} {CONTATO.crmClinica}</p>
+          </div>
+
+          <div>
+            <h4 className={TITULO_BLOCO}>{t('blocoResponsavel')}</h4>
+            <p>{t('responsavelNome')}</p>
+            <p>{t('responsavelCargo')} · <span className="whitespace-nowrap">{CONTATO.diretora.crm}</span></p>
+            <p>{CONTATO.diretora.rqe}</p>
+          </div>
+
+          <div>
+            <h4 className={TITULO_BLOCO}>{t('blocoEndereco')}</h4>
             <a
               href={CONTATO.maps}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors"
+              className="block hover:text-teal-light transition-colors"
             >
-              {CONTATO.endereco} – {CONTATO.bairro} · {CONTATO.cep}
-            </a>
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 justify-start">
-              <NextLink href="/politica-de-privacidade" className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors">
-                {t('privacyPolicy')}
-              </NextLink>
-              <span className="text-white/50 text-[0.875rem]">·</span>
-              <NextLink href="/direitos-do-paciente" className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors">
-                {t('patientRights')}
-              </NextLink>
-              <span className="text-white/50 text-[0.875rem]">·</span>
-              <CookiePreferencesLink />
-            </div>
-          </div>
-          <div className="flex flex-col items-center md:items-end gap-2">
-            <p className="text-[0.8125rem] text-white/80 max-w-md leading-relaxed text-center md:text-right">
-              {t('disclaimer')}
-            </p>
-            <a
-              href="https://anawebdesign.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[0.875rem] text-white/80 hover:text-teal-light transition-colors group"
-            >
-              {t('developedBy')}
-              <span className="font-semibold text-white group-hover:text-teal-light transition-colors">
-                Ana Webdesign
-              </span>
-              <span className="text-white/80 group-hover:text-gold transition-colors">↗</span>
+              <span className="block">{CONTATO.endereco}</span>
+              <span className="block">{bairro} · <span className="whitespace-nowrap">{CONTATO.cep}</span></span>
+              <span className="block">{cidade}</span>
             </a>
           </div>
+
+          <div>
+            <h4 className={TITULO_BLOCO}>{t('blocoPoliticas')}</h4>
+            <ul>
+              <li>
+                <NextLink href="/politica-de-privacidade" className="hover:text-teal-light transition-colors">
+                  {t('privacyPolicy')}
+                </NextLink>
+              </li>
+              <li>
+                <NextLink href="/direitos-do-paciente" className="hover:text-teal-light transition-colors">
+                  {t('patientRights')}
+                </NextLink>
+              </li>
+              <li>
+                <CookiePreferencesLink />
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Aviso do CFM e assinatura */}
+        <div className="pt-6 border-t border-white/25 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5 text-left">
+          <div className="text-[0.8125rem] leading-relaxed text-white/80 max-w-3xl">
+            <p>© {new Date().getFullYear()} NU.V.E.M Medicina</p>
+            <p>{t('disclaimer')}</p>
+          </div>
+          <a
+            href="https://anawebdesign.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 inline-flex items-center gap-1.5 text-[0.875rem] text-white/80 hover:text-teal-light transition-colors group"
+          >
+            {t('developedBy')}
+            <span className="font-semibold text-white group-hover:text-teal-light transition-colors">
+              Ana Webdesign
+            </span>
+            <span className="text-white/80 group-hover:text-gold transition-colors">↗</span>
+          </a>
         </div>
       </div>
     </footer>

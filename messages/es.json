@@ -46,7 +46,12 @@
     "privacyPolicy": "Política de Privacidad",
     "patientRights": "Derechos del Paciente",
     "disclaimer": "Contenido informativo y educativo, conforme a la Res. CFM n.º 2.336/2023 (Consejo Federal de Medicina de Brasil). No sustituye la consulta médica.",
-    "responsavelTecnica": "Responsable técnica: Dra. Vera Ângelo · CRM-MG 22284 · RQE 10411 · RQE 22736 · Directora Técnica",
+    "blocoClinica": "Clínica",
+    "blocoResponsavel": "Responsable técnica",
+    "responsavelNome": "Dra. Vera Ângelo",
+    "responsavelCargo": "Directora Técnica",
+    "blocoEndereco": "Dirección",
+    "blocoPoliticas": "Políticas",
     "registroClinica": "Registro de la clínica",
     "developedBy": "Desarrollado por"
   },
