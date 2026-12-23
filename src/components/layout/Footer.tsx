@@ -137,8 +137,8 @@ export function Footer() {
 
           <div>
             <h4 className={TITULO_BLOCO}>{t('blocoResponsavel')}</h4>
-            <p>{t('responsavelNome')}</p>
-            <p>{t('responsavelCargo')} · <span className="whitespace-nowrap">{CONTATO.diretora.crm}</span></p>
+            <p>{t('responsavelNome')} · <span className="whitespace-nowrap">{CONTATO.diretora.crm}</span></p>
+            <p>{t('responsavelEspecialidade')}</p>
             <p>{CONTATO.diretora.rqe}</p>
           </div>
 
