@@ -27,9 +27,21 @@ const PT_ONLY_SEGMENTS = [
   // A página de preparos é só em português (lista e PDFs não traduzidos).
   'exames/preparos',
 ]
-const ptOnlyPattern = new RegExp(`^/(en|es)/(${PT_ONLY_SEGMENTS.join('|')})(/.*)?$`)
+const ptOnlyPattern = new RegExp(`^(/en|/es)?/(${PT_ONLY_SEGMENTS.join('|')})(/.*)?$`)
 
 const intlMiddleware = createIntlMiddleware(routing)
+
+/**
+ * Para as páginas só em português, já sem prefixo: serve pt-BR sem olhar o
+ * cookie nem o Accept-Language. Com a detecção ligada, o next-intl devolveria o
+ * visitante para /en ou /es, que volta para cá, num redirecionamento sem fim.
+ * O cookie fica intocado para não apagar o idioma escolhido pelo visitante.
+ */
+const ptOnlyMiddleware = createIntlMiddleware({
+  ...routing,
+  localeDetection: false,
+  localeCookie:    false,
+})
 
 /**
  * Documentos internos do WordPress antigo que o Google ainda tem no índice.
@@ -50,9 +62,13 @@ export default function middleware(request: NextRequest) {
     })
   }
 
-  if (ptOnlyPattern.test(pathname)) {
+  const ptOnly = ptOnlyPattern.exec(pathname)
+  if (ptOnly) {
+    const prefixo = ptOnly[1]
+    if (!prefixo) return ptOnlyMiddleware(request)
+
     const url = request.nextUrl.clone()
-    url.pathname = pathname.replace(/^\/(en|es)/, '') || '/'
+    url.pathname = pathname.slice(prefixo.length)
     return NextResponse.redirect(url, 307)
   }
 
