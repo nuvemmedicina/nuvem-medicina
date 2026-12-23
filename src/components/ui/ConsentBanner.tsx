@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { useTranslations } from 'next-intl'
 import { Cookie } from 'lucide-react'
 import {
   lerConsentSalvo,
@@ -34,6 +35,7 @@ function Interruptor({ ativo, onChange, disabled }: { ativo: boolean; onChange?:
 }
 
 export function ConsentBanner() {
+  const t = useTranslations('cookies')
   const [visivel, setVisivel]           = useState(false)
   const [personalizar, setPersonalizar] = useState(false)
   const [escolha, setEscolha]           = useState<ConsentCategorias>({ analytics: true, ads: true })
@@ -68,7 +70,7 @@ export function ConsentBanner() {
     <div
       role="dialog"
       aria-modal="false"
-      aria-label="Preferências de cookies"
+      aria-label={t('titulo')}
       className="fixed inset-x-0 bottom-0 z-[400] p-4 sm:p-5"
     >
       <div className="max-w-3xl mx-auto bg-white border border-teal/15 rounded-2xl shadow-xl p-5 sm:p-6">
@@ -77,11 +79,11 @@ export function ConsentBanner() {
             <Cookie className="w-[18px] h-[18px]" />
           </div>
           <p className="text-[0.88rem] text-steel/70 leading-relaxed">
-            Usamos cookies para analisar o uso do site e medir nossas campanhas, conforme nossa{' '}
+            {t('textoAntes')}{' '}
             <Link href="/politica-de-privacidade" className="text-teal font-medium hover:underline">
-              Política de Privacidade
+              {t('politica')}
             </Link>
-            . Nenhum dado de saúde é coletado por esses cookies.
+            {t('textoDepois')}
           </p>
         </div>
 
@@ -89,16 +91,16 @@ export function ConsentBanner() {
           <div className="mt-4 space-y-3.5 border-t border-teal/10 pt-4">
             <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-[0.85rem] font-semibold text-steel">Cookies essenciais</p>
-                <p className="text-[0.78rem] text-steel/55">Necessários para o site funcionar. Sempre ativos.</p>
+                <p className="text-[0.85rem] font-semibold text-steel">{t('essenciaisTitulo')}</p>
+                <p className="text-[0.78rem] text-steel/55">{t('essenciaisTexto')}</p>
               </div>
               <Interruptor ativo disabled />
             </div>
 
             <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-[0.85rem] font-semibold text-steel">Cookies analíticos</p>
-                <p className="text-[0.78rem] text-steel/55">Como o site é usado, de forma agregada (Google Analytics).</p>
+                <p className="text-[0.85rem] font-semibold text-steel">{t('analiticosTitulo')}</p>
+                <p className="text-[0.78rem] text-steel/55">{t('analiticosTexto')}</p>
               </div>
               <Interruptor
                 ativo={escolha.analytics}
@@ -108,8 +110,8 @@ export function ConsentBanner() {
 
             <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-[0.85rem] font-semibold text-steel">Cookies de publicidade</p>
-                <p className="text-[0.78rem] text-steel/55">Medem o resultado de campanhas (Google Ads). Nunca vinculados a dados de saúde.</p>
+                <p className="text-[0.85rem] font-semibold text-steel">{t('publicidadeTitulo')}</p>
+                <p className="text-[0.78rem] text-steel/55">{t('publicidadeTexto')}</p>
               </div>
               <Interruptor
                 ativo={escolha.ads}
@@ -122,21 +124,21 @@ export function ConsentBanner() {
         <div className="flex flex-wrap gap-3 mt-5">
           {personalizar ? (
             <button onClick={() => confirmar(escolha)} className="btn-gold text-[0.85rem] py-2.5 px-5">
-              Salvar preferências
+              {t('salvar')}
             </button>
           ) : (
             <>
               <button onClick={() => confirmar({ analytics: true, ads: true })} className="btn-gold text-[0.85rem] py-2.5 px-5">
-                Aceitar todos
+                {t('aceitar')}
               </button>
               <button onClick={() => confirmar({ analytics: false, ads: false })} className="btn-ghost text-[0.85rem] py-2.5 px-5">
-                Recusar
+                {t('recusar')}
               </button>
               <button
                 onClick={() => setPersonalizar(true)}
                 className="text-[0.85rem] font-medium text-teal hover:text-teal/70 transition-colors px-2"
               >
-                Personalizar
+                {t('personalizar')}
               </button>
             </>
           )}

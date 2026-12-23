@@ -1,5 +1,6 @@
 'use client'
 
+import { useTranslations } from 'next-intl'
 import { EVENTO_REABRIR_PREFERENCIAS } from '@/lib/consent'
 
 /**
@@ -11,13 +12,14 @@ import { EVENTO_REABRIR_PREFERENCIAS } from '@/lib/consent'
  * continuar sendo Server Component: só este botão precisa de 'use client'.
  */
 export function CookiePreferencesLink() {
+  const t = useTranslations('cookies')
   return (
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(EVENTO_REABRIR_PREFERENCIAS))}
       className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors"
     >
-      Preferências de Cookies
+      {t('link')}
     </button>
   )
 }
