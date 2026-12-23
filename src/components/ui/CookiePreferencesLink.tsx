@@ -15,7 +15,7 @@ export function CookiePreferencesLink() {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(EVENTO_REABRIR_PREFERENCIAS))}
-      className="text-[0.72rem] text-white/35 hover:text-teal-light transition-colors"
+      className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors"
     >
       Preferências de Cookies
     </button>
