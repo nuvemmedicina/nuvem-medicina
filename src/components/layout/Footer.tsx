@@ -55,7 +55,7 @@ export function Footer() {
   return (
     <footer className="border-t border-teal/8 relative overflow-hidden" style={{ background: '#00465F' }}>
 
-      <div className="max-w-[1240px] mx-auto px-8 pt-16 pb-8">
+      <div className="max-w-[1240px] mx-auto px-8 pt-16 pb-28 min-[1800px]:pb-8">
 
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[280px_1fr_1fr_1fr] gap-10 mb-12">
@@ -63,10 +63,10 @@ export function Footer() {
           {/* Brand */}
           <div className="text-left">
             <Link href="/" className="inline-block mb-5" aria-label="NU.V.E.M Medicina · Página inicial">
-              <LogoBranco className="h-9 w-auto opacity-85 hover:opacity-100 transition-opacity" />
+              <LogoBranco className="h-9 w-auto" />
             </Link>
 
-            <p className="text-[0.82rem] text-white/45 leading-relaxed mb-5">
+            <p className="text-[0.95rem] text-white/85 leading-relaxed mb-5">
               {t('tagline')}
             </p>
 
@@ -74,8 +74,8 @@ export function Footer() {
             <div className="flex items-center gap-3 mb-5 justify-start">
               <IsoSeal size={48} />
               <div>
-                <p className="text-[0.78rem] font-semibold text-white leading-tight">{t('isoTitle')}</p>
-                <p className="text-[0.72rem] text-white/45 mt-0.5">{t('isoSubtitle')}</p>
+                <p className="text-[0.95rem] font-semibold text-white leading-tight">{t('isoTitle')}</p>
+                <p className="text-[0.875rem] text-white/85 mt-0.5">{t('isoSubtitle')}</p>
               </div>
             </div>
 
@@ -92,7 +92,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="w-9 h-9 rounded-lg border border-white/15 text-white/40 flex items-center justify-center hover:border-gold/45 hover:text-gold transition-all"
+                  className="w-9 h-9 rounded-lg border border-white/40 text-white/90 flex items-center justify-center hover:border-gold/45 hover:text-gold transition-all"
                 >
                   <Icon className="w-4 h-4" />
                 </a>
@@ -103,7 +103,7 @@ export function Footer() {
           {/* Columns */}
           {FOOTER_COLS.map(col => (
             <div key={col.title} className="text-left">
-              <h4 className="text-[0.72rem] font-bold tracking-[.1em] uppercase text-white/55 mb-4 pb-2.5 border-b border-white/10">
+              <h4 className="text-[0.875rem] font-bold tracking-[.08em] uppercase text-white mb-4 pb-2.5 border-b border-white/25">
                 {col.title}
               </h4>
               <ul className="space-y-2.5">
@@ -111,7 +111,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-[0.82rem] font-light text-white/40 hover:text-teal-light transition-colors"
+                      className="text-[0.95rem] font-normal text-white/85 hover:text-teal-light transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -123,49 +123,49 @@ export function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="pt-6 border-t border-white/10 flex flex-col md:flex-row md:justify-between gap-4">
+        <div className="pt-6 border-t border-white/25 flex flex-col md:flex-row md:justify-between gap-4">
           <div className="space-y-1 text-left">
-            <p className="text-[0.72rem] text-white/35">
+            <p className="text-[0.875rem] text-white/80">
               © {new Date().getFullYear()} NU.V.E.M Medicina · CNPJ {CONTATO.cnpj} · {t('registroClinica')} {CONTATO.crmClinica}
             </p>
-            <p className="text-[0.72rem] text-white/35">
+            <p className="text-[0.875rem] text-white/80">
               {t('responsavelTecnica')}
             </p>
             <a
               href={CONTATO.maps}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[0.72rem] text-white/35 hover:text-teal-light transition-colors"
+              className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors"
             >
               {CONTATO.endereco} – {CONTATO.bairro} · {CONTATO.cep}
             </a>
-            <div className="flex items-center gap-4 justify-start">
-              <NextLink href="/politica-de-privacidade" className="text-[0.72rem] text-white/35 hover:text-teal-light transition-colors">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 justify-start">
+              <NextLink href="/politica-de-privacidade" className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors">
                 {t('privacyPolicy')}
               </NextLink>
-              <span className="text-white/25 text-[0.72rem]">·</span>
-              <NextLink href="/direitos-do-paciente" className="text-[0.72rem] text-white/35 hover:text-teal-light transition-colors">
+              <span className="text-white/50 text-[0.875rem]">·</span>
+              <NextLink href="/direitos-do-paciente" className="text-[0.875rem] text-white/80 hover:text-teal-light transition-colors">
                 {t('patientRights')}
               </NextLink>
-              <span className="text-white/25 text-[0.72rem]">·</span>
+              <span className="text-white/50 text-[0.875rem]">·</span>
               <CookiePreferencesLink />
             </div>
           </div>
           <div className="flex flex-col items-center md:items-end gap-2">
-            <p className="text-[0.65rem] text-white/20 max-w-md leading-relaxed text-center md:text-right">
+            <p className="text-[0.8125rem] text-white/80 max-w-md leading-relaxed text-center md:text-right">
               {t('disclaimer')}
             </p>
             <a
               href="https://anawebdesign.com.br"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[0.72rem] text-white/35 hover:text-teal-light transition-colors group"
+              className="inline-flex items-center gap-1.5 text-[0.875rem] text-white/80 hover:text-teal-light transition-colors group"
             >
               {t('developedBy')}
-              <span className="font-semibold text-teal-light/55 group-hover:text-teal-light transition-colors">
+              <span className="font-semibold text-white group-hover:text-teal-light transition-colors">
                 Ana Webdesign
               </span>
-              <span className="text-white/20 group-hover:text-gold transition-colors">↗</span>
+              <span className="text-white/80 group-hover:text-gold transition-colors">↗</span>
             </a>
           </div>
         </div>
