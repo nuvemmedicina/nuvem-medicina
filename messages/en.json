@@ -46,7 +46,12 @@
     "privacyPolicy": "Privacy Policy",
     "patientRights": "Patient Rights",
     "disclaimer": "Informational and educational content, in accordance with Res. CFM No. 2,336/2023 (Brazilian Federal Council of Medicine). It does not replace a medical consultation.",
-    "responsavelTecnica": "Responsible physician: Dr. Vera Ângelo · CRM-MG 22284 · RQE 10411 · RQE 22736 · Technical Director",
+    "blocoClinica": "Clinic",
+    "blocoResponsavel": "Responsible physician",
+    "responsavelNome": "Dr. Vera Ângelo",
+    "responsavelCargo": "Technical Director",
+    "blocoEndereco": "Address",
+    "blocoPoliticas": "Policies",
     "registroClinica": "Clinic registration",
     "developedBy": "Developed by"
   },
