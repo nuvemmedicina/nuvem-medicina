@@ -7,15 +7,11 @@ interface Props {
   priority?:  boolean
 }
 
-/**
- * Selo ISO 9001 oficial com gradiente dourado.
- * Usa next/image para carregar o SVG de /public/images/iso-9001.svg
- * porque o SVG contém gradientes complexos que exigem renderização externa.
- */
+/** Selo ISO 9001 da clínica (dourado, com a nuvem), PNG com fundo transparente. */
 export function IsoSeal({ className, size = 200, priority = false }: Props) {
   return (
     <Image
-      src="/images/iso-9001.svg"
+      src="/images/selo-iso-9001.png"
       alt="Certificação ISO 9001"
       width={size}
       height={size}
