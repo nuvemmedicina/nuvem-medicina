@@ -89,7 +89,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let postPages: MetadataRoute.Sitemap = []
   try {
     const posts = await getAllPostsWithTranslations()
-    postPages = posts.map(post => {
+    // Republicações têm o canonical em outro site, então ficam fora do sitemap.
+    postPages = posts.filter(post => !post.canonicalUrl).map(post => {
       const language = post.language ?? routing.defaultLocale
       const versoes = post.translations ?? []
       const entrada: MetadataRoute.Sitemap[number] = {

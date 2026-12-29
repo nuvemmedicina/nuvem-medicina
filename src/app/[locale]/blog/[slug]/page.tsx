@@ -46,10 +46,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   // por isso é a description preferida; respostaDireta (até 320 caracteres, que
   // o Google cortaria por volta de 155) fica como recuo para quem não tem excerpt.
   const description = post.excerpt ?? post.respostaDireta
+  const alternates = translatedAlternates('/blog', locale, versoesDoPost(post, locale))
   return {
     title:       post.title,
     description,
-    alternates:  translatedAlternates('/blog', locale, versoesDoPost(post, locale)),
+    // Republicação: o canonical aponta para o artigo original em outro site.
+    alternates:  post.canonicalUrl ? { ...alternates, canonical: post.canonicalUrl } : alternates,
     openGraph: {
       title:       post.title,
       description,

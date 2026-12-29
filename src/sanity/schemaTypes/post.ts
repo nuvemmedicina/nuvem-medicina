@@ -76,6 +76,13 @@ export const postType = defineType({
         }),
     }),
     defineField({
+      name:  'canonicalUrl',
+      title: 'Endereço original (republicação)',
+      type:  'url',
+      description: 'Preencha só quando o artigo for republicação de outro site: cole o endereço do original. O Google passa a tratar aquela página como a principal. Em artigos próprios, deixe em branco.',
+      validation: Rule => Rule.uri({ scheme: ['https'] }),
+    }),
+    defineField({
       name:  'author',
       title: 'Autor',
       type:  'reference',
