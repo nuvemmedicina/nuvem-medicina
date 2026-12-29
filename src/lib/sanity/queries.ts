@@ -36,6 +36,8 @@ export type Post = {
   especialidadeRelacionada?: string
   revisadoPor?: Autor
   dataRevisao?: string
+  /** Endereço do original, só em republicações de outro site. */
+  canonicalUrl?:  string
   language?:      string
   translationOf?: { _ref: string }
   translations?:  PostTranslation[]
@@ -81,7 +83,7 @@ export async function getAllPosts(language = 'pt-BR'): Promise<Post[]> {
 export async function getAllPostsWithTranslations(): Promise<Post[]> {
   return client.fetch(
     `*[_type == "post" && defined(slug.current) && !(_id in path("drafts.**"))] | order(publishedAt desc) {
-      _id, slug, publishedAt, dataRevisao, "language": coalesce(language, "pt-BR"),
+      _id, slug, publishedAt, dataRevisao, canonicalUrl, "language": coalesce(language, "pt-BR"),
       ${TRANSLATIONS_PROJECTION}
     }`
   )
@@ -92,7 +94,7 @@ export async function getPostBySlug(slug: string, language = 'pt-BR'): Promise<P
     `*[_type == "post" && slug.current == $slug && coalesce(language, "pt-BR") == $language][0] {
       _id, title, slug, publishedAt, excerpt, coverImage { ..., credit }, author->, categories[]->, body, readingTime,
       references[] { _key, citation, url },
-      perguntaPrincipal, respostaDireta, exameRelacionado, especialidadeRelacionada, dataRevisao,
+      perguntaPrincipal, respostaDireta, exameRelacionado, especialidadeRelacionada, dataRevisao, canonicalUrl,
       revisadoPor->,
       ${TRANSLATIONS_PROJECTION}
     }`,
